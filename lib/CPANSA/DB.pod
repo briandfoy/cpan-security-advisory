@@ -1,5 +1,5 @@
-# created by util/generate at Mon Nov 23 19:09:57 2026
-# https://github.com/briandfoy/cpan-security-advisory.git 71b1dc448e47841845a81955b27ea433260b11a7
+# created by util/generate at Sun Nov 29 19:30:43 2026
+# https://github.com/briandfoy/cpan-security-advisory.git 9ad98b09d628c8efc21bb8a19434820b3620b554
 
 =encoding utf8
 
