@@ -1,0 +1,51 @@
+---
+advisories:
+- affected_versions:
+  - <0.27
+  cves:
+  - CVE-2022-50995
+  description: |-
+    WWW::Form::UrlEncoded::XS versions before 0.27 for Perl read one byte before the input buffer when parsing an empty string.
+
+    parse_urlencoded and parse_urlencoded_arrayref check for a trailing "&" or ";" by reading the last byte of the input, without first checking that the input has any bytes.
+
+    A remote client that sends an empty query string or request body to an application parsing it with this module can crash the process.
+  fixed_versions:
+  - '>=0.27'
+  github_security_advisory:
+  - GHSA-35qj-cchx-8hgj
+  id: CPANSA-WWW-Form-UrlEncoded-XS-2022-50995
+  references:
+  - https://github.com/kazeburo/WWW-Form-UrlEncoded-XS/commit/3a0a35e7509b42667b19ee027807253adaf07333.patch
+  - https://github.com/kazeburo/WWW-Form-UrlEncoded-XS/pull/7
+  - https://metacpan.org/release/KAZEBURO/WWW-Form-UrlEncoded-XS-0.27/changes
+  reported: 2026-11-25
+  severity: ''
+- affected_versions:
+  - <0.28
+  cves:
+  - CVE-2022-50996
+  description: |-
+    WWW::Form::UrlEncoded::XS versions before 0.28 for Perl write past the end of the Perl argument stack when parse_urlencoded returns many pairs.
+
+    parse_urlencoded returns its result as a list, pushing each decoded key and value onto the argument stack without first extending the stack to fit them. parse_urlencoded_arrayref returns an array reference and is not affected.
+
+    A remote client that sends a query string or request body with many pairs to an application parsing it with parse_urlencoded can corrupt memory and crash the process.
+  fixed_versions:
+  - '>=0.28'
+  github_security_advisory:
+  - GHSA-pv8h-hcf2-xfff
+  id: CPANSA-WWW-Form-UrlEncoded-XS-2022-50996
+  references:
+  - https://github.com/kazeburo/WWW-Form-UrlEncoded-XS/commit/9c14314c51f5745da316286131df49d5a53c0bdc.patch
+  - https://github.com/kazeburo/WWW-Form-UrlEncoded-XS/issues/6
+  - https://github.com/kazeburo/WWW-Form-UrlEncoded-XS/pull/8
+  - https://metacpan.org/release/KAZEBURO/WWW-Form-UrlEncoded-XS-0.28/changes
+  reported: 2026-11-25
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: WWW-Form-UrlEncoded-XS
+last_checked: 1795980204
+latest_version: '0.28'
+metacpan: https://metacpan.org/pod/WWW::Form::UrlEncoded::XS
