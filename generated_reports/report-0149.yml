@@ -1,44 +1,25 @@
 ---
 advisories:
   - affected_versions:
-      - 2.0.3
+      - 2.0.12
     cves:
-      - CVE-2020-16093
-    description: "In LemonLDAP::NG (aka lemonldap-ng) through 2.0.8, validity of the X.509 certificate is not checked by default when connecting to remote LDAP backends, because the default configuration of the Net::LDAPS module for Perl is used.\n"
+      - CVE-2021-40874
+    description: "An issue was discovered in LemonLDAP::NG (aka lemonldap-ng) 2.0.13. When using the RESTServer plug-in to operate a REST password validation service (for another LemonLDAP::NG instance, for example) and using the Kerberos authentication method combined with another method with the Combination authentication plug-in, any password will be recognized as valid for an existing user.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-9c48-27fx-7952
-    id: CPANSA-Lemonldap-NG-Common-2020-16093-lemonldap
+      - GHSA-gvrq-49rv-2rq7
+    id: CPANSA-Lemonldap-NG-Common-2021-40874-lemonldap
     references:
-      - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/2250
-      - https://rt.cpan.org/Ticket/Display.html?id=131045
-      - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/blob/master/changelog
+      - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/2612
       - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/blob/master/changelog
     reported: 2022-07-18
     severity: ~
-  - affected_versions:
-      - 2.0.3
-    cves:
-      - CVE-2020-24660
-    description: "An issue was discovered in LemonLDAP::NG through 2.0.8, when NGINX is used. An attacker may bypass URL-based access control to protected Virtual Hosts by submitting a non-normalized URI. This also affects versions before 0.5.2 of the \"Lemonldap::NG handler for Node.js\" package.\n"
-    fixed_versions: []
-    github_security_advisory:
-      - GHSA-x44x-r84w-8v67
-    id: CPANSA-Lemonldap-NG-Common-2020-24660-lemonldap
-    references:
-      - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/2290
-      - https://www.debian.org/security/2020/dsa-4762
-      - https://github.com/LemonLDAPNG/node-lemonldap-ng-handler/releases/tag/0.5.2
-      - https://github.com/LemonLDAPNG/node-lemonldap-ng-handler/security/advisories/GHSA-x44x-r84w-8v67
-      - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/blob/master/changelog
-    reported: 2020-09-14
-    severity: critical
 cpansa_version: 2
 distribution: Lemonldap-NG-Common
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:01:02 2026
+  date: Sun Nov 29 14:27:01 2026
   from: external_reports/lemonldap.yml
-last_checked: 1790996462
+last_checked: 1795980421
 latest_version: v2.23.4
 repo: ~

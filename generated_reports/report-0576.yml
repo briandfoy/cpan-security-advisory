@@ -1,26 +1,62 @@
 ---
 advisories:
   - affected_versions:
-      - '>=4.001_001,<4.009_002'
+      - '>=0.03,<=0.09'
     cves:
-      - CVE-2021-24031
-    description: "In the Zstandard command-line utility prior to v1.4.1, output files were created with default permissions. Correct file permissions (matching the input) would only be set at completion time. Output files could therefore be readable or writable to unintended parties.\n"
+      - CVE-2014-8141
+    description: "Heap-based buffer overflow in the getZip64Data function in Info-ZIP UnZip 6.0 and earlier allows remote attackers to execute arbitrary code via a crafted zip file in the -t command argument to the unzip command.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-5mqj-v3fr-pg3x
-    id: CPANSA-Sereal-Encoder-2021-24031-zstd
+      - GHSA-3gfx-c6cm-vch8
+    id: CPANSA-Archive-Unzip-Burst-2014-8141-unzip
     references:
-      - https://www.facebook.com/security/advisories/cve-2021-24031
-      - https://github.com/facebook/zstd/issues/1630
-      - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=981404
-    reported: 2021-03-04
-    severity: medium
+      - https://rt.cpan.org/Ticket/Display.html?id=143547
+      - https://bugzilla.redhat.com/show_bug.cgi?id=1174856
+      - http://www.securitytracker.com/id/1031433
+      - http://www.ocert.org/advisories/ocert-2014-011.html
+      - https://access.redhat.com/errata/RHSA-2015:0700
+    reported: 2020-01-31
+    severity: high
+  - affected_versions:
+      - '>=0.03,<=0.09'
+    cves:
+      - CVE-2014-8140
+    description: "Heap-based buffer overflow in the test_compr_eb function in Info-ZIP UnZip 6.0 and earlier allows remote attackers to execute arbitrary code via a crafted zip file in the -t command argument to the unzip command.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-fhf3-rjhh-4c23
+    id: CPANSA-Archive-Unzip-Burst-2014-8140-unzip
+    references:
+      - https://rt.cpan.org/Ticket/Display.html?id=143547
+      - https://bugzilla.redhat.com/show_bug.cgi?id=1174851
+      - http://www.securitytracker.com/id/1031433
+      - http://www.ocert.org/advisories/ocert-2014-011.html
+      - https://access.redhat.com/errata/RHSA-2015:0700
+    reported: 2020-01-31
+    severity: high
+  - affected_versions:
+      - '>=0.03,<=0.09'
+    cves:
+      - CVE-2014-8139
+    description: "Heap-based buffer overflow in the CRC32 verification in Info-ZIP UnZip 6.0 and earlier allows remote attackers to execute arbitrary code via a crafted zip file in the -t command argument to the unzip command.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-fhcq-p46p-2xvm
+    id: CPANSA-Archive-Unzip-Burst-2014-8139-unzip
+    references:
+      - https://rt.cpan.org/Ticket/Display.html?id=143547
+      - http://www.securitytracker.com/id/1031433
+      - http://www.ocert.org/advisories/ocert-2014-011.html
+      - https://access.redhat.com/errata/RHSA-2015:0700
+      - https://bugzilla.redhat.com/show_bug.cgi?id=1174844
+    reported: 2020-01-31
+    severity: high
 cpansa_version: 2
-distribution: Sereal-Encoder
+distribution: Archive-Unzip-Burst
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:02:16 2026
-  from: external_reports/zstd.yml
-last_checked: 1790996536
-latest_version: 5.010
-repo: git://github.com/Sereal/Sereal.git
+  date: Sun Nov 29 14:28:15 2026
+  from: external_reports/unzip.yml
+last_checked: 1795980495
+latest_version: 0.09
+repo: git://github.com/mohawk2/Archive-Unzip-Burst

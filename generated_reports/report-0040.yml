@@ -1,35 +1,29 @@
 ---
 advisories:
   - affected_versions:
-      - '>0.017.1,<0.018.1'
+      - '>=0.7.0,<0.9.0'
     cves:
-      - CVE-2022-33068
-    description: An integer overflow in the component hb-ot-shape-fallback.cc of Harfbuzz v4.3.0 allows attackers to cause a Denial of Service (DoS) via unspecified vectors.
+      - CVE-2009-3743
+    description: "Off-by-one error in the Ins_MINDEX function in the TrueType bytecode interpreter in Ghostscript before 8.71 allows remote attackers to execute arbitrary code or cause a denial of service (heap memory corruption) via a malformed TrueType font in a document that trigger an integer overflow and a heap-based buffer overflow.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-cq67-chj5-8385
-    id: CPANSA-HarfBuzz-Shaper-2022-33068-harfbuzz
+      - GHSA-3p47-jqhp-gxp9
+    id: CPANSA-Win32-Printer-2009-3743-jquery
     references:
-      - https://github.com/harfbuzz/harfbuzz/commit/62e803b36173fd096d7ad460dd1d1db9be542593
-      - https://github.com/harfbuzz/harfbuzz/issues/3557
-      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/FQBJ24W6TXLSAQWCFW7IBGUMX4AJI3S4/
-      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/QQMEXOVDL3T2UXKBCON7JSOCE646G7HG/
-      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/W56WTC5IY4EIUHVUIHMCXA3BSBZLSZCI/
-      - https://security.gentoo.org/glsa/202209-11
-      - https://github.com/harfbuzz/harfbuzz/commit/62e803b36173fd096d7ad460dd1d1db9be542593
-      - https://github.com/harfbuzz/harfbuzz/issues/3557
-      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/FQBJ24W6TXLSAQWCFW7IBGUMX4AJI3S4/
-      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/QQMEXOVDL3T2UXKBCON7JSOCE646G7HG/
-      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/W56WTC5IY4EIUHVUIHMCXA3BSBZLSZCI/
-      - https://security.gentoo.org/glsa/202209-11
-    reported: 2022-06-23
+      - http://www.kb.cert.org/vuls/id/JALR-87YGN8
+      - http://www.kb.cert.org/vuls/id/644319
+      - http://www.securitytracker.com/id?1024785
+      - https://rhn.redhat.com/errata/RHSA-2012-0095.html
+      - http://security.gentoo.org/glsa/glsa-201412-17.xml
+      - http://www.securityfocus.com/archive/1/514892/100/0/threaded
+    reported: 2010-08-26
     severity: ~
 cpansa_version: 2
-distribution: HarfBuzz-Shaper
+distribution: Win32-Printer
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:00:44 2026
-  from: external_reports/harfbuzz.yml
-last_checked: 1790996444
-latest_version: 0.033
-repo: https://github.com/sciurius/perl-HarfBuzz-Shaper.git
+  date: Sun Nov 29 14:26:43 2026
+  from: external_reports/ghostscript.yml
+last_checked: 1795980403
+latest_version: v0.9.1
+repo: ~

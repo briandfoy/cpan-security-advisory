@@ -1,29 +1,34 @@
 ---
 advisories:
   - affected_versions:
-      - '>=0.99_01,<=0.991_006'
+      - '>=1.2.9.6,<=1.2.9.7'
     cves:
-      - CVE-2021-23562
-    description: "This affects the package plupload before 2.3.9. A file name containing JavaScript code could be uploaded and run. An attacker would need to trick a user to upload this kind of file.\n"
+      - CVE-2016-0747
+    description: "The resolver in nginx before 1.8.1 and 1.9.x before 1.9.10 does not properly limit CNAME resolution, which allows remote attackers to cause a denial of service (worker process resource consumption) via vectors related to arbitrary name resolution.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-rp2c-jrgp-cvr8
-    id: CPANSA-Yukki-2021-23562-plupload
+      - GHSA-769v-gfhq-g2w7
+    id: CPANSA-Nginx-Perl-2016-0747-nginx
     references:
-      - https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWERGITHUBMOXIECODE-2306664
-      - https://github.com/moxiecode/plupload/commit/d12175d4b5fa799b994ee1bb17bfbeec55b386fb
-      - https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARS-2306665
-      - https://github.com/moxiecode/plupload/blob/master/js/jquery.plupload.queue/jquery.plupload.queue.js%23L226
-      - https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWER-2306663
-      - https://snyk.io/vuln/SNYK-JS-PLUPLOAD-1583909
-    reported: 2021-12-03
-    severity: high
+      - http://lists.opensuse.org/opensuse-updates/2016-02/msg00042.html
+      - https://bugzilla.redhat.com/show_bug.cgi?id=1302589
+      - http://www.ubuntu.com/usn/USN-2892-1
+      - http://mailman.nginx.org/pipermail/nginx/2016-January/049700.html
+      - http://www.debian.org/security/2016/dsa-3473
+      - https://bto.bluecoat.com/security-advisory/sa115
+      - http://www.securitytracker.com/id/1034869
+      - https://security.gentoo.org/glsa/201606-06
+      - https://access.redhat.com/errata/RHSA-2016:1425
+      - https://support.apple.com/kb/HT212818
+      - http://seclists.org/fulldisclosure/2021/Sep/36
+    reported: 2016-02-15
+    severity: medium
 cpansa_version: 2
-distribution: Yukki
+distribution: Nginx-Perl
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:01:58 2026
-  from: external_reports/plupload.yml
-last_checked: 1790996518
-latest_version: 0.140290
-repo: git://github.com/zostay/Yukki.git
+  date: Sun Nov 29 14:27:53 2026
+  from: external_reports/nginx.yml
+last_checked: 1795980473
+latest_version: v1.8.1.10
+repo: ~

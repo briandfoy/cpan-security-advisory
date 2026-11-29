@@ -1,60 +1,60 @@
 ---
 advisories:
   - affected_versions:
-      - =1.06
+      - '>=1.03,<=1.04'
     cves:
-      - CVE-2020-11656
-    description: "In SQLite through 3.31.1, the ALTER TABLE implementation has a use-after-free, as demonstrated by an ORDER BY clause that belongs to a compound SELECT statement.\n"
+      - CVE-2019-19242
+    description: "SQLite 3.30.1 mishandles pExpr->y.pTab, as demonstrated by the TK_COLUMN case in sqlite3ExprCodeTarget in expr.c.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-x2v5-p27f-53wp
-    id: CPANSA-DBD-SQLite-2020-11656-sqlite
+      - GHSA-565m-5c74-6h7v
+    id: CPANSA-DBD-SQLite-2019-19242-sqlite
     references:
-      - https://www3.sqlite.org/cgi/src/info/b64674919f673602
-      - https://www.sqlite.org/src/info/d09f8c3621d5f7f8
-      - https://security.netapp.com/advisory/ntap-20200416-0001/
-      - https://www.oracle.com/security-alerts/cpujul2020.html
-      - https://security.gentoo.org/glsa/202007-26
-      - https://security.FreeBSD.org/advisories/FreeBSD-SA-20:22.sqlite.asc
-      - https://www.oracle.com/security-alerts/cpuoct2020.html
-      - https://www.oracle.com/security-alerts/cpujan2021.html
-      - https://www.oracle.com/security-alerts/cpuApr2021.html
-      - https://www.tenable.com/security/tns-2021-14
+      - https://github.com/sqlite/sqlite/commit/57f7ece78410a8aae86aa4625fb7556897db384c
+      - https://usn.ubuntu.com/4205-1/
+      - https://www.oracle.com/security-alerts/cpuapr2020.html
       - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
-    reported: 2020-04-09
-    severity: critical
+    reported: 2019-11-27
+    severity: medium
   - affected_versions:
-      - =1.06
+      - '>=1.03,<=1.04'
     cves:
-      - CVE-2020-11655
-    description: "SQLite through 3.31.1 allows attackers to cause a denial of service (segmentation fault) via a malformed window-function query because the AggInfo object's initialization is mishandled.\n"
+      - CVE-2018-3906
+    description: "An exploitable stack-based buffer overflow vulnerability exists in the retrieval of a database field in video-core's HTTP server of Samsung SmartThings Hub. The video-core process insecurely extracts the shard.videoHostURL field from its SQLite database, leading to a buffer overflow on the stack. An attacker can send an HTTP request to trigger this vulnerability.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-f86q-8q37-c2x4
-    id: CPANSA-DBD-SQLite-2020-11655-sqlite
+      - GHSA-q22m-9gr4-fmwj
+    id: CPANSA-DBD-SQLite-2018-3906-sqlite
     references:
-      - https://www3.sqlite.org/cgi/src/info/4a302b42c7bf5e11
-      - https://www3.sqlite.org/cgi/src/tktview?name=af4556bb5c
-      - https://security.netapp.com/advisory/ntap-20200416-0001/
-      - https://lists.debian.org/debian-lts-announce/2020/05/msg00006.html
-      - https://usn.ubuntu.com/4394-1/
-      - https://www.oracle.com/security-alerts/cpujul2020.html
-      - https://security.gentoo.org/glsa/202007-26
-      - https://security.FreeBSD.org/advisories/FreeBSD-SA-20:22.sqlite.asc
-      - https://lists.debian.org/debian-lts-announce/2020/08/msg00037.html
-      - https://www.oracle.com/security-alerts/cpuoct2020.html
-      - https://www.oracle.com/security-alerts/cpujan2021.html
-      - https://www.oracle.com/security-alerts/cpuApr2021.html
-      - https://www.tenable.com/security/tns-2021-14
-      - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
-    reported: 2020-04-09
+      - https://talosintelligence.com/vulnerability_reports/TALOS-2018-0576
+    reported: 2018-09-21
     severity: high
+  - affected_versions:
+      - '>=1.03,<=1.04'
+    cves:
+      - CVE-2021-20227
+    description: "A flaw was found in SQLite's SELECT query functionality (src/select.c). This flaw allows an attacker who is capable of running SQL queries locally on the SQLite database to cause a denial of service or possible code execution by triggering a use-after-free. The highest threat from this vulnerability is to system availability.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-w586-cvch-p9ch
+    id: CPANSA-DBD-SQLite-2021-20227-sqlite
+    references:
+      - https://bugzilla.redhat.com/show_bug.cgi?id=1924886
+      - https://www.sqlite.org/releaselog/3_34_1.html
+      - https://security.gentoo.org/glsa/202103-04
+      - https://security.netapp.com/advisory/ntap-20210423-0010/
+      - https://www.oracle.com/security-alerts/cpuApr2021.html
+      - https://www.oracle.com//security-alerts/cpujul2021.html
+      - https://www.oracle.com/security-alerts/cpuoct2021.html
+      - https://security.gentoo.org/glsa/202210-40
+    reported: 2021-03-23
+    severity: medium
 cpansa_version: 2
 distribution: DBD-SQLite
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:02:00 2026
+  date: Sun Nov 29 14:27:56 2026
   from: external_reports/sqlite.yml
-last_checked: 1790996520
+last_checked: 1795980476
 latest_version: 1.78
 repo: https://github.com/DBD-SQLite/DBD-SQLite

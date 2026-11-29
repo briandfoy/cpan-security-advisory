@@ -1,29 +1,29 @@
 ---
 advisories:
   - affected_versions:
-      - '>=0.15'
+      - '>=0.111280,<=0.112770'
     cves:
-      - CVE-2024-38526
-    description: "pdoc provides API Documentation for Python Projects. Documentation generated with `pdoc --math` linked to JavaScript files from polyfill.io. The polyfill.io CDN has been sold and now serves malicious code. This issue has been fixed in pdoc 14.5.1.\n"
+      - CVE-2021-23562
+    description: "This affects the package plupload before 2.3.9. A file name containing JavaScript code could be uploaded and run. An attacker would need to trick a user to upload this kind of file.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-5vgj-ggm4-fg62
-    id: CPANSA-Mojo-DOM-Role-Analyzer-2024-38526-polyfill
+      - GHSA-rp2c-jrgp-cvr8
+    id: CPANSA-Yukki-2021-23562-plupload
     references:
-      - https://github.com/mitmproxy/pdoc/pull/703
-      - https://github.com/mitmproxy/pdoc/security/advisories/GHSA-5vgj-ggm4-fg62
-      - https://sansec.io/research/polyfill-supply-chain-attack
-      - https://github.com/briandfoy/cpan-security-advisory/issues/155
-      - https://github.com/sdondley/Mojo-DOM-Role-Analyzer/issues/10
-      - https://stackdiary.com/polyfill-compromise-hits-100000-sites-in-a-supply-chain-attack/
-    reported: 2024-06-26
+      - https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWERGITHUBMOXIECODE-2306664
+      - https://github.com/moxiecode/plupload/commit/d12175d4b5fa799b994ee1bb17bfbeec55b386fb
+      - https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARS-2306665
+      - https://github.com/moxiecode/plupload/blob/master/js/jquery.plupload.queue/jquery.plupload.queue.js%23L226
+      - https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSBOWER-2306663
+      - https://snyk.io/vuln/SNYK-JS-PLUPLOAD-1583909
+    reported: 2021-12-03
     severity: high
 cpansa_version: 2
-distribution: Mojo-DOM-Role-Analyzer
+distribution: Yukki
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:01:59 2026
-  from: external_reports/polyfill.yml
-last_checked: 1790996519
-latest_version: 0.015
-repo: git://github.com/sdondley/Mojo-DOM-Role-Analyzer.git
+  date: Sun Nov 29 14:27:54 2026
+  from: external_reports/plupload.yml
+last_checked: 1795980474
+latest_version: 0.140290
+repo: git://github.com/zostay/Yukki.git

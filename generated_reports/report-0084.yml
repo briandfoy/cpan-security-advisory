@@ -1,7 +1,7 @@
 ---
 advisories:
   - affected_versions:
-      - '>=0.0.121700,<=0.140290'
+      - '>=0.99_01,<=0.991_006'
     cves:
       - CVE-2021-41182
     description: "jQuery-UI is the official jQuery user interface library. Prior to version 1.13.0, accepting the value of the `altField` option of the Datepicker widget from untrusted sources may execute untrusted code. The issue is fixed in jQuery UI 1.13.0. Any string value passed to the `altField` option is now treated as a CSS selector. A workaround is to not accept the value of the `altField` option from untrusted sources.\n"
@@ -25,7 +25,7 @@ advisories:
     reported: 2021-10-26
     severity: medium
   - affected_versions:
-      - '>=0.0.121700,<=0.140290'
+      - '>=0.99_01,<=0.991_006'
     cves:
       - CVE-2021-41183
     description: "jQuery-UI is the official jQuery user interface library. Prior to version 1.13.0, accepting the value of various `*Text` options of the Datepicker widget from untrusted sources may execute untrusted code. The issue is fixed in jQuery UI 1.13.0. The values passed to various `*Text` options are now always treated as pure text, not HTML. A workaround is to not accept the value of the `*Text` options from untrusted sources.\n"
@@ -51,7 +51,7 @@ advisories:
     reported: 2021-10-26
     severity: medium
   - affected_versions:
-      - '>=0.0.121700,<=0.140290'
+      - '>=0.99_01,<=0.991_006'
     cves:
       - CVE-2021-41184
     description: "jQuery-UI is the official jQuery user interface library. Prior to version 1.13.0, accepting the value of the `of` option of the `.position()` util from untrusted sources may execute untrusted code. The issue is fixed in jQuery UI 1.13.0. Any string value passed to the `of` option is now treated as a CSS selector. A workaround is to not accept the value of the `of` option from untrusted sources.\n"
@@ -76,8 +76,8 @@ cpansa_version: 2
 distribution: Yukki
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:00:51 2026
+  date: Sun Nov 29 14:26:51 2026
   from: external_reports/jqueryui.yml
-last_checked: 1790996451
+last_checked: 1795980411
 latest_version: 0.140290
 repo: git://github.com/zostay/Yukki.git

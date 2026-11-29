@@ -1,54 +1,48 @@
 ---
 advisories:
   - affected_versions:
-      - '==0.9.13,==0.9.13.2'
+      - '>804.024,<=804.027'
     cves:
-      - CVE-2012-0037
-    description: "Redland Raptor (aka libraptor) before 2.0.7, as used by OpenOffice 3.3 and 3.4 Beta, LibreOffice before 3.4.6 and 3.5.x before 3.5.1, and other products, allows user-assisted remote attackers to read arbitrary files via a crafted XML external entity (XXE) declaration and reference in an RDF document.\n"
+      - CVE-2011-3045
+    description: "Integer signedness error in the png_inflate function in pngrutil.c in libpng before 1.4.10beta01, as used in Google Chrome before 17.0.963.83 and other products, allows remote attackers to cause a denial of service (application crash) or possibly execute arbitrary code via a crafted PNG file, a different vulnerability than CVE-2011-3026.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-28qp-8c7m-wc33
-    id: CPANSA-Redland-2012-0037-libraptor
+      - GHSA-w4pv-vqp3-f753
+    id: CPANSA-Tk-2011-3045-libpng
     references:
-      - http://www.debian.org/security/2012/dsa-2438
-      - http://www.libreoffice.org/advisories/CVE-2012-0037/
-      - http://secunia.com/advisories/48493
-      - http://rhn.redhat.com/errata/RHSA-2012-0411.html
-      - http://rhn.redhat.com/errata/RHSA-2012-0410.html
-      - http://www.osvdb.org/80307
-      - http://secunia.com/advisories/48529
-      - http://www.mandriva.com/security/advisories?name=MDVSA-2012:063
-      - http://www.openwall.com/lists/oss-security/2012/03/27/4
-      - http://www.mandriva.com/security/advisories?name=MDVSA-2012:062
-      - http://secunia.com/advisories/48526
-      - http://librdf.org/raptor/RELEASE.html#rel2_0_7
-      - http://secunia.com/advisories/48479
-      - http://www.mandriva.com/security/advisories?name=MDVSA-2012:061
-      - http://secunia.com/advisories/48542
-      - http://vsecurity.com/resources/advisory/20120324-1/
-      - http://www.securityfocus.com/bid/52681
-      - http://blog.documentfoundation.org/2012/03/22/tdf-announces-libreoffice-3-4-6/
-      - http://secunia.com/advisories/48494
-      - http://lists.fedoraproject.org/pipermail/package-announce/2012-April/078242.html
-      - http://lists.fedoraproject.org/pipermail/package-announce/2012-April/077708.html
-      - http://secunia.com/advisories/48649
-      - http://www.securitytracker.com/id?1026837
-      - http://security.gentoo.org/glsa/glsa-201209-05.xml
-      - http://secunia.com/advisories/50692
-      - https://github.com/dajobe/raptor/commit/a676f235309a59d4aa78eeffd2574ae5d341fcb0
-      - http://secunia.com/advisories/60799
-      - http://www.gentoo.org/security/en/glsa/glsa-201408-19.xml
-      - http://www.openoffice.org/security/cves/CVE-2012-0037.html
-      - https://exchange.xforce.ibmcloud.com/vulnerabilities/74235
-      - https://lists.apache.org/thread.html/re0504f08000df786e51795940501e81a5d0ae981ecca68141e87ece0@%3Ccommits.openoffice.apache.org%3E
-    reported: 2012-06-17
+      - http://googlechromereleases.blogspot.com/2012/03/stable-channel-update_21.html
+      - http://code.google.com/p/chromium/issues/detail?id=116162
+      - http://src.chromium.org/viewvc/chrome?view=rev&revision=125311
+      - http://libpng.git.sourceforge.net/git/gitweb.cgi?p=libpng/libpng;a=commit;h=a8c319a2b281af68f7ca0e2f9a28ca57b44ceb2b
+      - https://bugzilla.redhat.com/show_bug.cgi?id=799000
+      - http://secunia.com/advisories/48485
+      - http://secunia.com/advisories/48512
+      - http://secunia.com/advisories/48554
+      - http://lists.fedoraproject.org/pipermail/package-announce/2012-March/076731.html
+      - http://secunia.com/advisories/48320
+      - http://lists.opensuse.org/opensuse-updates/2012-03/msg00051.html
+      - http://lists.fedoraproject.org/pipermail/package-announce/2012-March/076461.html
+      - http://secunia.com/advisories/49660
+      - http://security.gentoo.org/glsa/glsa-201206-15.xml
+      - http://www.securitytracker.com/id?1026823
+      - http://rhn.redhat.com/errata/RHSA-2012-0488.html
+      - https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A14763
+      - http://www.mandriva.com/security/advisories?name=MDVSA-2012:033
+      - http://lists.fedoraproject.org/pipermail/package-announce/2012-March/075987.html
+      - http://lists.fedoraproject.org/pipermail/package-announce/2012-March/075981.html
+      - http://lists.fedoraproject.org/pipermail/package-announce/2012-March/075619.html
+      - http://lists.fedoraproject.org/pipermail/package-announce/2012-March/075424.html
+      - http://www.debian.org/security/2012/dsa-2439
+      - http://rhn.redhat.com/errata/RHSA-2012-0407.html
+      - http://lists.opensuse.org/opensuse-security-announce/2012-04/msg00000.html
+    reported: 2012-03-22
     severity: ~
 cpansa_version: 2
-distribution: Redland
+distribution: Tk
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:01:52 2026
-  from: external_reports/libraptor.yml
-last_checked: 1790996512
-latest_version: v1.0.5.4
-repo: ~
+  date: Sun Nov 29 14:27:48 2026
+  from: external_reports/libpng.yml
+last_checked: 1795980468
+latest_version: 804.036
+repo: http://github.com/eserte/perl-tk

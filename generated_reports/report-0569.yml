@@ -1,36 +1,34 @@
 ---
 advisories:
   - affected_versions:
-      - '>=1.7.3.0,<=1.7.3.1'
+      - '>=1.7.17.0,<=1.7.17.1'
     cves:
-      - CVE-2014-3528
-    description: "Apache Subversion 1.0.0 through 1.7.x before 1.7.17 and 1.8.x before 1.8.10 uses an MD5 hash of the URL and authentication realm to store cached credentials, which makes it easier for remote servers to obtain the credentials via a crafted authentication realm.\n"
+      - CVE-2015-3187
+    description: "The svn_repos_trace_node_locations function in Apache Subversion before 1.7.21 and 1.8.x before 1.8.14, when path-based authorization is used, allows remote authenticated users to obtain sensitive path information by reading the history of a node that has been moved from a hidden path.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-vxf6-xw9g-6cfc
-    id: CPANSA-Alien-SVN-2014-3528-svn
+      - GHSA-c79q-h5wc-3724
+    id: CPANSA-Alien-SVN-2015-3187-svn
     references:
-      - http://subversion.apache.org/security/CVE-2014-3528-advisory.txt
-      - http://www.ubuntu.com/usn/USN-2316-1
-      - http://secunia.com/advisories/60722
-      - http://lists.opensuse.org/opensuse-updates/2014-08/msg00038.html
-      - http://lists.apple.com/archives/security-announce/2015/Mar/msg00003.html
-      - https://support.apple.com/HT204427
-      - http://rhn.redhat.com/errata/RHSA-2015-0166.html
-      - http://rhn.redhat.com/errata/RHSA-2015-0165.html
-      - http://www.oracle.com/technetwork/topics/security/bulletinoct2015-2511968.html
-      - http://www.securityfocus.com/bid/68995
-      - http://secunia.com/advisories/59584
-      - http://secunia.com/advisories/59432
+      - http://www.securitytracker.com/id/1033215
+      - http://subversion.apache.org/security/CVE-2015-3187-advisory.txt
+      - http://www.debian.org/security/2015/dsa-3331
+      - http://lists.opensuse.org/opensuse-updates/2015-08/msg00022.html
+      - http://rhn.redhat.com/errata/RHSA-2015-1633.html
+      - https://support.apple.com/HT206172
+      - http://lists.apple.com/archives/security-announce/2016/Mar/msg00003.html
+      - http://www.securityfocus.com/bid/76273
+      - http://rhn.redhat.com/errata/RHSA-2015-1742.html
+      - http://www.ubuntu.com/usn/USN-2721-1
       - https://security.gentoo.org/glsa/201610-05
-    reported: 2014-08-19
+    reported: 2015-08-12
     severity: ~
 cpansa_version: 2
 distribution: Alien-SVN
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:02:15 2026
+  date: Sun Nov 29 14:28:14 2026
   from: external_reports/svn.yml
-last_checked: 1790996535
+last_checked: 1795980494
 latest_version: v1.8.11.0
 repo: https://github.com/evalEmpire/Alien-SVN/

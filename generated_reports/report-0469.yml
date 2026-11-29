@@ -1,24 +1,29 @@
 ---
 advisories:
   - affected_versions:
-      - '>=0.20,<=0.21'
+      - '>0'
     cves:
-      - CVE-2020-8127
-    description: "Insufficient validation in cross-origin communication (postMessage) in reveal.js version 3.9.1 and earlier allow attackers to perform cross-site scripting attacks.\n"
+      - CVE-2024-38526
+    description: "pdoc provides API Documentation for Python Projects. Documentation generated with `pdoc --math` linked to JavaScript files from polyfill.io. The polyfill.io CDN has been sold and now serves malicious code. This issue has been fixed in pdoc 14.5.1.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-6vwx-mwp8-fh44
-    id: CPANSA-App-revealup-2020-8127-revealjs
+      - GHSA-5vgj-ggm4-fg62
+    id: CPANSA-Mojolicious-Plugin-LazyImage-2024-38526-polyfill
     references:
-      - https://hackerone.com/reports/691977
-    reported: 2020-02-28
-    severity: medium
+      - https://github.com/mitmproxy/pdoc/pull/703
+      - https://github.com/mitmproxy/pdoc/security/advisories/GHSA-5vgj-ggm4-fg62
+      - https://sansec.io/research/polyfill-supply-chain-attack
+      - https://github.com/briandfoy/cpan-security-advisory/issues/155
+      - https://github.com/sdondley/Mojo-DOM-Role-Analyzer/issues/10
+      - https://stackdiary.com/polyfill-compromise-hits-100000-sites-in-a-supply-chain-attack/
+    reported: 2024-06-26
+    severity: high
 cpansa_version: 2
-distribution: App-revealup
+distribution: Mojolicious-Plugin-LazyImage
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:01:59 2026
-  from: external_reports/reveal.yml
-last_checked: 1790996519
-latest_version: 0.23
-repo: https://github.com/yusukebe/App-revealup.git
+  date: Sun Nov 29 14:27:55 2026
+  from: external_reports/polyfill.yml
+last_checked: 1795980475
+latest_version: ~
+repo: ~

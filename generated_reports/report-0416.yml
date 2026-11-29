@@ -1,64 +1,34 @@
 ---
 advisories:
   - affected_versions:
-      - '>=6.0.12,<=6.2.9'
+      - '>=4.0.0.0,<=4.0.0.1'
     cves:
-      - CVE-2015-2325
-    description: "The compile_branch function in PCRE before 8.37 allows context-dependent attackers to compile incorrect code, cause a denial of service (out-of-bounds heap read and crash), or possibly have other unspecified impact via a regular expression with a group containing a forward reference repeated a large number of times within a repeated outer group that has a zero minimum quantifier.\n"
+      - CVE-2016-2851
+    description: "Integer overflow in proto.c in libotr before 4.1.1 on 64-bit platforms allows remote attackers to cause a denial of service (memory corruption and application crash) or execute arbitrary code via a series of large OTR messages, which triggers a heap-based buffer overflow.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-mwr9-2r49-jwhg
-    id: CPANSA-Perl6-Pugs-2015-2325-libpcre
+      - GHSA-p3jg-fm9x-hc9c
+    id: CPANSA-Alien-OTR-2016-2851-libotr
     references:
-      - https://bugs.exim.org/show_bug.cgi?id=1591
-      - https://fortiguard.com/zeroday/FG-VD-15-015
-      - http://lists.opensuse.org/opensuse-updates/2015-05/msg00014.html
-      - https://www.pcre.org/original/changelog.txt
-    reported: 2020-01-14
-    severity: high
-  - affected_versions:
-      - '>=6.0.12,<=6.2.9'
-    cves:
-      - CVE-2015-2326
-    description: "The pcre_compile2 function in PCRE before 8.37 allows context-dependent attackers to compile incorrect code and cause a denial of service (out-of-bounds read) via regular expression with a group containing both a forward referencing subroutine call and a recursive back reference, as demonstrated by \"((?+1)(\\1))/\".\n"
-    fixed_versions: []
-    github_security_advisory:
-      - GHSA-m793-2mj8-wj8q
-    id: CPANSA-Perl6-Pugs-2015-2326-libpcre
-    references:
-      - https://bugs.exim.org/show_bug.cgi?id=1592
-      - https://fortiguard.com/zeroday/FG-VD-15-016
-      - http://lists.opensuse.org/opensuse-updates/2015-05/msg00014.html
-      - https://www.pcre.org/original/changelog.txt
-    reported: 2020-01-14
-    severity: medium
-  - affected_versions:
-      - '>=6.0.12,<=6.2.9'
-    cves:
-      - CVE-2015-8382
-    description: "The match function in pcre_exec.c in PCRE before 8.37 mishandles the /(?:((abcd))|(((?:(?:(?:(?:abc|(?:abcdef))))b)abcdefghi)abc)|((*ACCEPT)))/ pattern and related patterns involving (*ACCEPT), which allows remote attackers to obtain sensitive information from process memory or cause a denial of service (partially initialized memory and application crash) via a crafted regular expression, as demonstrated by a JavaScript RegExp object encountered by Konqueror, aka ZDI-CAN-2547.\n"
-    fixed_versions: []
-    github_security_advisory:
-      - GHSA-h7q3-3hf3-hv3q
-    id: CPANSA-Perl6-Pugs-2015-8382-libpcre
-    references:
-      - https://bugs.exim.org/show_bug.cgi?id=1537
-      - http://vcs.pcre.org/pcre/code/trunk/ChangeLog?view=markup
-      - http://vcs.pcre.org/pcre/code/trunk/pcre_exec.c?r1=1502&r2=1510
-      - https://bugzilla.redhat.com/show_bug.cgi?id=1187225
-      - http://www.openwall.com/lists/oss-security/2015/08/04/3
-      - http://www.openwall.com/lists/oss-security/2015/11/29/1
-      - http://git.php.net/?p=php-src.git;a=commit;h=c351b47ce85a3a147cfa801fa9f0149ab4160834
-      - http://www.securityfocus.com/bid/76157
-      - https://bto.bluecoat.com/security-advisory/sa128
-    reported: 2015-12-02
-    severity: ~
+      - https://www.x41-dsec.de/lab/advisories/x41-2016-001-libotr/
+      - http://www.debian.org/security/2016/dsa-3512
+      - http://lists.opensuse.org/opensuse-security-announce/2016-03/msg00021.html
+      - https://lists.cypherpunks.ca/pipermail/otr-users/2016-March/002581.html
+      - http://seclists.org/fulldisclosure/2016/Mar/21
+      - http://www.securityfocus.com/bid/84285
+      - http://www.ubuntu.com/usn/USN-2926-1
+      - http://lists.opensuse.org/opensuse-security-announce/2016-03/msg00030.html
+      - https://security.gentoo.org/glsa/201701-10
+      - https://www.exploit-db.com/exploits/39550/
+      - http://www.securityfocus.com/archive/1/537745/100/0/threaded
+    reported: 2016-04-07
+    severity: critical
 cpansa_version: 2
-distribution: Perl6-Pugs
+distribution: Alien-OTR
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:01:48 2026
-  from: external_reports/libpcre.yml
-last_checked: 1790996508
-latest_version: 6.2.13
-repo: ~
+  date: Sun Nov 29 14:27:46 2026
+  from: external_reports/libotr.yml
+last_checked: 1795980466
+latest_version: 4.1.1.0
+repo: git://github.com/ajgb/alien-otr.git

@@ -1,44 +1,83 @@
 ---
 advisories:
   - affected_versions:
-      - 0.91
+      - '>=0.0.121700,<=0.140290'
     cves:
-      - CVE-2020-16093
-    description: "In LemonLDAP::NG (aka lemonldap-ng) through 2.0.8, validity of the X.509 certificate is not checked by default when connecting to remote LDAP backends, because the default configuration of the Net::LDAPS module for Perl is used.\n"
+      - CVE-2021-41182
+    description: "jQuery-UI is the official jQuery user interface library. Prior to version 1.13.0, accepting the value of the `altField` option of the Datepicker widget from untrusted sources may execute untrusted code. The issue is fixed in jQuery UI 1.13.0. Any string value passed to the `altField` option is now treated as a CSS selector. A workaround is to not accept the value of the `altField` option from untrusted sources.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-9c48-27fx-7952
-    id: CPANSA-Lemonldap-NG-Common-2020-16093-lemonldap
+      - GHSA-9gj3-hwp5-pmwc
+    id: CPANSA-Yukki-2021-41182-jqueryui
     references:
-      - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/2250
-      - https://rt.cpan.org/Ticket/Display.html?id=131045
-      - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/blob/master/changelog
-      - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/blob/master/changelog
-    reported: 2022-07-18
-    severity: ~
+      - https://github.com/jquery/jquery-ui/security/advisories/GHSA-9gj3-hwp5-pmwc
+      - https://github.com/jquery/jquery-ui/pull/1954/commits/6809ce843e5ac4128108ea4c15cbc100653c2b63
+      - https://blog.jqueryui.com/2021/10/jquery-ui-1-13-0-released/
+      - https://security.netapp.com/advisory/ntap-20211118-0004/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/O74SXYY7RGXREQDQUDQD4BPJ4QQTD2XQ/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/SNXA7XRKGINWSUIPIZ6ZBCTV6N3KSHES/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/NXIUUBRVLA4E7G7MMIKCEN75YN7UFERW/
+      - https://www.drupal.org/sa-contrib-2022-004
+      - https://www.drupal.org/sa-core-2022-002
+      - https://lists.debian.org/debian-lts-announce/2022/01/msg00014.html
+      - https://www.oracle.com/security-alerts/cpuapr2022.html
+      - https://www.tenable.com/security/tns-2022-09
+    reported: 2021-10-26
+    severity: medium
   - affected_versions:
-      - 0.91
+      - '>=0.0.121700,<=0.140290'
     cves:
-      - CVE-2020-24660
-    description: "An issue was discovered in LemonLDAP::NG through 2.0.8, when NGINX is used. An attacker may bypass URL-based access control to protected Virtual Hosts by submitting a non-normalized URI. This also affects versions before 0.5.2 of the \"Lemonldap::NG handler for Node.js\" package.\n"
+      - CVE-2021-41183
+    description: "jQuery-UI is the official jQuery user interface library. Prior to version 1.13.0, accepting the value of various `*Text` options of the Datepicker widget from untrusted sources may execute untrusted code. The issue is fixed in jQuery UI 1.13.0. The values passed to various `*Text` options are now always treated as pure text, not HTML. A workaround is to not accept the value of the `*Text` options from untrusted sources.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-x44x-r84w-8v67
-    id: CPANSA-Lemonldap-NG-Common-2020-24660-lemonldap
+      - GHSA-j7qv-pgf6-hvh4
+    id: CPANSA-Yukki-2021-41183-jqueryui
     references:
-      - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/2290
-      - https://www.debian.org/security/2020/dsa-4762
-      - https://github.com/LemonLDAPNG/node-lemonldap-ng-handler/releases/tag/0.5.2
-      - https://github.com/LemonLDAPNG/node-lemonldap-ng-handler/security/advisories/GHSA-x44x-r84w-8v67
-      - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/blob/master/changelog
-    reported: 2020-09-14
-    severity: critical
+      - https://bugs.jqueryui.com/ticket/15284
+      - https://github.com/jquery/jquery-ui/pull/1953
+      - https://github.com/jquery/jquery-ui/security/advisories/GHSA-j7qv-pgf6-hvh4
+      - https://blog.jqueryui.com/2021/10/jquery-ui-1-13-0-released/
+      - https://security.netapp.com/advisory/ntap-20211118-0004/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/O74SXYY7RGXREQDQUDQD4BPJ4QQTD2XQ/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/SNXA7XRKGINWSUIPIZ6ZBCTV6N3KSHES/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/NXIUUBRVLA4E7G7MMIKCEN75YN7UFERW/
+      - https://www.drupal.org/sa-contrib-2022-004
+      - https://www.drupal.org/sa-core-2022-001
+      - https://www.drupal.org/sa-core-2022-002
+      - https://lists.debian.org/debian-lts-announce/2022/01/msg00014.html
+      - https://www.oracle.com/security-alerts/cpuapr2022.html
+      - https://www.tenable.com/security/tns-2022-09
+    reported: 2021-10-26
+    severity: medium
+  - affected_versions:
+      - '>=0.0.121700,<=0.140290'
+    cves:
+      - CVE-2021-41184
+    description: "jQuery-UI is the official jQuery user interface library. Prior to version 1.13.0, accepting the value of the `of` option of the `.position()` util from untrusted sources may execute untrusted code. The issue is fixed in jQuery UI 1.13.0. Any string value passed to the `of` option is now treated as a CSS selector. A workaround is to not accept the value of the `of` option from untrusted sources.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-gpqq-952q-5327
+    id: CPANSA-Yukki-2021-41184-jqueryui
+    references:
+      - https://github.com/jquery/jquery-ui/commit/effa323f1505f2ce7a324e4f429fa9032c72f280
+      - https://github.com/jquery/jquery-ui/security/advisories/GHSA-gpqq-952q-5327
+      - https://blog.jqueryui.com/2021/10/jquery-ui-1-13-0-released/
+      - https://security.netapp.com/advisory/ntap-20211118-0004/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/O74SXYY7RGXREQDQUDQD4BPJ4QQTD2XQ/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/SNXA7XRKGINWSUIPIZ6ZBCTV6N3KSHES/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/NXIUUBRVLA4E7G7MMIKCEN75YN7UFERW/
+      - https://www.drupal.org/sa-core-2022-001
+      - https://www.oracle.com/security-alerts/cpuapr2022.html
+      - https://www.tenable.com/security/tns-2022-09
+    reported: 2021-10-26
+    severity: medium
 cpansa_version: 2
-distribution: Lemonldap-NG-Common
+distribution: Yukki
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:00:52 2026
-  from: external_reports/lemonldap.yml
-last_checked: 1790996452
-latest_version: v2.23.4
-repo: ~
+  date: Sun Nov 29 14:26:51 2026
+  from: external_reports/jqueryui.yml
+last_checked: 1795980411
+latest_version: 0.140290
+repo: git://github.com/zostay/Yukki.git

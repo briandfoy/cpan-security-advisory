@@ -1,34 +1,42 @@
 ---
 advisories:
   - affected_versions:
-      - ==4.1.0.0
+      - '>=0.01,<=0.02'
     cves:
-      - CVE-2016-2851
-    description: "Integer overflow in proto.c in libotr before 4.1.1 on 64-bit platforms allows remote attackers to cause a denial of service (memory corruption and application crash) or execute arbitrary code via a series of large OTR messages, which triggers a heap-based buffer overflow.\n"
+      - CVE-2018-8098
+    description: "Integer overflow in the index.c:read_entry() function while decompressing a compressed prefix length in libgit2 before v0.26.2 allows an attacker to cause a denial of service (out-of-bounds read) via a crafted repository index file.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-p3jg-fm9x-hc9c
-    id: CPANSA-Alien-OTR-2016-2851-libotr
+      - GHSA-m334-hpp6-wjh3
+    id: CPANSA-Git-XS-2018-8098-libgit2
     references:
-      - https://www.x41-dsec.de/lab/advisories/x41-2016-001-libotr/
-      - http://www.debian.org/security/2016/dsa-3512
-      - http://lists.opensuse.org/opensuse-security-announce/2016-03/msg00021.html
-      - https://lists.cypherpunks.ca/pipermail/otr-users/2016-March/002581.html
-      - http://seclists.org/fulldisclosure/2016/Mar/21
-      - http://www.securityfocus.com/bid/84285
-      - http://www.ubuntu.com/usn/USN-2926-1
-      - http://lists.opensuse.org/opensuse-security-announce/2016-03/msg00030.html
-      - https://security.gentoo.org/glsa/201701-10
-      - https://www.exploit-db.com/exploits/39550/
-      - http://www.securityfocus.com/archive/1/537745/100/0/threaded
-    reported: 2016-04-07
-    severity: critical
+      - https://libgit2.github.com/security/
+      - https://github.com/libgit2/libgit2/commit/3db1af1f370295ad5355b8f64b865a2a357bcac0
+      - https://github.com/libgit2/libgit2/commit/3207ddb0103543da8ad2139ec6539f590f9900c1
+      - https://lists.debian.org/debian-lts-announce/2022/03/msg00031.html
+    reported: 2018-03-14
+    severity: medium
+  - affected_versions:
+      - '>=0.01,<=0.02'
+    cves:
+      - CVE-2018-8099
+    description: "Incorrect returning of an error code in the index.c:read_entry() function leads to a double free in libgit2 before v0.26.2, which allows an attacker to cause a denial of service via a crafted repository index file.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-mhmm-r9x5-v638
+    id: CPANSA-Git-XS-2018-8099-libgit2
+    references:
+      - https://libgit2.github.com/security/
+      - https://github.com/libgit2/libgit2/commit/58a6fe94cb851f71214dbefac3f9bffee437d6fe
+      - https://lists.debian.org/debian-lts-announce/2022/03/msg00031.html
+    reported: 2018-03-14
+    severity: medium
 cpansa_version: 2
-distribution: Alien-OTR
+distribution: Git-XS
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:01:48 2026
-  from: external_reports/libotr.yml
-last_checked: 1790996508
-latest_version: 4.1.1.0
-repo: git://github.com/ajgb/alien-otr.git
+  date: Sun Nov 29 14:27:46 2026
+  from: external_reports/libgit2.yml
+last_checked: 1795980466
+latest_version: 0.02
+repo: ~

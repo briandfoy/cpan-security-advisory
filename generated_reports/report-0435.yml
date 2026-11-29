@@ -1,7 +1,7 @@
 ---
 advisories:
   - affected_versions:
-      - '>=0.01,<=0.10'
+      - '>=0.14'
     cves:
       - CVE-2016-6129
     description: "The rsa_verify_hash_ex function in rsa_verify_hash.c in LibTomCrypt, as used in OP-TEE before 2.2.0, does not validate that the message length is equal to the ASN.1 encoded data length, which makes it easier for remote attackers to forge RSA signatures or public certificates by leveraging a Bleichenbacher signature forgery attack.\n"
@@ -19,8 +19,8 @@ cpansa_version: 2
 distribution: Net-Dropbear
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:01:54 2026
+  date: Sun Nov 29 14:27:49 2026
   from: external_reports/libtomcrypt.yml
-last_checked: 1790996514
+last_checked: 1795980469
 latest_version: 0.16
 repo: https://github.com/atrodo/Net-Dropbear.git

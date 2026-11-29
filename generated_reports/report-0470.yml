@@ -1,7 +1,7 @@
 ---
 advisories:
   - affected_versions:
-      - ==0.22
+      - '>=0.01,<=0.19'
     cves:
       - CVE-2022-0776
     description: "Cross-site Scripting (XSS) - DOM in GitHub repository hakimel/reveal.js prior to 4.3.0.\n"
@@ -20,8 +20,8 @@ cpansa_version: 2
 distribution: App-revealup
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:01:59 2026
+  date: Sun Nov 29 14:27:55 2026
   from: external_reports/reveal.yml
-last_checked: 1790996519
+last_checked: 1795980475
 latest_version: 0.23
 repo: https://github.com/yusukebe/App-revealup.git

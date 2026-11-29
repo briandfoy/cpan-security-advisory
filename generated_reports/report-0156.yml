@@ -1,14 +1,14 @@
 ---
 advisories:
   - affected_versions:
-      - 0.63
+      - 2.0.8
     cves:
       - CVE-2020-16093
     description: "In LemonLDAP::NG (aka lemonldap-ng) through 2.0.8, validity of the X.509 certificate is not checked by default when connecting to remote LDAP backends, because the default configuration of the Net::LDAPS module for Perl is used.\n"
     fixed_versions: []
     github_security_advisory:
       - GHSA-9c48-27fx-7952
-    id: CPANSA-Lemonldap-NG-Handler-2020-16093-lemonldap
+    id: CPANSA-Lemonldap-NG-Common-2020-16093-lemonldap
     references:
       - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/2250
       - https://rt.cpan.org/Ticket/Display.html?id=131045
@@ -17,14 +17,14 @@ advisories:
     reported: 2022-07-18
     severity: ~
   - affected_versions:
-      - 0.63
+      - 2.0.8
     cves:
       - CVE-2020-24660
     description: "An issue was discovered in LemonLDAP::NG through 2.0.8, when NGINX is used. An attacker may bypass URL-based access control to protected Virtual Hosts by submitting a non-normalized URI. This also affects versions before 0.5.2 of the \"Lemonldap::NG handler for Node.js\" package.\n"
     fixed_versions: []
     github_security_advisory:
       - GHSA-x44x-r84w-8v67
-    id: CPANSA-Lemonldap-NG-Handler-2020-24660-lemonldap
+    id: CPANSA-Lemonldap-NG-Common-2020-24660-lemonldap
     references:
       - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/2290
       - https://www.debian.org/security/2020/dsa-4762
@@ -34,11 +34,11 @@ advisories:
     reported: 2020-09-14
     severity: critical
 cpansa_version: 2
-distribution: Lemonldap-NG-Handler
+distribution: Lemonldap-NG-Common
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:01:03 2026
+  date: Sun Nov 29 14:27:02 2026
   from: external_reports/lemonldap.yml
-last_checked: 1790996463
+last_checked: 1795980422
 latest_version: v2.23.4
 repo: ~

@@ -1,24 +1,24 @@
 ---
 advisories:
   - affected_versions:
-      - '>=0.09,<=0.10'
+      - '>=5.002_001'
     cves:
-      - CVE-2021-23432
-    description: "This affects all versions of package mootools. This is due to the ability to pass untrusted input to Object.merge()\n"
+      - CVE-2018-12913
+    description: "In Miniz 2.0.7, tinfl_decompress in miniz_tinfl.c has an infinite loop because sym2 and counter can both remain equal to zero.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-x6hx-7gh3-3q98
-    id: CPANSA-Perldoc-Server-2021-23432-mootools
+      - GHSA-prfm-chh2-jj5h
+    id: CPANSA-Sereal-Decoder-2018-12913-miniz
     references:
-      - https://snyk.io/vuln/SNYK-JS-MOOTOOLS-1325536
-    reported: 2021-08-24
-    severity: critical
+      - https://github.com/richgel999/miniz/issues/90
+    reported: 2018-06-27
+    severity: high
 cpansa_version: 2
-distribution: Perldoc-Server
+distribution: Sereal-Decoder
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:01:55 2026
-  from: external_reports/mootools.yml
-last_checked: 1790996515
-latest_version: 0.10
-repo: ~
+  date: Sun Nov 29 14:27:50 2026
+  from: external_reports/miniz.yml
+last_checked: 1795980470
+latest_version: 7.009
+repo: git://github.com/Sereal/Sereal.git

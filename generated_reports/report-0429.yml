@@ -1,7 +1,7 @@
 ---
 advisories:
   - affected_versions:
-      - '==1.0.5.2,==1.0.5.3'
+      - '==0.9.13,==0.9.13.2'
     cves:
       - CVE-2012-0037
     description: "Redland Raptor (aka libraptor) before 2.0.7, as used by OpenOffice 3.3 and 3.4 Beta, LibreOffice before 3.4.6 and 3.5.x before 3.5.1, and other products, allows user-assisted remote attackers to read arbitrary files via a crafted XML external entity (XXE) declaration and reference in an RDF document.\n"
@@ -47,8 +47,8 @@ cpansa_version: 2
 distribution: Redland
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:01:53 2026
+  date: Sun Nov 29 14:27:48 2026
   from: external_reports/libraptor.yml
-last_checked: 1790996513
+last_checked: 1795980468
 latest_version: v1.0.5.4
 repo: ~

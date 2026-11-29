@@ -1,45 +1,27 @@
 ---
 advisories:
   - affected_versions:
-      - '>=1.00,<=1.10'
+      - '>=2.028008,<=2.052002'
     cves:
-      - CVE-2016-4570
-    description: "The mxmlDelete function in mxml-node.c in mxml 2.9, 2.7, and possibly earlier allows remote attackers to cause a denial of service (stack consumption) via crafted xml file.\n"
+      - CVE-2022-24785
+    description: "Moment.js is a JavaScript date library for parsing, validating, manipulating, and formatting dates. A path traversal vulnerability impacts npm (server) users of Moment.js between versions 1.0.1 and 2.29.1, especially if a user-provided locale string is directly used to switch moment locale. This problem is patched in 2.29.2, and the patch can be applied to all affected versions. As a workaround, sanitize the user-provided locale name before passing it to Moment.js.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-73qc-88cx-hqmh
-    id: CPANSA-Win32-File-Summary-2016-4570-mxml
+      - GHSA-8hfj-j24r-96c4
+    id: CPANSA-App-Netdisco-2022-24785-momentjs
     references:
-      - https://bugzilla.redhat.com/show_bug.cgi?id=1334648
-      - http://www.openwall.com/lists/oss-security/2016/05/11/14
-      - http://www.openwall.com/lists/oss-security/2016/05/09/16
-      - http://www.securityfocus.com/bid/90315
-      - https://lists.debian.org/debian-lts-announce/2019/01/msg00018.html
-    reported: 2017-02-03
-    severity: medium
-  - affected_versions:
-      - '>=1.00,<=1.10'
-    cves:
-      - CVE-2016-4571
-    description: "The mxml_write_node function in mxml-file.c in mxml 2.9, 2.7, and possibly earlier allows remote attackers to cause a denial of service (stack consumption) via crafted xml file.\n"
-    fixed_versions: []
-    github_security_advisory:
-      - GHSA-r5m9-xhw7-f4vr
-    id: CPANSA-Win32-File-Summary-2016-4571-mxml
-    references:
-      - https://bugzilla.redhat.com/show_bug.cgi?id=1334648
-      - http://www.openwall.com/lists/oss-security/2016/05/11/14
-      - http://www.openwall.com/lists/oss-security/2016/05/09/16
-      - http://www.securityfocus.com/bid/90315
-      - https://lists.debian.org/debian-lts-announce/2019/01/msg00018.html
-    reported: 2017-02-03
-    severity: medium
+      - https://github.com/moment/moment/commit/4211bfc8f15746be4019bba557e29a7ba83d54c5
+      - https://github.com/moment/moment/security/advisories/GHSA-8hfj-j24r-96c4
+      - https://www.tenable.com/security/tns-2022-09
+      - https://security.netapp.com/advisory/ntap-20220513-0006/
+    reported: 2022-04-04
+    severity: high
 cpansa_version: 2
-distribution: Win32-File-Summary
+distribution: App-Netdisco
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:01:55 2026
-  from: external_reports/mxml.yml
-last_checked: 1790996515
-latest_version: 0.01
-repo: ~
+  date: Sun Nov 29 14:27:50 2026
+  from: external_reports/momentjs.yml
+last_checked: 1795980470
+latest_version: 2.121000
+repo: https://github.com/netdisco/netdisco

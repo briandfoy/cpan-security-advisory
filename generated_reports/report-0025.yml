@@ -1,25 +1,29 @@
 ---
 advisories:
   - affected_versions:
-      - '>=0.11,<=0.13'
+      - '>=0.01,<=0.07'
     cves:
-      - CVE-2020-36254
-    description: "scp.c in Dropbear before 2020.79 mishandles the filename of . or an empty filename, a related issue to CVE-2018-20685.\n"
+      - CVE-2018-15599
+    description: "The recv_msg_userauth_request function in svr-auth.c in Dropbear through 2018.76 is prone to a user enumeration vulnerability because username validity affects how fields in SSH_MSG_USERAUTH messages are handled, a similar issue to CVE-2018-15473 in an unrelated codebase.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-36m7-j2mr-5864
-    id: CPANSA-Net-Dropbear-2020-36254-dropbear
+      - GHSA-g4h3-rm2q-r287
+    id: CPANSA-Net-Dropbear-2018-15599-dropbear
     references:
       - https://metacpan.org/release/ATRODO/Net-Dropbear-0.15/changes
-      - https://github.com/mkj/dropbear/commit/8f8a3dff705fad774a10864a2e3dbcfa9779ceff
-    reported: 2021-02-25
-    severity: high
+      - http://lists.ucc.gu.uwa.edu.au/pipermail/dropbear/2018q3/002108.html
+      - http://lists.ucc.gu.uwa.edu.au/pipermail/dropbear/2018q3/002109.html
+      - https://lists.debian.org/debian-lts-announce/2018/08/msg00026.html
+      - https://matt.ucc.asn.au/dropbear/CHANGES
+      - https://old.reddit.com/r/blackhat/comments/97ywnm/openssh_username_enumeration/e4e05n2/
+    reported: 2018-08-20
+    severity: critical
 cpansa_version: 2
 distribution: Net-Dropbear
 generated:
   by: util/invert-third-party.pl
-  date: Fri Oct  2 23:00:41 2026
+  date: Sun Nov 29 14:26:40 2026
   from: external_reports/dropbear.yml
-last_checked: 1790996441
+last_checked: 1795980400
 latest_version: 0.16
 repo: https://github.com/atrodo/Net-Dropbear.git
