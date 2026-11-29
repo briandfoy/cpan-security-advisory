@@ -1,0 +1,35 @@
+---
+advisories:
+- affected_versions:
+  - '>0'
+  cves:
+  - CVE-2026-122093
+  description: |-
+    Strong::Random versions through 0.96 for Perl allow every later rand output to be predicted from three earlier ones.
+
+    The generator keeps its state in a single number. Each call multiplies the state by a factor derived from it, and the returned digits encode that factor, so three consecutive outputs determine the state however the generator was seeded. Outputs are also biased: the first digit after the decimal point is never zero, so rand(256) never returns 1 to 24.
+
+    An attacker who sees three consecutive outputs can predict the tokens, passwords or key bytes that the same object later issues to other users.
+  fixed_versions: []
+  github_security_advisory:
+  - GHSA-7mj4-4983-2353
+  id: CPANSA-Strong-Random-2026-122093
+  references:
+  - https://metacpan.org/release/TRUNAEV/Strong-Random-0.96/source/lib/Strong/Random.pm
+  - http://www.openwall.com/lists/oss-security/2026/11/25/1
+  - http://www.openwall.com/lists/oss-security/2026/11/26/2
+  - http://www.openwall.com/lists/oss-security/2026/11/27/11
+  - http://www.openwall.com/lists/oss-security/2026/11/27/3
+  - http://www.openwall.com/lists/oss-security/2026/11/27/4
+  - http://www.openwall.com/lists/oss-security/2026/11/27/5
+  - http://www.openwall.com/lists/oss-security/2026/11/27/6
+  - http://www.openwall.com/lists/oss-security/2026/11/27/7
+  - http://www.openwall.com/lists/oss-security/2026/11/27/8
+  reported: 2026-11-25
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: Strong-Random
+last_checked: 1795980252
+latest_version: '0.96'
+metacpan: https://metacpan.org/pod/Strong::Random
