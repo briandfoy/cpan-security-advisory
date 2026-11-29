@@ -1,0 +1,29 @@
+---
+advisories:
+- affected_versions:
+  - <2.049
+  cves:
+  - CVE-2026-135092
+  description: |-
+    PDF::API2 versions before 2.049 for Perl allow unbounded recursion via circular cross-reference chains in readxrtr.
+
+    When a PDF is opened, readxrtr reads each cross-reference table and calls itself on the offset in the trailer's /Prev entry. Nothing records which offsets it has already read, so a /Prev entry pointing back to an earlier table, or to its own, makes it recurse without end.
+
+    An attacker who supplies a crafted PDF can cause a denial of service in any application that opens it.
+  fixed_versions:
+  - '>=2.049'
+  github_security_advisory:
+  - GHSA-qg33-xj3j-9x4q
+  id: CPANSA-PDF-API2-2026-135092
+  references:
+  - https://github.com/ssimms/pdfapi2/commit/70a5ab29638bd92205ecc5186ca8728609f0f706.patch
+  - https://metacpan.org/release/SSIMMS/PDF-API2-2.049/changes
+  - http://www.openwall.com/lists/oss-security/2026/11/25/12
+  reported: 2026-11-25
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: PDF-API2
+last_checked: 1795980274
+latest_version: '2.049'
+metacpan: https://metacpan.org/pod/PDF::API2
