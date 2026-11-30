@@ -1,5 +1,8 @@
 # Changes for CPANSA::DB
 
+20261129.002 2026-11-30T04:03:07Z
+	* data update for 2026-11-29
+
 20261123.005 2026-11-23T19:40:07Z
 	* regenerate data after special cases for MIME-tools (#452)
 
