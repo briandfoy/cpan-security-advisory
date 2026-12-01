@@ -1,0 +1,31 @@
+---
+advisories:
+- affected_versions:
+  - <1.901
+  cves:
+  - CVE-2026-137097
+  description: |-
+    Net::WoRMS versions before 1.901 for Perl allow SQL injection via SOAP response fields in the SQL output of printRecord.
+
+    Net::WoRMS is a tool for querying the World Register of Marine Species (WoRMS).
+
+    The SQL output format writes each record from the WoRMS SOAP service as an INSERT statement. String values escape ' as \', which standard SQL does not treat as an escape, and backslashes are left as they are. The AphiaID and valid_AphiaID values are written unquoted with no numeric check. The default endpoint uses plain HTTP.
+
+    An attacker who controls the SOAP response, including anyone on the network path to the default endpoint, can run arbitrary SQL when the generated script is loaded into a database.
+  fixed_versions:
+  - '>=1.901'
+  github_security_advisory:
+  - GHSA-3mp5-65q2-3mpp
+  id: CPANSA-Net-WoRMS-2026-137097
+  references:
+  - https://metacpan.org/release/HUCKFINN/Net-WoRMS-1.901/diff/HUCKFINN/Net-WoRMS-1.9
+  - https://metacpan.org/release/HUCKFINN/Net-WoRMS-1.901/source/CHANGELOG
+  - http://www.openwall.com/lists/oss-security/2026/11/30/23
+  reported: 2026-11-30
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: Net-WoRMS
+last_checked: 1796108033
+latest_version: '1.901'
+metacpan: https://metacpan.org/pod/Net::WoRMS
