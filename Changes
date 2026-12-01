@@ -1,5 +1,8 @@
 # Changes for CPANSA::DB
 
+20261201.001 2026-12-01T07:20:44Z
+	* regenerate database after data cleansing for lemonldap (#453)
+
 20261129.002 2026-11-30T04:03:07Z
 	* data update for 2026-11-29
 
