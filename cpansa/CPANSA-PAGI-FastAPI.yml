@@ -1,0 +1,28 @@
+---
+advisories:
+- affected_versions:
+  - '>=1.0.0,<1.4.0'
+  cves:
+  - CVE-2026-130488
+  description: |-
+    PAGI::FastAPI versions from 1.0.0 before 1.4.0 for Perl serve requests without registered authentication or CSRF middleware in applications built with to_app.
+
+    add_middleware keeps middleware objects in a separate stack. These include PAGI::Middleware classes such as Auth::Basic, and the CSRF middleware that enable_csrf installs. to_app, the entry point the documentation deploys with, never applies that stack, and nothing warns that the middleware does not run. Middleware registered as a code reference is unaffected.
+
+    A remote attacker can call protected routes without credentials and forge cross-site state-changing requests.
+  fixed_versions:
+  - '>=1.4.0'
+  github_security_advisory:
+  - GHSA-3v72-xrq6-8x62
+  id: CPANSA-PAGI-FastAPI-2026-130488
+  references:
+  - https://metacpan.org/release/MANWAR/PAGI-FastAPI-v1.4.0/changes
+  - http://www.openwall.com/lists/oss-security/2026/11/29/5
+  reported: 2026-11-29
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: PAGI-FastAPI
+last_checked: 1796108072
+latest_version: v1.7.3
+metacpan: https://metacpan.org/pod/PAGI::FastAPI
