@@ -3,58 +3,37 @@ advisories:
   - affected_versions:
       - =1.37
     cves:
-      - CVE-2019-19242
-    description: "SQLite 3.30.1 mishandles pExpr->y.pTab, as demonstrated by the TK_COLUMN case in sqlite3ExprCodeTarget in expr.c.\n"
+      - CVE-2017-10989
+    description: "The getNodeSize function in ext/rtree/rtree.c in SQLite through 3.19.3, as used in GDAL and other products, mishandles undersized RTree blobs in a crafted database, leading to a heap-based buffer over-read or possibly unspecified other impact.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-565m-5c74-6h7v
-    id: CPANSA-DBD-SQLite-2019-19242-sqlite
+      - GHSA-rp6h-mxcc-96r2
+    id: CPANSA-DBD-SQLite-2017-10989-sqlite
     references:
-      - https://github.com/sqlite/sqlite/commit/57f7ece78410a8aae86aa4625fb7556897db384c
-      - https://usn.ubuntu.com/4205-1/
-      - https://www.oracle.com/security-alerts/cpuapr2020.html
-      - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
-    reported: 2019-11-27
-    severity: medium
-  - affected_versions:
-      - =1.37
-    cves:
-      - CVE-2018-3906
-    description: "An exploitable stack-based buffer overflow vulnerability exists in the retrieval of a database field in video-core's HTTP server of Samsung SmartThings Hub. The video-core process insecurely extracts the shard.videoHostURL field from its SQLite database, leading to a buffer overflow on the stack. An attacker can send an HTTP request to trigger this vulnerability.\n"
-    fixed_versions: []
-    github_security_advisory:
-      - GHSA-q22m-9gr4-fmwj
-    id: CPANSA-DBD-SQLite-2018-3906-sqlite
-    references:
-      - https://talosintelligence.com/vulnerability_reports/TALOS-2018-0576
-    reported: 2018-09-21
-    severity: high
-  - affected_versions:
-      - =1.37
-    cves:
-      - CVE-2021-20227
-    description: "A flaw was found in SQLite's SELECT query functionality (src/select.c). This flaw allows an attacker who is capable of running SQL queries locally on the SQLite database to cause a denial of service or possible code execution by triggering a use-after-free. The highest threat from this vulnerability is to system availability.\n"
-    fixed_versions: []
-    github_security_advisory:
-      - GHSA-w586-cvch-p9ch
-    id: CPANSA-DBD-SQLite-2021-20227-sqlite
-    references:
-      - https://bugzilla.redhat.com/show_bug.cgi?id=1924886
-      - https://www.sqlite.org/releaselog/3_34_1.html
-      - https://security.gentoo.org/glsa/202103-04
-      - https://security.netapp.com/advisory/ntap-20210423-0010/
-      - https://www.oracle.com/security-alerts/cpuApr2021.html
-      - https://www.oracle.com//security-alerts/cpujul2021.html
-      - https://www.oracle.com/security-alerts/cpuoct2021.html
-      - https://security.gentoo.org/glsa/202210-40
-    reported: 2021-03-23
-    severity: medium
+      - https://sqlite.org/src/info/66de6f4a
+      - https://bugs.launchpad.net/ubuntu/+source/sqlite3/+bug/1700937
+      - https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=2405
+      - https://sqlite.org/src/vpatch?from=0db20efe201736b3&to=66de6f4a9504ec26
+      - http://marc.info/?l=sqlite-users&m=149933696214713&w=2
+      - http://www.securityfocus.com/bid/99502
+      - http://www.securitytracker.com/id/1039427
+      - https://support.apple.com/HT208144
+      - https://support.apple.com/HT208115
+      - https://support.apple.com/HT208113
+      - https://support.apple.com/HT208112
+      - http://www.oracle.com/technetwork/security-advisory/cpujul2018-4258247.html
+      - https://lists.debian.org/debian-lts-announce/2019/01/msg00009.html
+      - http://lists.opensuse.org/opensuse-security-announce/2019-05/msg00050.html
+      - https://usn.ubuntu.com/4019-1/
+      - https://usn.ubuntu.com/4019-2/
+    reported: 2017-07-07
+    severity: critical
 cpansa_version: 2
 distribution: DBD-SQLite
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:28:00 2026
+  date: Tue Dec  1 01:46:57 2026
   from: external_reports/sqlite.yml
-last_checked: 1795980480
+last_checked: 1796107617
 latest_version: 1.78
 repo: https://github.com/DBD-SQLite/DBD-SQLite

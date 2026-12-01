@@ -356,8 +356,8 @@ cpansa_version: 2
 distribution: Stardust
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:26:46 2026
+  date: Tue Dec  1 01:44:49 2026
   from: external_reports/jquery.yml
-last_checked: 1795980406
+last_checked: 1796107489
 latest_version: 0.08
 repo: ~

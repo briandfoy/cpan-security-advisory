@@ -55,8 +55,8 @@ cpansa_version: 2
 distribution: Archive-Unzip-Burst
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:28:15 2026
+  date: Tue Dec  1 01:47:11 2026
   from: external_reports/unzip.yml
-last_checked: 1795980495
+last_checked: 1796107631
 latest_version: 0.09
 repo: git://github.com/mohawk2/Archive-Unzip-Burst

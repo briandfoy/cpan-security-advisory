@@ -356,8 +356,8 @@ cpansa_version: 2
 distribution: Resource-Pack-jQuery
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:26:50 2026
+  date: Tue Dec  1 01:45:00 2026
   from: external_reports/jquery.yml
-last_checked: 1795980410
+last_checked: 1796107500
 latest_version: 0.01
 repo: ~

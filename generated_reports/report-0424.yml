@@ -3,42 +3,46 @@ advisories:
   - affected_versions:
       - '>=0.01,<=0.07'
     cves:
-      - CVE-2015-7981
-    description: "The png_convert_to_rfc1123 function in png.c in libpng 1.0.x before 1.0.64, 1.2.x before 1.2.54, and 1.4.x before 1.4.17 allows remote attackers to obtain sensitive process memory information via crafted tIME chunk data in an image file, which triggers an out-of-bounds read.\n"
+      - CVE-2013-6954
+    description: "The png_do_expand_palette function in libpng before 1.6.8 allows remote attackers to cause a denial of service (NULL pointer dereference and application crash) via (1) a PLTE chunk of zero bytes or (2) a NULL palette, related to pngrtran.c and pngset.c.'\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-fr3h-2jww-582m
-    id: CPANSA-Image-PNG-Simple-2015-7981-libpng
+      - GHSA-jqh6-vqxw-fcv3
+    id: CPANSA-Image-PNG-Simple-2013-6954-libpng
     references:
-      - http://sourceforge.net/projects/libpng/files/libpng14/1.4.17/
-      - http://sourceforge.net/p/libpng/bugs/241/
-      - http://sourceforge.net/projects/libpng/files/libpng10/1.0.64/
-      - http://www.openwall.com/lists/oss-security/2015/10/26/1
-      - http://www.debian.org/security/2015/dsa-3399
-      - http://www.openwall.com/lists/oss-security/2015/10/26/3
-      - http://www.ubuntu.com/usn/USN-2815-1
-      - http://sourceforge.net/projects/libpng/files/libpng12/1.2.54/
-      - http://rhn.redhat.com/errata/RHSA-2015-2595.html
-      - http://rhn.redhat.com/errata/RHSA-2015-2594.html
-      - http://www.oracle.com/technetwork/topics/security/bulletinjul2016-3090568.html
-      - http://www.oracle.com/technetwork/topics/security/linuxbulletinoct2015-2719645.html
-      - https://access.redhat.com/errata/RHSA-2016:1430
-      - http://www.securityfocus.com/bid/77304
-      - http://lists.opensuse.org/opensuse-security-announce/2015-11/msg00033.html
-      - http://lists.fedoraproject.org/pipermail/package-announce/2015-November/172647.html
-      - http://lists.opensuse.org/opensuse-updates/2015-11/msg00160.html
-      - http://www.securitytracker.com/id/1034393
-      - http://lists.fedoraproject.org/pipermail/package-announce/2015-November/172663.html
-      - http://lists.fedoraproject.org/pipermail/package-announce/2015-November/172620.html
-      - https://security.gentoo.org/glsa/201611-08
-    reported: 2015-11-24
+      - http://www.libpng.org/pub/png/libpng.html
+      - http://sourceforge.net/p/libpng/code/ci/1faa6ff32c648acfe3cf30a58d31d7aebc24968c
+      - http://www.kb.cert.org/vuls/id/650142
+      - https://bugzilla.redhat.com/show_bug.cgi?id=1045561
+      - http://sourceforge.net/projects/libpng/files/libpng16/1.6.8/
+      - http://www.mandriva.com/security/advisories?name=MDVSA-2014:035
+      - http://lists.fedoraproject.org/pipermail/package-announce/2014-February/128098.html
+      - http://lists.fedoraproject.org/pipermail/package-announce/2014-February/128099.html
+      - http://lists.fedoraproject.org/pipermail/package-announce/2014-February/127947.html
+      - http://lists.fedoraproject.org/pipermail/package-announce/2014-February/127952.html
+      - http://advisories.mageia.org/MGASA-2014-0075.html
+      - http://www.securityfocus.com/bid/64493
+      - http://lists.fedoraproject.org/pipermail/package-announce/2014-February/128114.html
+      - http://lists.opensuse.org/opensuse-updates/2014-01/msg00071.html
+      - http://www.oracle.com/technetwork/topics/security/cpuapr2014-1972952.html
+      - http://www-01.ibm.com/support/docview.wss?uid=swg21672080
+      - http://www-01.ibm.com/support/docview.wss?uid=swg21676746
+      - http://secunia.com/advisories/58974
+      - http://secunia.com/advisories/59058
+      - https://www.ibm.com/support/docview.wss?uid=swg21675973
+      - http://security.gentoo.org/glsa/glsa-201406-32.xml
+      - http://marc.info/?l=bugtraq&m=140852974709252&w=2
+      - http://marc.info/?l=bugtraq&m=140852886808946&w=2
+      - https://access.redhat.com/errata/RHSA-2014:0414
+      - https://access.redhat.com/errata/RHSA-2014:0413
+    reported: 2014-01-12
     severity: ~
 cpansa_version: 2
 distribution: Image-PNG-Simple
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:27:47 2026
+  date: Tue Dec  1 01:46:31 2026
   from: external_reports/libpng.yml
-last_checked: 1795980467
+last_checked: 1796107591
 latest_version: 0.07
 repo: ~

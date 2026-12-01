@@ -22,8 +22,8 @@ cpansa_version: 2
 distribution: MarpaX-ESLIF
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:27:47 2026
+  date: Tue Dec  1 01:46:30 2026
   from: external_reports/libpcre2.yml
-last_checked: 1795980467
+last_checked: 1796107590
 latest_version: 6.0.35.1
 repo: git://github.com/jddurand/c-marpaESLIFPerl.git

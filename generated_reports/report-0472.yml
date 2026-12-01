@@ -20,8 +20,8 @@ cpansa_version: 2
 distribution: App-revealup
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:27:55 2026
+  date: Tue Dec  1 01:46:45 2026
   from: external_reports/reveal.yml
-last_checked: 1795980475
+last_checked: 1796107605
 latest_version: 0.23
 repo: https://github.com/yusukebe/App-revealup.git

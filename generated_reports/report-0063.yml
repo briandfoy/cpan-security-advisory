@@ -356,8 +356,8 @@ cpansa_version: 2
 distribution: App-Netdisco
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:26:47 2026
+  date: Tue Dec  1 01:44:51 2026
   from: external_reports/jquery.yml
-last_checked: 1795980407
+last_checked: 1796107491
 latest_version: 2.121000
 repo: https://github.com/netdisco/netdisco

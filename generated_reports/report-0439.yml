@@ -17,8 +17,8 @@ cpansa_version: 2
 distribution: Sereal-Encoder
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:27:50 2026
+  date: Tue Dec  1 01:46:35 2026
   from: external_reports/miniz.yml
-last_checked: 1795980470
+last_checked: 1796107595
 latest_version: 7.009
 repo: git://github.com/Sereal/Sereal.git

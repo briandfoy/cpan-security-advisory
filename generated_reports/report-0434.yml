@@ -24,8 +24,8 @@ cpansa_version: 2
 distribution: Crypt-Sodium-XS
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:27:49 2026
+  date: Tue Dec  1 01:46:34 2026
   from: external_reports/libsodium.yml
-last_checked: 1795980469
+last_checked: 1796107594
 latest_version: 0.002000
 repo: ~

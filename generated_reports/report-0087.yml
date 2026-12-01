@@ -17,8 +17,8 @@ cpansa_version: 2
 distribution: WWW-ORCID
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:26:51 2026
+  date: Tue Dec  1 01:45:02 2026
   from: external_reports/jsoneditor.yml
-last_checked: 1795980411
+last_checked: 1796107502
 latest_version: 0.0402
 repo: https://github.com/LibreCat/WWW-ORCID.git

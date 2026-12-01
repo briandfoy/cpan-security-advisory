@@ -17,8 +17,8 @@ cpansa_version: 2
 distribution: SockJS
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:27:55 2026
+  date: Tue Dec  1 01:46:46 2026
   from: external_reports/sockjs.yml
-last_checked: 1795980475
+last_checked: 1796107606
 latest_version: 0.10
 repo: git://github.com/vti/sockjs-perl.git

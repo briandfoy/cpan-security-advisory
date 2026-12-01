@@ -18,8 +18,8 @@ cpansa_version: 2
 distribution: MySQL-Admin
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:26:37 2026
+  date: Tue Dec  1 01:44:35 2026
   from: external_reports/bootstrap-markdown.yml
-last_checked: 1795980397
+last_checked: 1796107475
 latest_version: 1.18
 repo: https://sourceforge.net/p/lindnerei/code/ci/master/tree/

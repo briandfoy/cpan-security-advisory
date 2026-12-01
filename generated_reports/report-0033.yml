@@ -18,8 +18,8 @@ cpansa_version: 2
 distribution: JavaScript-Duktape-XS
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:26:42 2026
+  date: Tue Dec  1 01:44:43 2026
   from: external_reports/duktape.yml
-last_checked: 1795980402
+last_checked: 1796107483
 latest_version: 0.000081
 repo: https://github.com/gonzus/JavaScript-Duktape-XS

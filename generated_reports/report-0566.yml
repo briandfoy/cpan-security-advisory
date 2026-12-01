@@ -29,8 +29,8 @@ cpansa_version: 2
 distribution: Alien-SVN
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:28:13 2026
+  date: Tue Dec  1 01:47:08 2026
   from: external_reports/svn.yml
-last_checked: 1795980493
+last_checked: 1796107628
 latest_version: v1.8.11.0
 repo: https://github.com/evalEmpire/Alien-SVN/

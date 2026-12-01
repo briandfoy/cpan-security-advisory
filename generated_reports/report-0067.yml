@@ -356,8 +356,8 @@ cpansa_version: 2
 distribution: Plack-Debugger
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:26:48 2026
+  date: Tue Dec  1 01:44:52 2026
   from: external_reports/jquery.yml
-last_checked: 1795980408
+last_checked: 1796107492
 latest_version: 0.03
 repo: https://github.com/stevan/p5-plack-debugger.git

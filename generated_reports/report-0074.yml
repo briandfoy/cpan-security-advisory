@@ -356,8 +356,8 @@ cpansa_version: 2
 distribution: Yote
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:26:49 2026
+  date: Tue Dec  1 01:44:54 2026
   from: external_reports/jquery.yml
-last_checked: 1795980409
+last_checked: 1796107494
 latest_version: 3.0
 repo: ~

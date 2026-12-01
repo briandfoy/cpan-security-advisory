@@ -37,8 +37,8 @@ cpansa_version: 2
 distribution: Git-XS
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:26:45 2026
+  date: Tue Dec  1 01:44:47 2026
   from: external_reports/http-parser.yml
-last_checked: 1795980405
+last_checked: 1796107487
 latest_version: 0.02
 repo: ~

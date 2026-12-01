@@ -1,7 +1,7 @@
 ---
 advisories:
   - affected_versions:
-      - 2.0.13
+      - ==2.0.13
     cves:
       - CVE-2021-40874
     description: "An issue was discovered in LemonLDAP::NG (aka lemonldap-ng) 2.0.13. When using the RESTServer plug-in to operate a REST password validation service (for another LemonLDAP::NG instance, for example) and using the Kerberos authentication method combined with another method with the Combination authentication plug-in, any password will be recognized as valid for an existing user.\n"
@@ -18,8 +18,8 @@ cpansa_version: 2
 distribution: Lemonldap-NG-Manager
 generated:
   by: util/invert-third-party.pl
-  date: Sun Nov 29 14:27:26 2026
+  date: Tue Dec  1 01:46:06 2026
   from: external_reports/lemonldap.yml
-last_checked: 1795980446
+last_checked: 1796107566
 latest_version: v2.23.4
 repo: ~
