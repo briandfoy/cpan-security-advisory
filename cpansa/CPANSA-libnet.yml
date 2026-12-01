@@ -1,0 +1,29 @@
+---
+advisories:
+- affected_versions:
+  - <3.17
+  cves:
+  - CVE-2026-40558
+  description: |-
+    Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.
+
+    The pasv method uses the IP address from the server's 227 reply for the data connection and never compares it with the control connection's peer.
+
+    A malicious FTP server can make the client open TCP connections to arbitrary hosts and ports, including internal addresses reachable only from the client.
+  fixed_versions:
+  - '>=3.17'
+  github_security_advisory:
+  - GHSA-gpfx-rpc3-h6c9
+  id: CPANSA-libnet-2026-40558
+  references:
+  - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch
+  - https://metacpan.org/release/SHAY/libnet-3.17/changes
+  - http://www.openwall.com/lists/oss-security/2026/11/29/7
+  reported: 2026-11-29
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: libnet
+last_checked: 1796108308
+latest_version: '3.17'
+metacpan: https://metacpan.org/pod/Net::FTP
