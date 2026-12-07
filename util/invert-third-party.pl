@@ -192,7 +192,7 @@ sub dump_reports ( $file, $data, $advisories, $perl_dist, $affected ) {
 		push $report{advisories}->@*, $advisory if defined $advisory;
 		}
 
-	my $output_file = yaml_dump(\%report);
+	my $output_file = yaml_dump(\%report, $data->{name});
 	}
 
 sub dumper { state $rc = require Data::Dumper; Data::Dumper->new([@_])->Indent(1)->Sortkeys(1)->Terse(1)->Useqq(1)->Dump }
@@ -233,20 +233,25 @@ sub version_is_affected ( $affected, $library_version ) {
 	state $rc = require CPAN::Audit::Version;
 	state $v  = CPAN::Audit::Version->new;
 
-	foreach my $range ( keys $affected->%* ) {
+	# a library version can fall in several ranges, so collect the
+	# advisories from all of them. Sort the ranges so the output is
+	# the same from run to run.
+	my( @matches, %seen );
+	foreach my $range ( sort keys $affected->%* ) {
 		my $is_a_problem = $v->in_range( $library_version, $range ) // 0;
 		no warnings qw(uninitialized);
 		verbose( "$is_a_problem <=  ($library_version) in ($range)" );
-		return $affected->{$range} if $is_a_problem;
+		next unless $is_a_problem;
+		push @matches, grep { ! $seen{$_}++ } $affected->{$range}->@*;
 		}
 
-	return;
+	return @matches ? \@matches : ();
 	}
 
-sub yaml_dump ( $report ) {
+sub yaml_dump ( $report, $library ) {
 	state $rc = require YAML;
-	state $n = 0;
-	my $file = sprintf '%s/report-%04d.yml', $Report_dir, ++$n;
+	state %n;
+	my $file = sprintf '%s/report-%s-%03d.yml', $Report_dir, $library, ++$n{$library};
 	#say "==== $file\n", dumper($report);
 	my $result = eval { YAML::DumpFile($file, $report) };
 	if( $@ ) { error( "error dumping $file: $@" ) }
