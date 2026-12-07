@@ -1,6 +1,8 @@
 use v5.42;
 use utf8;
-use lib qw(llib);
+use Cwd qw(abs_path);
+use FindBin qw($Bin);
+use lib abs_path("$Bin/../../util/lib");
 
 use Mojo::File;
 
