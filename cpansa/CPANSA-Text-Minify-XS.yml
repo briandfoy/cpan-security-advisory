@@ -19,6 +19,53 @@ advisories:
   - http://www.openwall.com/lists/oss-security/2026/04/27/5
   reported: 2026-04-27
   severity: ~
+- affected_versions:
+  - <0.7.10
+  cves:
+  - CVE-2026-145760
+  description: |-
+    Text::Minify::XS versions before 0.7.10 for Perl terminate the process when minify is called with a number or a reference.
+
+    Text::Minify::XS removes indentation and trailing whitespace from multi-line text.
+
+    minify and minify_ascii read the argument's string buffer directly, without converting a number or reference first. For such an argument the pointer and length are meaningless, and the call exits with an "Out of memory" error, or crashes, which eval cannot catch. minify_utf8 is an alias for minify.
+
+    An attacker who can send a number or a JSON boolean where an application expects a string, for example in a JSON request body passed to minify, can terminate the process.
+  fixed_versions:
+  - '>=0.7.10'
+  github_security_advisory:
+  - GHSA-mwfm-2hvh-rw4c
+  id: CPANSA-Text-Minify-XS-2026-145760
+  references:
+  - https://github.com/robrwo/Text-Minify-XS/commit/3459af7081e697cd0149845038be22b3194f674f.patch
+  - https://metacpan.org/release/RRWO/Text-Minify-XS-v0.7.10/changes
+  reported: 2026-12-06
+  severity: ''
+- affected_versions:
+  - '>=0.3.0,<0.7.10'
+  cves:
+  - CVE-2026-136756
+  description: |-
+    Text::Minify::XS versions from 0.3.0 before 0.7.10 for Perl have a heap buffer overflow in minify on malformed UTF-8 when utf8 warnings are disabled.
+
+    Text::Minify::XS removes indentation and trailing whitespace from multi-line text.
+
+    With utf8 warnings disabled in the calling scope, a malformed byte decodes to a replacement character that takes more bytes to encode than were read, overflowing the output buffer, which is sized to the input. minify_utf8 is an alias for minify.
+
+    The fix for CVE-2026-7040 in version 0.7.8 rejects malformed UTF-8 only when perl reports a decoding error, which it does only when utf8 warnings are enabled.
+
+    An application that minifies untrusted text with utf8 warnings disabled, for example under "no warnings", allows heap corruption and a crash.
+  fixed_versions:
+  - '>=0.7.10'
+  github_security_advisory:
+  - GHSA-cf8j-39fg-2225
+  id: CPANSA-Text-Minify-XS-2026-136756
+  references:
+  - https://github.com/robrwo/Text-Minify-XS/commit/49b8ace258f2089547e0e3c4ef343477b6a1910a.patch
+  - https://metacpan.org/release/RRWO/Text-Minify-XS-v0.7.10/changes
+  - https://www.cve.org/CVERecord?id=CVE-2026-7040
+  reported: 2026-12-06
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: Text-Minify-XS
