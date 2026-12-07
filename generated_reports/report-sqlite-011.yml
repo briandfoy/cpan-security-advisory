@@ -1,7 +1,7 @@
 ---
 advisories:
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2016-6153
     description: "os_unix.c in SQLite before 3.13.0 improperly implements the temporary directory search algorithm, which might allow local users to obtain sensitive information, cause a denial of service (application crash), or have unspecified other impact by leveraging use of the current working directory for temporary files.\n"
@@ -25,7 +25,7 @@ advisories:
     reported: 2016-09-26
     severity: medium
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2018-20506
     description: "SQLite before 3.25.3, when the FTS3 extension is enabled, encounters an integer overflow (and resultant buffer overflow) for FTS3 queries in a \"merge\" operation that occurs after crafted changes to FTS3 shadow tables, allowing remote attackers to execute arbitrary code by leveraging the ability to run arbitrary SQL statements (such as in certain WebSQL use cases). This is a different vulnerability than CVE-2018-20346.\n"
@@ -64,7 +64,7 @@ advisories:
     reported: 2019-04-03
     severity: high
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2020-13632
     description: "ext/fts3/fts3_snippet.c in SQLite before 3.32.0 has a NULL pointer dereference via a crafted matchinfo() query.\n"
@@ -87,7 +87,7 @@ advisories:
     reported: 2020-05-27
     severity: medium
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2020-13631
     description: "SQLite before 3.32.0 allows a virtual table to be renamed to the name of one of its shadow tables, related to alter.c and build.c.\n"
@@ -120,7 +120,7 @@ advisories:
     reported: 2020-05-27
     severity: medium
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2020-13630
     description: "ext/fts3/fts3.c in SQLite before 3.32.0 has a use-after-free in fts3EvalNextRow, related to the snippet feature.\n"
@@ -153,7 +153,7 @@ advisories:
     reported: 2020-05-27
     severity: high
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2021-20223
     description: "An issue was found in fts5UnicodeTokenize() in ext/fts5/fts5_tokenize.c in Sqlite. A unicode61 tokenizer configured to treat unicode \"control-characters\" (class Cc), was treating embedded nul characters as tokens. The issue was fixed in sqlite-3.34.0 and later.\n"
@@ -168,7 +168,7 @@ advisories:
     reported: 2022-08-25
     severity: critical
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2013-7443
     description: "Buffer overflow in the skip-scan optimization in SQLite 3.8.2 allows remote attackers to cause a denial of service (crash) via crafted SQL statements.\n"
@@ -187,7 +187,7 @@ advisories:
     reported: 2015-08-12
     severity: ~
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2015-6607
     description: "SQLite before 3.8.9, as used in Android before 5.1.1 LMY48T, allows attackers to gain privileges via a crafted application, aka internal bug 20099586.\n"
@@ -202,7 +202,7 @@ advisories:
     reported: 2015-10-06
     severity: ~
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2015-3416
     description: "The sqlite3VXPrintf function in printf.c in SQLite before 3.8.9 does not properly handle precision and width values during floating-point conversions, which allows context-dependent attackers to cause a denial of service (integer overflow and stack-based buffer overflow) or possibly have unspecified other impact via large integers in a crafted printf function call in a SELECT statement.\n"
@@ -230,7 +230,7 @@ advisories:
     reported: 2015-04-24
     severity: ~
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2015-3415
     description: "The sqlite3VdbeExec function in vdbe.c in SQLite before 3.8.9 does not properly implement comparison operators, which allows context-dependent attackers to cause a denial of service (invalid free operation) or possibly have unspecified other impact via a crafted CHECK clause, as demonstrated by CHECK(0&O>O) in a CREATE TABLE statement.\n"
@@ -257,7 +257,7 @@ advisories:
     reported: 2015-04-24
     severity: ~
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2015-3414
     description: "SQLite before 3.8.9 does not properly implement the dequoting of collation-sequence names, which allows context-dependent attackers to cause a denial of service (uninitialized memory access and application crash) or possibly have unspecified other impact via a crafted COLLATE clause, as demonstrated by COLLATE\"\"\"\"\"\"\"\" at the end of a SELECT statement.\n"
@@ -284,7 +284,7 @@ advisories:
     reported: 2015-04-24
     severity: ~
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2017-10989
     description: "The getNodeSize function in ext/rtree/rtree.c in SQLite through 3.19.3, as used in GDAL and other products, mishandles undersized RTree blobs in a crafted database, leading to a heap-based buffer over-read or possibly unspecified other impact.\n"
@@ -312,7 +312,7 @@ advisories:
     reported: 2017-07-07
     severity: critical
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2018-8740
     description: "In SQLite through 3.22.0, databases whose schema is corrupted using a CREATE TABLE AS statement could cause a NULL pointer dereference, related to build.c and prepare.c.\n"
@@ -337,7 +337,7 @@ advisories:
     reported: 2018-03-17
     severity: high
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2019-16168
     description: "In SQLite through 3.29.0, whereLoopAddBtreeIndex in sqlite3.c can crash a browser or other application because of missing validation of a sqlite_stat1 sz field, aka a \"severe division by zero in the query planner.\"\n"
@@ -366,7 +366,7 @@ advisories:
     reported: 2019-09-09
     severity: medium
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2020-11656
     description: "In SQLite through 3.31.1, the ALTER TABLE implementation has a use-after-free, as demonstrated by an ORDER BY clause that belongs to a compound SELECT statement.\n"
@@ -389,7 +389,7 @@ advisories:
     reported: 2020-04-09
     severity: critical
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2020-11655
     description: "SQLite through 3.31.1 allows attackers to cause a denial of service (segmentation fault) via a malformed window-function query because the AggInfo object's initialization is mishandled.\n"
@@ -415,7 +415,7 @@ advisories:
     reported: 2020-04-09
     severity: high
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2020-13435
     description: "SQLite through 3.32.0 has a segmentation fault in sqlite3ExprCodeTarget in expr.c.\n"
@@ -445,7 +445,7 @@ advisories:
     reported: 2020-05-24
     severity: medium
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2020-13434
     description: "SQLite through 3.32.0 has an integer overflow in sqlite3_str_vappendf in printf.c.\n"
@@ -479,7 +479,7 @@ advisories:
     reported: 2020-05-24
     severity: medium
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2020-15358
     description: "In SQLite before 3.32.3, select.c mishandles query-flattener optimization, leading to a multiSelectOrderBy heap overflow because of misuse of transitive properties for constant propagation.\n"
@@ -513,7 +513,7 @@ advisories:
     reported: 2020-06-27
     severity: medium
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2019-19242
     description: "SQLite 3.30.1 mishandles pExpr->y.pTab, as demonstrated by the TK_COLUMN case in sqlite3ExprCodeTarget in expr.c.\n"
@@ -529,7 +529,7 @@ advisories:
     reported: 2019-11-27
     severity: medium
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2018-3906
     description: "An exploitable stack-based buffer overflow vulnerability exists in the retrieval of a database field in video-core's HTTP server of Samsung SmartThings Hub. The video-core process insecurely extracts the shard.videoHostURL field from its SQLite database, leading to a buffer overflow on the stack. An attacker can send an HTTP request to trigger this vulnerability.\n"
@@ -542,7 +542,7 @@ advisories:
     reported: 2018-09-21
     severity: high
   - affected_versions:
-      - =1.14
+      - ==1.14
     cves:
       - CVE-2021-20227
     description: "A flaw was found in SQLite's SELECT query functionality (src/select.c). This flaw allows an attacker who is capable of running SQL queries locally on the SQLite database to cause a denial of service or possible code execution by triggering a use-after-free. The highest threat from this vulnerability is to system availability.\n"
@@ -565,8 +565,8 @@ cpansa_version: 2
 distribution: DBD-SQLite
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:39:47 2026
+  date: Mon Dec  7 17:55:23 2026
   from: external_reports/sqlite.yml
-last_checked: 1796683187
+last_checked: 1796684123
 latest_version: 1.78
 repo: https://github.com/DBD-SQLite/DBD-SQLite

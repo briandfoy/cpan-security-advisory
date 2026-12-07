@@ -1,7 +1,7 @@
 ---
 advisories:
   - affected_versions:
-      - =1.65_01
+      - ==1.65_01
     cves:
       - CVE-2020-13632
     description: "ext/fts3/fts3_snippet.c in SQLite before 3.32.0 has a NULL pointer dereference via a crafted matchinfo() query.\n"
@@ -24,7 +24,7 @@ advisories:
     reported: 2020-05-27
     severity: medium
   - affected_versions:
-      - =1.65_01
+      - ==1.65_01
     cves:
       - CVE-2020-13631
     description: "SQLite before 3.32.0 allows a virtual table to be renamed to the name of one of its shadow tables, related to alter.c and build.c.\n"
@@ -57,7 +57,7 @@ advisories:
     reported: 2020-05-27
     severity: medium
   - affected_versions:
-      - =1.65_01
+      - ==1.65_01
     cves:
       - CVE-2020-13630
     description: "ext/fts3/fts3.c in SQLite before 3.32.0 has a use-after-free in fts3EvalNextRow, related to the snippet feature.\n"
@@ -90,7 +90,7 @@ advisories:
     reported: 2020-05-27
     severity: high
   - affected_versions:
-      - =1.65_01
+      - ==1.65_01
     cves:
       - CVE-2021-20223
     description: "An issue was found in fts5UnicodeTokenize() in ext/fts5/fts5_tokenize.c in Sqlite. A unicode61 tokenizer configured to treat unicode \"control-characters\" (class Cc), was treating embedded nul characters as tokens. The issue was fixed in sqlite-3.34.0 and later.\n"
@@ -105,7 +105,7 @@ advisories:
     reported: 2022-08-25
     severity: critical
   - affected_versions:
-      - =1.65_01
+      - ==1.65_01
     cves:
       - CVE-2020-11656
     description: "In SQLite through 3.31.1, the ALTER TABLE implementation has a use-after-free, as demonstrated by an ORDER BY clause that belongs to a compound SELECT statement.\n"
@@ -128,7 +128,7 @@ advisories:
     reported: 2020-04-09
     severity: critical
   - affected_versions:
-      - =1.65_01
+      - ==1.65_01
     cves:
       - CVE-2020-11655
     description: "SQLite through 3.31.1 allows attackers to cause a denial of service (segmentation fault) via a malformed window-function query because the AggInfo object's initialization is mishandled.\n"
@@ -154,7 +154,7 @@ advisories:
     reported: 2020-04-09
     severity: high
   - affected_versions:
-      - =1.65_01
+      - ==1.65_01
     cves:
       - CVE-2020-13435
     description: "SQLite through 3.32.0 has a segmentation fault in sqlite3ExprCodeTarget in expr.c.\n"
@@ -184,7 +184,7 @@ advisories:
     reported: 2020-05-24
     severity: medium
   - affected_versions:
-      - =1.65_01
+      - ==1.65_01
     cves:
       - CVE-2020-13434
     description: "SQLite through 3.32.0 has an integer overflow in sqlite3_str_vappendf in printf.c.\n"
@@ -218,7 +218,7 @@ advisories:
     reported: 2020-05-24
     severity: medium
   - affected_versions:
-      - =1.65_01
+      - ==1.65_01
     cves:
       - CVE-2020-15358
     description: "In SQLite before 3.32.3, select.c mishandles query-flattener optimization, leading to a multiSelectOrderBy heap overflow because of misuse of transitive properties for constant propagation.\n"
@@ -252,7 +252,239 @@ advisories:
     reported: 2020-06-27
     severity: medium
   - affected_versions:
-      - =1.65_01
+      - ==1.65_01
+    cves:
+      - CVE-2019-20218
+    description: "selectExpander in select.c in SQLite 3.30.1 proceeds with WITH stack unwinding even after a parsing error.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-vrgp-3vgj-937c
+    id: CPANSA-DBD-SQLite-2019-20218-sqlite
+    references:
+      - https://github.com/sqlite/sqlite/commit/a6c1a71cde082e09750465d5675699062922e387
+      - https://usn.ubuntu.com/4298-1/
+      - https://www.oracle.com/security-alerts/cpuapr2020.html
+      - https://security.gentoo.org/glsa/202007-26
+      - https://lists.debian.org/debian-lts-announce/2020/08/msg00037.html
+      - https://lists.debian.org/debian-lts-announce/2020/12/msg00016.html
+    reported: 2020-01-02
+    severity: high
+  - affected_versions:
+      - ==1.65_01
+    cves:
+      - CVE-2019-19959
+    description: "ext/misc/zipfile.c in SQLite 3.30.1 mishandles certain uses of INSERT INTO in situations involving embedded '\\\\0' characters in filenames, leading to a memory-management error that can be detected by (for example) valgrind.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-8q6c-j3g3-gr6j
+    id: CPANSA-DBD-SQLite-2019-19959-sqlite
+    references:
+      - https://github.com/sqlite/sqlite/commit/1e490c4ca6b43a9cf8637d695907888349f69bec
+      - https://github.com/sqlite/sqlite/commit/d8f2d46cbc9925e034a68aaaf60aad788d9373c1
+      - https://security.netapp.com/advisory/ntap-20200204-0001/
+      - https://usn.ubuntu.com/4298-1/
+      - https://www.oracle.com/security-alerts/cpuapr2020.html
+    reported: 2020-01-03
+    severity: high
+  - affected_versions:
+      - ==1.65_01
+    cves:
+      - CVE-2019-19926
+    description: "multiSelect in select.c in SQLite 3.30.1 mishandles certain errors during parsing, as demonstrated by errors from sqlite3WindowRewrite() calls. NOTE: this vulnerability exists because of an incomplete fix for CVE-2019-19880.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-vjff-gpgv-hf96
+    id: CPANSA-DBD-SQLite-2019-19926-sqlite
+    references:
+      - https://github.com/sqlite/sqlite/commit/8428b3b437569338a9d1e10c4cd8154acbe33089
+      - https://security.netapp.com/advisory/ntap-20200114-0003/
+      - http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00010.html
+      - http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00015.html
+      - https://access.redhat.com/errata/RHSA-2020:0514
+      - http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00025.html
+      - https://www.debian.org/security/2020/dsa-4638
+      - https://usn.ubuntu.com/4298-1/
+      - https://www.oracle.com/security-alerts/cpuapr2020.html
+      - https://usn.ubuntu.com/4298-2/
+      - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
+    reported: 2019-12-23
+    severity: high
+  - affected_versions:
+      - ==1.65_01
+    cves:
+      - CVE-2019-19925
+    description: "zipfileUpdate in ext/misc/zipfile.c in SQLite 3.30.1 mishandles a NULL pathname during an update of a ZIP archive.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-wcjr-83cc-7pfq
+    id: CPANSA-DBD-SQLite-2019-19925-sqlite
+    references:
+      - https://github.com/sqlite/sqlite/commit/54d501092d88c0cf89bec4279951f548fb0b8618
+      - https://security.netapp.com/advisory/ntap-20200114-0003/
+      - http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00010.html
+      - http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00015.html
+      - https://access.redhat.com/errata/RHSA-2020:0514
+      - http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00025.html
+      - https://www.debian.org/security/2020/dsa-4638
+      - https://usn.ubuntu.com/4298-1/
+      - https://www.oracle.com/security-alerts/cpuapr2020.html
+      - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
+    reported: 2019-12-24
+    severity: high
+  - affected_versions:
+      - ==1.65_01
+    cves:
+      - CVE-2019-19924
+    description: "SQLite 3.30.1 mishandles certain parser-tree rewriting, related to expr.c, vdbeaux.c, and window.c. This is caused by incorrect sqlite3WindowRewrite() error handling.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-mp99-gxqh-6752
+    id: CPANSA-DBD-SQLite-2019-19924-sqlite
+    references:
+      - https://github.com/sqlite/sqlite/commit/8654186b0236d556aa85528c2573ee0b6ab71be3
+      - https://security.netapp.com/advisory/ntap-20200114-0003/
+      - https://usn.ubuntu.com/4298-1/
+      - https://www.oracle.com/security-alerts/cpuapr2020.html
+      - https://lists.apache.org/thread.html/rf4c02775860db415b4955778a131c2795223f61cb8c6a450893651e4@%3Cissues.bookkeeper.apache.org%3E
+      - https://lists.apache.org/thread.html/r58af02e294bd07f487e2c64ffc0a29b837db5600e33b6e698b9d696b@%3Cissues.bookkeeper.apache.org%3E
+      - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
+    reported: 2019-12-24
+    severity: medium
+  - affected_versions:
+      - ==1.65_01
+    cves:
+      - CVE-2019-19923
+    description: "flattenSubquery in select.c in SQLite 3.30.1 mishandles certain uses of SELECT DISTINCT involving a LEFT JOIN in which the right-hand side is a view. This can cause a NULL pointer dereference (or incorrect results).\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-5gmx-grg5-hh7x
+    id: CPANSA-DBD-SQLite-2019-19923-sqlite
+    references:
+      - https://github.com/sqlite/sqlite/commit/396afe6f6aa90a31303c183e11b2b2d4b7956b35
+      - https://security.netapp.com/advisory/ntap-20200114-0003/
+      - http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00010.html
+      - http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00015.html
+      - https://access.redhat.com/errata/RHSA-2020:0514
+      - http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00025.html
+      - https://www.debian.org/security/2020/dsa-4638
+      - https://usn.ubuntu.com/4298-1/
+      - https://www.oracle.com/security-alerts/cpuapr2020.html
+      - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
+    reported: 2019-12-24
+    severity: high
+  - affected_versions:
+      - ==1.65_01
+    cves:
+      - CVE-2019-19880
+    description: "exprListAppendList in window.c in SQLite 3.30.1 allows attackers to trigger an invalid pointer dereference because constant integer values in ORDER BY clauses of window definitions are mishandled.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-mpvh-7x64-2fc7
+    id: CPANSA-DBD-SQLite-2019-19880-sqlite
+    references:
+      - https://github.com/sqlite/sqlite/commit/75e95e1fcd52d3ec8282edb75ac8cd0814095d54
+      - https://security.netapp.com/advisory/ntap-20200114-0001/
+      - http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00010.html
+      - http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00015.html
+      - https://access.redhat.com/errata/RHSA-2020:0514
+      - http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00025.html
+      - https://www.debian.org/security/2020/dsa-4638
+      - https://usn.ubuntu.com/4298-1/
+      - https://www.oracle.com/security-alerts/cpuapr2020.html
+      - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
+    reported: 2019-12-18
+    severity: high
+  - affected_versions:
+      - ==1.65_01
+    cves:
+      - CVE-2019-19646
+    description: "pragma.c in SQLite through 3.30.1 mishandles NOT NULL in an integrity_check PRAGMA command in certain cases of generated columns.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-g624-89xp-hmx8
+    id: CPANSA-DBD-SQLite-2019-19646-sqlite
+    references:
+      - https://github.com/sqlite/sqlite/commit/ebd70eedd5d6e6a890a670b5ee874a5eae86b4dd
+      - https://github.com/sqlite/sqlite/commit/926f796e8feec15f3836aa0a060ed906f8ae04d3
+      - https://www.sqlite.org/
+      - https://security.netapp.com/advisory/ntap-20191223-0001/
+      - https://www.oracle.com/security-alerts/cpuapr2020.html
+      - https://www.tenable.com/security/tns-2021-14
+      - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
+    reported: 2019-12-09
+    severity: critical
+  - affected_versions:
+      - ==1.65_01
+    cves:
+      - CVE-2019-19645
+    description: "alter.c in SQLite through 3.30.1 allows attackers to trigger infinite recursion via certain types of self-referential views in conjunction with ALTER TABLE statements.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-g6wf-ch53-mgqf
+    id: CPANSA-DBD-SQLite-2019-19645-sqlite
+    references:
+      - https://github.com/sqlite/sqlite/commit/38096961c7cd109110ac21d3ed7dad7e0cb0ae06
+      - https://security.netapp.com/advisory/ntap-20191223-0001/
+      - https://www.oracle.com/security-alerts/cpuapr2020.html
+      - https://usn.ubuntu.com/4394-1/
+      - https://www.tenable.com/security/tns-2021-14
+      - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
+    reported: 2019-12-09
+    severity: medium
+  - affected_versions:
+      - ==1.65_01
+    cves:
+      - CVE-2019-19603
+    description: "SQLite 3.30.1 mishandles certain SELECT statements with a nonexistent VIEW, leading to an application crash.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-cm5h-jfjm-77x3
+    id: CPANSA-DBD-SQLite-2019-19603-sqlite
+    references:
+      - https://github.com/sqlite/sqlite/commit/527cbd4a104cb93bf3994b3dd3619a6299a78b13
+      - https://www.sqlite.org/
+      - https://security.netapp.com/advisory/ntap-20191223-0001/
+      - https://www.oracle.com/security-alerts/cpuapr2020.html
+      - https://usn.ubuntu.com/4394-1/
+      - https://lists.apache.org/thread.html/rc713534b10f9daeee2e0990239fa407e2118e4aa9e88a7041177497c@%3Cissues.guacamole.apache.org%3E
+      - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
+    reported: 2019-12-09
+    severity: high
+  - affected_versions:
+      - ==1.65_01
+    cves:
+      - CVE-2019-19317
+    description: "lookupName in resolve.c in SQLite 3.30.1 omits bits from the colUsed bitmask in the case of a generated column, which allows attackers to cause a denial of service or possibly have unspecified other impact.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-6283-q875-5qpp
+    id: CPANSA-DBD-SQLite-2019-19317-sqlite
+    references:
+      - https://github.com/sqlite/sqlite/commit/522ebfa7cee96fb325a22ea3a2464a63485886a8
+      - https://github.com/sqlite/sqlite/commit/73bacb7f93eab9f4bd5a65cbc4ae242acf63c9e3
+      - https://security.netapp.com/advisory/ntap-20191223-0001/
+      - https://www.oracle.com/security-alerts/cpuapr2020.html
+      - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
+    reported: 2019-12-05
+    severity: ~
+  - affected_versions:
+      - ==1.65_01
+    cves:
+      - CVE-2019-19244
+    description: "sqlite3Select in select.c in SQLite 3.30.1 allows a crash if a sub-select uses both DISTINCT and window functions, and also has certain ORDER BY usage.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-pfjf-vfqg-5r4q
+    id: CPANSA-DBD-SQLite-2019-19244-sqlite
+    references:
+      - https://github.com/sqlite/sqlite/commit/e59c562b3f6894f84c715772c4b116d7b5c01348
+      - https://usn.ubuntu.com/4205-1/
+      - https://www.oracle.com/security-alerts/cpuapr2020.html
+      - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
+    reported: 2019-11-25
+    severity: high
+  - affected_versions:
+      - ==1.65_01
     cves:
       - CVE-2019-19242
     description: "SQLite 3.30.1 mishandles pExpr->y.pTab, as demonstrated by the TK_COLUMN case in sqlite3ExprCodeTarget in expr.c.\n"
@@ -268,7 +500,7 @@ advisories:
     reported: 2019-11-27
     severity: medium
   - affected_versions:
-      - =1.65_01
+      - ==1.65_01
     cves:
       - CVE-2018-3906
     description: "An exploitable stack-based buffer overflow vulnerability exists in the retrieval of a database field in video-core's HTTP server of Samsung SmartThings Hub. The video-core process insecurely extracts the shard.videoHostURL field from its SQLite database, leading to a buffer overflow on the stack. An attacker can send an HTTP request to trigger this vulnerability.\n"
@@ -281,7 +513,7 @@ advisories:
     reported: 2018-09-21
     severity: high
   - affected_versions:
-      - =1.65_01
+      - ==1.65_01
     cves:
       - CVE-2021-20227
     description: "A flaw was found in SQLite's SELECT query functionality (src/select.c). This flaw allows an attacker who is capable of running SQL queries locally on the SQLite database to cause a denial of service or possible code execution by triggering a use-after-free. The highest threat from this vulnerability is to system availability.\n"
@@ -304,8 +536,8 @@ cpansa_version: 2
 distribution: DBD-SQLite
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:39:56 2026
+  date: Mon Dec  7 17:55:32 2026
   from: external_reports/sqlite.yml
-last_checked: 1796683196
+last_checked: 1796684132
 latest_version: 1.78
 repo: https://github.com/DBD-SQLite/DBD-SQLite
