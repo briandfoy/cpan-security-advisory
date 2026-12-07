@@ -94,6 +94,8 @@ sub add_advisory ($c, $cve_details) {
 
 	$extra{'main_module'} = $c->param('main_module');
 	$extra{'distribution'} = $c->param('distribution');
+	$extra{'main_module'} = $extra{'distribution'} =~ s/-/::/gr
+		unless length( $extra{'main_module'} // '' );
 
 	$c->app->log->debug( "add_advisory: distribution is <$extra{'distribution'}>" );
 
@@ -113,6 +115,7 @@ sub add_advisory ($c, $cve_details) {
 
 	my $data = load_report($extra{'report_path'});
 	$data = new_meta($extra{'main_module'}) unless $data;
+	$data->{'distribution'} //= $extra{'distribution'};
 
 	push $data->{'advisories'}->@*, \%advisory;
 
