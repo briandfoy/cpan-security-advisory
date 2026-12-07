@@ -607,7 +607,7 @@ sub guess_package :Export_Ok :Export_Tag("cpan") ( $item ) {
 
 	my( $metacpan ) = grep { $_->host =~ /metacpan\.org\z/ } @urls;
 	if( defined $metacpan ) {
-		return $1 if $metacpan =~ m<https://metacpan.org/(pod|dist)/(.*?)(\z|/)>;
+		return $2 if $metacpan =~ m<https://metacpan.org/(pod|dist)/(.*?)(\z|/)>;
 		}
 
 	my( $search ) = grep { $_->host =~ /search\.cpan\.org\z/ } @urls;
