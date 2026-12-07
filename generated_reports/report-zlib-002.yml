@@ -376,8 +376,8 @@ cpansa_version: 2
 distribution: Alien-FreeImage
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 16:36:37 2026
+  date: Mon Dec  7 17:18:59 2026
   from: external_reports/zlib.yml
-last_checked: 1796679397
+last_checked: 1796681939
 latest_version: 1.001
 repo: https://github.com/kmx/alien-freeimage

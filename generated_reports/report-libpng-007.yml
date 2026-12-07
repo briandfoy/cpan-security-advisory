@@ -1302,8 +1302,8 @@ cpansa_version: 2
 distribution: Tk
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 16:36:12 2026
+  date: Mon Dec  7 17:18:32 2026
   from: external_reports/libpng.yml
-last_checked: 1796679372
+last_checked: 1796681912
 latest_version: 804.036
 repo: http://github.com/eserte/perl-tk

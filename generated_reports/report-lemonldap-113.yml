@@ -20,21 +20,6 @@ advisories:
   - affected_versions:
       - ==1.4.7
     cves:
-      - CVE-2021-35473
-    description: "OAuth2 handler does not verify access token validity\n"
-    fixed_versions: []
-    github_security_advisory:
-      - ~
-    id: CPANSA-Lemonldap-NG-Handler-2021-35473-lemonldap
-    references:
-      - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/2549
-      - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/blob/master/changelog
-      - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/blob/master/changelog
-    reported: ~
-    severity: low
-  - affected_versions:
-      - ==1.4.7
-    cves:
       - CVE-2019-19791
     description: "Apache access rules and SOAP/REST endpoints\n"
     fixed_versions: []
@@ -59,7 +44,6 @@ advisories:
       - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/2250
       - https://rt.cpan.org/Ticket/Display.html?id=131045
       - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/blob/master/changelog
-      - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/blob/master/changelog
     reported: 2022-07-18
     severity: ~
   - affected_versions:
@@ -83,8 +67,8 @@ cpansa_version: 2
 distribution: Lemonldap-NG-Handler
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 16:35:40 2026
+  date: Mon Dec  7 17:17:55 2026
   from: external_reports/lemonldap.yml
-last_checked: 1796679340
+last_checked: 1796681875
 latest_version: v2.23.4
 repo: ~

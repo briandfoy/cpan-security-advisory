@@ -21,23 +21,23 @@ advisories:
       - ==2.0.9
     cves:
       - CVE-2021-35473
-    description: "OAuth2 handler does not verify access token validity\n"
+    description: "An issue was discovered in LemonLDAP::NG before 2.0.12. There is a missing expiration check in the OAuth2.0 handler, i.e., it does not verify access token validity. An attacker can use a expired access token from an OIDC client to access the OAuth2 handler The earliest affected version is 2.0.4.\n"
     fixed_versions: []
     github_security_advisory:
-      - ~
+      - GHSA-m833-cpj5-q368
     id: CPANSA-Lemonldap-NG-Portal-2021-35473-lemonldap
     references:
       - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/2549
+      - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/tags
       - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/blob/master/changelog
-      - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/blob/master/changelog
-    reported: ~
-    severity: low
+    reported: 2024-11-10
+    severity: critical
 cpansa_version: 2
 distribution: Lemonldap-NG-Portal
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 16:36:07 2026
+  date: Mon Dec  7 17:18:27 2026
   from: external_reports/lemonldap.yml
-last_checked: 1796679367
+last_checked: 1796681907
 latest_version: v2.23.4
 repo: ~

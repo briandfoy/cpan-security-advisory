@@ -58,8 +58,8 @@ cpansa_version: 2
 distribution: Yukki
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 16:36:17 2026
+  date: Mon Dec  7 17:18:38 2026
   from: external_reports/plupload.yml
-last_checked: 1796679377
+last_checked: 1796681918
 latest_version: 0.140290
 repo: git://github.com/zostay/Yukki.git

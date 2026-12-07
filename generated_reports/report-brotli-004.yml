@@ -63,8 +63,8 @@ cpansa_version: 2
 distribution: IO-Compress-Brotli
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 16:35:12 2026
+  date: Mon Dec  7 17:17:31 2026
   from: external_reports/brotli.yml
-last_checked: 1796679312
+last_checked: 1796681851
 latest_version: 0.023
 repo: https://github.com/timlegge/perl-IO-Compress-Brotli

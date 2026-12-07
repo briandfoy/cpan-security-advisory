@@ -270,8 +270,8 @@ cpansa_version: 2
 distribution: Git-XS
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 16:36:10 2026
+  date: Mon Dec  7 17:18:30 2026
   from: external_reports/libgit2.yml
-last_checked: 1796679370
+last_checked: 1796681910
 latest_version: 0.02
 repo: ~

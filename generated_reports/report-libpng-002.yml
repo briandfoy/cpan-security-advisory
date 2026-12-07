@@ -355,8 +355,8 @@ cpansa_version: 2
 distribution: cppAdaptive2
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 16:36:11 2026
+  date: Mon Dec  7 17:18:31 2026
   from: external_reports/libpng.yml
-last_checked: 1796679371
+last_checked: 1796681911
 latest_version: v3.0.3
 repo: ~

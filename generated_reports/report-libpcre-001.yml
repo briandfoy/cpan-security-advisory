@@ -1367,8 +1367,8 @@ cpansa_version: 2
 distribution: Perl6-Pugs
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 16:36:10 2026
+  date: Mon Dec  7 17:18:31 2026
   from: external_reports/libpcre.yml
-last_checked: 1796679370
+last_checked: 1796681911
 latest_version: 6.2.13
 repo: ~
