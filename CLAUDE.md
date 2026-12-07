@@ -31,3 +31,4 @@ Advisory data lives in `cpansa/CPANSA-<Distribution>.yml`, with one file per dis
 
 * Claude may commit changes when a person asks. The person is the author. End each commit message with a `Co-Authored-By:` line for Claude and the current model, such as `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 * Never push to any remote.
+* End every GitHub comment Claude writes with a line naming Claude and the current model, such as `_Written by Claude Opus 5.5._`
