@@ -1,0 +1,313 @@
+---
+advisories:
+- affected_versions: <3.5.0
+  comment: |
+    NVD lists affected X.org and XFree86 releases, not libXpm versions.
+    libXpm stayed at 3.4k through X.org 6.8.x, where these were fixed
+    by patches without a version change. libXpm 3.5.0 (X11R7.0, 2005)
+    is the first libXpm version that includes the fixes, so every 3.4
+    release is treated as affected, even a patched 3.4k.
+  cve: CVE-2004-0687
+  description: |
+    Multiple stack-based buffer overflows in (1) xpmParseColors in parse.c, (2) ParseAndPutPixels in create.c, and (3) ParsePixels in parse.c for libXpm before 6.8.1 allow remote attackers to execute arbitrary code via a malformed XPM image file.
+  fixed_versions: '>=3.5.0'
+  github_security_advisory:
+  - GHSA-3r6w-5wg8-cf38
+  references:
+  - http://distro.conectiva.com.br/atualizacoes/?id=a&anuncio=000924
+  - http://ftp.x.org/pub/X11R6.8.0/patches/README.xorg-CAN-2004-0687-0688.patch
+  - http://lists.apple.com/archives/security-announce/2005/May/msg00001.html
+  - http://marc.info/?l=bugtraq&m=109530851323415&w=2
+  - http://packetstormsecurity.com/files/170620/Solaris-10-dtprintinfo-libXm-libXpm-Security-Issues.html
+  - http://scary.beasts.org/security/CESA-2004-003.txt
+  - http://secunia.com/advisories/20235
+  - http://sunsolve.sun.com/search/document.do?assetkey=1-26-57653-1
+  - http://www.debian.org/security/2004/dsa-560
+  - http://www.gentoo.org/security/en/glsa/glsa-200409-34.xml
+  - http://www.gentoo.org/security/en/glsa/glsa-200502-07.xml
+  - http://www.kb.cert.org/vuls/id/882750
+  - http://www.mandriva.com/security/advisories?name=MDKSA-2004:098
+  - http://www.novell.com/linux/security/advisories/2004_34_xfree86_libs_xshared.html
+  - http://www.redhat.com/archives/fedora-legacy-announce/2006-January/msg00001.html
+  - http://www.redhat.com/support/errata/RHSA-2004-537.html
+  - http://www.redhat.com/support/errata/RHSA-2005-004.html
+  - http://www.securityfocus.com/archive/1/434715/100/0/threaded
+  - http://www.securityfocus.com/bid/11196
+  - http://www.us-cert.gov/cas/techalerts/TA05-136A.html
+  - http://www.vupen.com/english/advisories/2006/1914
+  - https://exchange.xforce.ibmcloud.com/vulnerabilities/17414
+  - https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9187
+  - https://usn.ubuntu.com/27-1/
+  reported: 2004-10-20
+  severity: ~
+- affected_versions: <3.5.0
+  comment: |
+    NVD lists affected X.org and XFree86 releases, not libXpm versions.
+    libXpm stayed at 3.4k through X.org 6.8.x, where these were fixed
+    by patches without a version change. libXpm 3.5.0 (X11R7.0, 2005)
+    is the first libXpm version that includes the fixes, so every 3.4
+    release is treated as affected, even a patched 3.4k.
+  cve: CVE-2004-0688
+  description: |
+    Multiple integer overflows in (1) the xpmParseColors function in parse.c, (2) XpmCreateImageFromXpmImage, (3) CreateXImage, (4) ParsePixels, and (5) ParseAndPutPixels for libXpm before 6.8.1 may allow remote attackers to execute arbitrary code via a malformed XPM image file.
+  fixed_versions: '>=3.5.0'
+  github_security_advisory:
+  - GHSA-qmhp-j7pr-584c
+  references:
+  - http://distro.conectiva.com.br/atualizacoes/?id=a&anuncio=000924
+  - http://ftp.x.org/pub/X11R6.8.0/patches/README.xorg-CAN-2004-0687-0688.patch
+  - http://lists.apple.com/archives/security-announce/2005/May/msg00001.html
+  - http://marc.info/?l=bugtraq&m=109530851323415&w=2
+  - http://scary.beasts.org/security/CESA-2004-003.txt
+  - http://secunia.com/advisories/20235
+  - http://sunsolve.sun.com/search/document.do?assetkey=1-26-57653-1
+  - http://www.debian.org/security/2004/dsa-560
+  - http://www.gentoo.org/security/en/glsa/glsa-200409-34.xml
+  - http://www.gentoo.org/security/en/glsa/glsa-200502-07.xml
+  - http://www.kb.cert.org/vuls/id/537878
+  - http://www.mandriva.com/security/advisories?name=MDKSA-2004:098
+  - http://www.novell.com/linux/security/advisories/2004_34_xfree86_libs_xshared.html
+  - http://www.redhat.com/archives/fedora-legacy-announce/2006-January/msg00001.html
+  - http://www.redhat.com/support/errata/RHSA-2004-537.html
+  - http://www.redhat.com/support/errata/RHSA-2005-004.html
+  - http://www.securityfocus.com/archive/1/434715/100/0/threaded
+  - http://www.securityfocus.com/bid/11196
+  - http://www.us-cert.gov/cas/techalerts/TA05-136A.html
+  - http://www.vupen.com/english/advisories/2006/1914
+  - https://exchange.xforce.ibmcloud.com/vulnerabilities/17416
+  - https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A11796
+  - https://usn.ubuntu.com/27-1/
+  reported: 2004-10-20
+  severity: ~
+- affected_versions: <3.5.0
+  comment: |
+    NVD lists affected X.org and XFree86 releases, not libXpm versions.
+    libXpm stayed at 3.4k through X.org 6.8.x, where these were fixed
+    by patches without a version change. libXpm 3.5.0 (X11R7.0, 2005)
+    is the first libXpm version that includes the fixes, so every 3.4
+    release is treated as affected, even a patched 3.4k.
+  cve: CVE-2004-0914
+  description: |
+    Multiple vulnerabilities in libXpm for 6.8.1 and earlier, as used in XFree86 and other packages, include (1) multiple integer overflows, (2) out-of-bounds memory accesses, (3) directory traversal, (4) shell metacharacter, (5) endless loops, and (6) memory leaks, which could allow remote attackers to obtain sensitive information, cause a denial of service (application crash), or execute arbitrary code via a certain XPM image file. NOTE: it is highly likely that this candidate will be SPLIT into other candidates in the future, per CVE's content decisions.
+  fixed_versions: '>=3.5.0'
+  github_security_advisory:
+  - GHSA-p8cv-44qj-63q8
+  references:
+  - http://rhn.redhat.com/errata/RHSA-2004-537.html
+  - http://secunia.com/advisories/13224/
+  - http://www.debian.org/security/2004/dsa-607
+  - http://www.gentoo.org/security/en/glsa/glsa-200411-28.xml
+  - http://www.gentoo.org/security/en/glsa/glsa-200502-06.xml
+  - http://www.gentoo.org/security/en/glsa/glsa-200502-07.xml
+  - http://www.linuxsecurity.com/content/view/106877/102/
+  - http://www.mandriva.com/security/advisories?name=MDKSA-2004:137
+  - http://www.redhat.com/archives/fedora-legacy-announce/2006-January/msg00001.html
+  - http://www.redhat.com/support/errata/RHSA-2004-610.html
+  - http://www.redhat.com/support/errata/RHSA-2005-004.html
+  - http://www.securityfocus.com/bid/11694
+  - http://www.ubuntu.com/usn/usn-83-1
+  - http://www.ubuntu.com/usn/usn-83-2
+  - http://www.x.org/pub/X11R6.8.1/patches/README.xorg-681-CAN-2004-0914.patch
+  - http://www1.itrc.hp.com/service/cki/docDisplay.do?docId=HPSBTU01228
+  - https://exchange.xforce.ibmcloud.com/vulnerabilities/18142
+  - https://exchange.xforce.ibmcloud.com/vulnerabilities/18144
+  - https://exchange.xforce.ibmcloud.com/vulnerabilities/18145
+  - https://exchange.xforce.ibmcloud.com/vulnerabilities/18146
+  - https://exchange.xforce.ibmcloud.com/vulnerabilities/18147
+  - https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9943
+  reported: 2005-01-10
+  severity: ~
+- affected_versions: <3.5.0
+  comment: |
+    NVD lists affected X.org and XFree86 releases, not libXpm versions.
+    libXpm stayed at 3.4k through X.org 6.8.x, where these were fixed
+    by patches without a version change. libXpm 3.5.0 (X11R7.0, 2005)
+    is the first libXpm version that includes the fixes, so every 3.4
+    release is treated as affected, even a patched 3.4k.
+  cve: CVE-2005-0605
+  description: |
+    scan.c for LibXPM may allow attackers to execute arbitrary code via a negative bitmap_unit value that leads to a buffer overflow.
+  fixed_versions: '>=3.5.0'
+  github_security_advisory:
+  - GHSA-fcqj-f8qj-8gcp
+  references:
+  - ftp://ftp.sco.com/pub/updates/OpenServer/SCOSA-2006.5/SCOSA-2006.5.txt
+  - ftp://ftp.sco.com/pub/updates/UnixWare/SCOSA-2005.57/SCOSA-2005.57.txt
+  - ftp://patches.sgi.com/support/free/security/advisories/20060403-01-U
+  - http://bugs.gentoo.org/show_bug.cgi?id=83598
+  - http://bugs.gentoo.org/show_bug.cgi?id=83655
+  - http://lists.apple.com/archives/security-announce/2005//Aug/msg00001.html
+  - http://lists.apple.com/archives/security-announce/2005/Aug/msg00000.html
+  - http://secunia.com/advisories/14460
+  - http://secunia.com/advisories/18049
+  - http://secunia.com/advisories/18316
+  - http://secunia.com/advisories/19624
+  - http://security.gentoo.org/glsa/glsa-200503-08.xml
+  - http://securitytracker.com/id?1013339
+  - http://www.debian.org/security/2005/dsa-723
+  - http://www.gentoo.org/security/en/glsa/glsa-200503-15.xml
+  - http://www.redhat.com/archives/fedora-legacy-announce/2006-January/msg00001.html
+  - http://www.redhat.com/support/errata/RHSA-2005-044.html
+  - http://www.redhat.com/support/errata/RHSA-2005-198.html
+  - http://www.redhat.com/support/errata/RHSA-2005-331.html
+  - http://www.redhat.com/support/errata/RHSA-2005-412.html
+  - http://www.redhat.com/support/errata/RHSA-2005-473.html
+  - http://www.redhat.com/support/errata/RHSA-2008-0261.html
+  - http://www.securityfocus.com/bid/12714
+  - https://bugs.freedesktop.org/attachment.cgi?id=1909
+  - https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A10411
+  - https://usn.ubuntu.com/92-1/
+  - https://usn.ubuntu.com/97-1/
+  reported: 2005-03-02
+  severity: ~
+- affected_versions: <3.5.12
+  cve: CVE-2016-10164
+  description: |
+    Multiple integer overflows in libXpm before 3.5.12, when a program requests parsing XPM extensions on a 64-bit platform, allow remote attackers to cause a denial of service (out-of-bounds write) or execute arbitrary code via (1) the number of extensions or (2) their concatenated length in a crafted XPM file, which triggers a heap-based buffer overflow.
+  fixed_versions: '>=3.5.12'
+  github_security_advisory:
+  - GHSA-fhfv-mh3h-f699
+  references:
+  - http://www.debian.org/security/2017/dsa-3772
+  - http://www.openwall.com/lists/oss-security/2017/01/22/2
+  - http://www.openwall.com/lists/oss-security/2017/01/25/7
+  - http://www.securityfocus.com/bid/95785
+  - https://access.redhat.com/errata/RHSA-2017:1865
+  - https://cgit.freedesktop.org/xorg/lib/libXpm/commit/?id=d1167418f0fd02a27f617ec5afd6db053afbe185
+  - https://lists.freedesktop.org/archives/xorg/2016-December/058537.html
+  - https://security.gentoo.org/glsa/201701-72
+  reported: 2017-02-01
+  severity: ~
+- affected_versions: <3.5.15
+  cve: CVE-2022-44617
+  description: |
+    A flaw was found in libXpm. When processing a file with width of 0 and a very large height, some parser functions will be called repeatedly and can lead to an infinite loop, resulting in a Denial of Service in the application linked to the library.
+  fixed_versions: '>=3.5.15'
+  github_security_advisory:
+  - GHSA-xwjc-m85h-pr32
+  references:
+  - https://bugzilla.redhat.com/show_bug.cgi?id=2160193
+  - https://gitlab.freedesktop.org/xorg/lib/libxpm/-/commit/f80fa6ae47ad4a5beacb28
+  - https://gitlab.freedesktop.org/xorg/lib/libxpm/-/merge_requests/9
+  - https://lists.debian.org/debian-lts-announce/2023/06/msg00021.html
+  - https://lists.x.org/archives/xorg-announce/2023-January/003312.html
+  reported: 2023-02-06
+  severity: ~
+- affected_versions: <3.5.15
+  cve: CVE-2022-46285
+  description: |
+    A flaw was found in libXpm. This issue occurs when parsing a file with a comment not closed; the end-of-file condition will not be detected, leading to an infinite loop and resulting in a Denial of Service in the application linked to the library.
+  fixed_versions: '>=3.5.15'
+  github_security_advisory:
+  - GHSA-x5vr-48jx-h8wp
+  references:
+  - http://www.openwall.com/lists/oss-security/2023/10/03/1
+  - http://www.openwall.com/lists/oss-security/2023/10/03/10
+  - https://bugzilla.redhat.com/show_bug.cgi?id=2160092
+  - https://gitlab.freedesktop.org/xorg/lib/libxpm/-/commit/a3a7c6dcc3b629d7650148
+  - https://gitlab.freedesktop.org/xorg/lib/libxpm/-/merge_requests/9
+  - https://lists.debian.org/debian-lts-announce/2023/06/msg00021.html
+  - https://lists.x.org/archives/xorg-announce/2023-January/003312.html
+  reported: 2023-02-07
+  severity: ~
+- affected_versions: <3.5.15
+  cve: CVE-2022-4883
+  description: |
+    A flaw was found in libXpm. When processing files with .Z or .gz extensions, the library calls external programs to compress and uncompress files, relying on the PATH environment variable to find these programs, which could allow a malicious user to execute other programs by manipulating the PATH environment variable.
+  fixed_versions: '>=3.5.15'
+  github_security_advisory:
+  - GHSA-75px-q76w-83rc
+  references:
+  - https://bugzilla.redhat.com/show_bug.cgi?id=2160213
+  - https://gitlab.freedesktop.org/xorg/lib/libxpm/-/commit/515294bb8023a45ff91669
+  - https://gitlab.freedesktop.org/xorg/lib/libxpm/-/merge_requests/9
+  - https://lists.debian.org/debian-lts-announce/2023/06/msg00021.html
+  - https://lists.x.org/archives/xorg-announce/2023-January/003312.html
+  reported: 2023-02-07
+  severity: ~
+- affected_versions: <3.5.17
+  cve: CVE-2023-43788
+  description: |
+    A vulnerability was found in libXpm due to a boundary condition within the XpmCreateXpmImageFromBuffer() function. This flaw allows a local attacker to trigger an out-of-bounds read error and read the contents of memory on the system.
+  fixed_versions: '>=3.5.17'
+  github_security_advisory:
+  - GHSA-vg9m-f99j-3qwm
+  references:
+  - https://access.redhat.com/errata/RHSA-2024:2146
+  - https://access.redhat.com/errata/RHSA-2024:2217
+  - https://access.redhat.com/errata/RHSA-2024:2974
+  - https://access.redhat.com/errata/RHSA-2024:3022
+  - https://access.redhat.com/security/cve/CVE-2023-43788
+  - https://bugzilla.redhat.com/show_bug.cgi?id=2242248
+  - https://lists.debian.org/debian-lts-announce/2023/10/msg00005.html
+  - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/63IBRFLQVZSMOAZBZOBKFWJP26ILRAGQ/
+  - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/I3KFUQT42R7TB4D7RISNSBQFJGLTQGUL/
+  - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/TFAJTBNO3PAIA6EGZR4PN62H6RLKNDTE/
+  - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/V6FARGWN7VWXXWPXYNEEDJLRR3EWFZ3T/
+  - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/ZECBCLDYUGLDSVV75ECPIBW7JXOB3747/
+  reported: 2023-10-10
+  severity: ~
+- affected_versions: <3.5.17
+  cve: CVE-2023-43789
+  description: |
+    A vulnerability was found in libXpm where a vulnerability exists due to a boundary condition, a local user can trigger an out-of-bounds read error and read contents of memory on the system.
+  fixed_versions: '>=3.5.17'
+  github_security_advisory:
+  - GHSA-738h-f6r7-jx59
+  references:
+  - https://access.redhat.com/errata/RHSA-2024:2146
+  - https://access.redhat.com/errata/RHSA-2024:2217
+  - https://access.redhat.com/errata/RHSA-2024:2974
+  - https://access.redhat.com/errata/RHSA-2024:3022
+  - https://access.redhat.com/security/cve/CVE-2023-43789
+  - https://bugzilla.redhat.com/show_bug.cgi?id=2242249
+  - https://lists.debian.org/debian-lts-announce/2023/10/msg00005.html
+  - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/63IBRFLQVZSMOAZBZOBKFWJP26ILRAGQ/
+  - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/I3KFUQT42R7TB4D7RISNSBQFJGLTQGUL/
+  - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/TFAJTBNO3PAIA6EGZR4PN62H6RLKNDTE/
+  - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/ZECBCLDYUGLDSVV75ECPIBW7JXOB3747/
+  reported: 2023-10-12
+  severity: ~
+- affected_versions: <3.5.19
+  cve: CVE-2026-4367
+  description: |
+    A flaw was found in libXpm. A local user with low privileges could exploit an Out-of-Bounds Read vulnerability in the `xpmNextWord()` function by processing a specially crafted or very small XPM (X PixMap) image file. This improper validation of file boundaries can cause an internal pointer to read beyond the file's end, leading to application crashes and Denial of Service conditions.
+  fixed_versions: '>=3.5.19'
+  github_security_advisory:
+  - GHSA-c2rx-36v4-qc8g
+  references:
+  - https://access.redhat.com/errata/RHSA-2026:30354
+  - https://access.redhat.com/errata/RHSA-2026:47072
+  - https://access.redhat.com/security/cve/CVE-2026-4367
+  - https://bugzilla.redhat.com/show_bug.cgi?id=2448984
+  - https://gitlab.freedesktop.org/xorg/lib/libxpm/-/commit/5448e1bd
+  - https://seclists.org/oss-sec/2026/q2/192
+  - http://www.openwall.com/lists/oss-security/2026/04/21/3
+  reported: 2026-06-16
+  severity: ~
+- affected_versions: <3.5.19
+  cve: CVE-2026-94287
+  description: |
+    A denial of service via unsigned underflow in libXpm's write path in libXpm before 3.5.19 could be used by local attackers to cause unbounded CPU usage and memory exhaustion.
+  fixed_versions: '>=3.5.19'
+  github_security_advisory:
+  - GHSA-ggh5-2m6x-59xg
+  references:
+  - https://gitlab.freedesktop.org/xorg/lib/libxpm/-/merge_requests/32/diffs?commit_id=3a68f818b1628d7ad96245b0f4d15a32a015b0ab
+  reported: 2026-09-28
+  severity: ~
+cpansa_version: 2
+name: libxpm
+perl_distributions:
+- affected:
+  - comment: Tk-b8 and Tk-b9; Tk-b12 has 3.4h
+    distributed_library_version: 3.4e
+    perl_module_versions: <400.200
+  - comment: also Tk-b12
+    distributed_library_version: 3.4h
+    perl_module_versions: ==400.200
+  - distributed_library_version: 3.4i
+    perl_module_versions: '>=400.201,<=402.000'
+  last_version_checked: '804.036'
+  name: Tk
+url: https://gitlab.freedesktop.org/xorg/lib/libxpm
