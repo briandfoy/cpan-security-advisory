@@ -21,7 +21,7 @@ Run just this test:
 Most CVE reports have an associated GitHub Security Advisory. There is code
 in L<Local::CPANSA> to look up that value and add it to a report.
 
-The code for local tools is in F<llib/> since it is not part of the distribution
+The code for local tools is in F<util/lib/> since it is not part of the distribution
 for L<CPANSA::DB>. These tools are designed to be used within the repo.
 
 =head1 AVAILABILITY
