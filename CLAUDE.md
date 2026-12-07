@@ -19,3 +19,10 @@ Advisory data lives in `cpansa/CPANSA-<Distribution>.yml`, with one file per dis
 * Bulk updates touch many files, so classify the diffs before staging.
 * Stage files with only `last_checked` or `latest_version` changes separately from advisory changes.
 * A version format change, such as `'2.023004'` to `v2.23.4`, is not a version update.
+
+## Working files
+
+* Put temporary files, test scripts, and other working files in `scratch/` in this repository. It is in `.gitignore`. Don't use the session scratchpad or `/tmp`.
+* Modify files in place, so the person can look at them in their editor.
+* Before modifying a file in any directory that is not tracked in git or has uncommitted changes, ask the person to commit it first. Files in `scratch/` are exempt.
+* Never put a secret in a file. That includes passwords, API keys, tokens, and private keys.
