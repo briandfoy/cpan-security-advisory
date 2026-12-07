@@ -171,7 +171,7 @@ name: libjpeg
 perl_distributions:
 - affected:
   - distributed_library_version: 6b
-    perl_module_versions: '>=804.024'
+    perl_module_versions: '>804.024,<=804.036'
   last_version_checked: '804.036'
   name: Tk
 - affected:

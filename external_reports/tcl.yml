@@ -264,13 +264,27 @@ cpansa_version: 2
 name: tcl
 perl_distributions:
 - affected:
-  - distributed_library_version: 8.4.14
-    perl_module_versions: '>=0.89,<=1.27'
-  last_version_checked: '1.27'
+  - comment: tcl-core/ has 8.4.14 headers and prebuilt libtclstub8.4 binaries; Tcl-0.90 and Tcl-1.02_50 do not include tcl-core/
+    distributed_library_version: 8.4.14
+    perl_module_versions: '>=0.89,<=1.54'
+  last_version_checked: '1.54'
   name: Tcl
 - affected:
-  - distributed_library_version: 8.4.5
-    perl_module_versions: '>0'
+  - distributed_library_version: 7.6p2
+    perl_module_versions: '>=402.000,<=402.004'
+  - distributed_library_version: 8.0p2
+    perl_module_versions: '>=800.000,<=800.011'
+  - distributed_library_version: 8.0.3
+    perl_module_versions: '>=800.012,<=800.013'
+  - distributed_library_version: 8.0.5
+    perl_module_versions: '>=800.014,<=800.025'
+  - distributed_library_version: 8.4.0
+    perl_module_versions: ==804.0_24
+  - distributed_library_version: 8.4.4
+    perl_module_versions: '>=804.025_beta1,<=804.025_beta10'
+  - comment: pTk/tcl.h says 8.4.5, but pTk/mTk/tclGeneric/tcl.h says 8.3.2
+    distributed_library_version: 8.4.5
+    perl_module_versions: '>=804.025_beta11,<=804.036'
   last_version_checked: '804.036'
   name: Tk
 url: https://www.tcl.tk/about/language.html

@@ -1663,7 +1663,7 @@ perl_distributions:
   - distributed_library_version: 1.2.5
     perl_module_versions: '>804.024,<=804.027'
   - distributed_library_version: 1.2.12
-    perl_module_versions: '>804.027_500,<=804.036'
+    perl_module_versions: '>=804.027_500,<=804.036'
   last_version_checked: '804.036'
   name: Tk
 url: http://www.libpng.org
