@@ -130,13 +130,13 @@ sub get_rx () {
 	  required => {
 		advisories     => $advisories,
 		cpansa_version => { type => '//int' },
-		distribution   => { type => '//str' },
+		distribution   => { type => 'tag:example.com,EXAMPLE:rx/distribution' },
 	  },
 	  optional => {
 		last_checked   => '//str',
 		latest_version => { type => '//any', of => [ '//str', '//nil' ] },
 		main_module    => { type => '//any', of => [ '//str', '//nil' ] },
-		metacpan       => { type => '//any', of => [ 'tag:example.com,EXAMPLE:rx/url', '//nil' ] },
+		metacpan       => { type => '//any', of => [ 'tag:example.com,EXAMPLE:rx/metacpan-url', '//nil' ] },
 		repo           => { type => '//any', of => [ 'tag:example.com,EXAMPLE:rx/vcs-url', '//nil' ] },
 		darkpan        => { type => '//any', of => [ '//bool', '//nil', { type => '//int', value => 1 }, { type => '//int', value => 0 } ] },
 		comment        => '//str',

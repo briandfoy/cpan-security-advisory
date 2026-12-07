@@ -28,7 +28,11 @@ are all in F<xt/lib> so far.
 
 =item * Local::Rx::Type::CVE
 
+=item * Local::Rx::Type::Distribution
+
 =item * Local::Rx::Type::GHSA
+
+=item * Local::Rx::Type::MetaCPAN_URL
 
 =item * Local::Rx::Type::URL
 
@@ -76,7 +80,9 @@ use Data::Rx;
 
 use Local::Rx::Type::CommitID;
 use Local::Rx::Type::CVE;
+use Local::Rx::Type::Distribution;
 use Local::Rx::Type::GHSA;
+use Local::Rx::Type::MetaCPAN_URL;
 use Local::Rx::Type::URL;
 use Local::Rx::Type::VCS_URL;
 use Local::Rx::Type::VersionRange;
@@ -87,7 +93,9 @@ sub new {
 		type_plugins => [ map { "Local::Rx::Type::$_" } qw(
 			YYYYMMDD
 			GHSA
+			MetaCPAN_URL
 			CVE
+			Distribution
 			URL
 			VCS_URL
 			VersionRange
