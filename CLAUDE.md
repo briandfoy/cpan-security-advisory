@@ -26,3 +26,8 @@ Advisory data lives in `cpansa/CPANSA-<Distribution>.yml`, with one file per dis
 * Modify files in place, so the person can look at them in their editor.
 * Before modifying a file in any directory that is not tracked in git or has uncommitted changes, ask the person to commit it first. Files in `scratch/` are exempt.
 * Never put a secret in a file. That includes passwords, API keys, tokens, and private keys.
+
+## Git
+
+* Claude may commit changes when a person asks. The person is the author. End each commit message with a `Co-Authored-By:` line for Claude and the current model, such as `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+* Never push to any remote.
