@@ -9,6 +9,28 @@ case "$remote_url" in
     *) exit 0 ;;
 esac
 
+# only test when the push changes cpansa/ or generated_reports/
+is_zero() { case "$1" in *[!0]*) return 1 ;; esac; }
+changed=
+while read -r local_ref local_sha remote_ref remote_sha; do
+    # deleting a remote ref: nothing to test
+    is_zero "$local_sha" && continue
+    # new remote ref, or a remote commit we don't have: can't compare
+    if is_zero "$remote_sha" || ! git cat-file -e "$remote_sha^{commit}" 2>/dev/null; then
+        changed=1
+        break
+    fi
+    if [ -n "$(git diff --name-only "$remote_sha" "$local_sha" -- cpansa generated_reports)" ]; then
+        changed=1
+        break
+    fi
+done
+
+if [ -z "$changed" ]; then
+    echo "No changes to cpansa/ or generated_reports/; skipping tests."
+    exit 0
+fi
+
 stamp="$(git rev-parse --git-dir)/pre-push-tested"
 head=$(git rev-parse HEAD)
 
