@@ -44,7 +44,9 @@ advisories:
   - https://kc.mcafee.com/corporate/index?page=content&id=SB10365
   reported: 2019-05-30
   severity: critical
-- affected_versions: =3.35.1,=3.37.0
+- affected_versions:
+  - ==3.35.1
+  - ==3.37.0
   cve: CVE-2021-45346
   description: |
     ** DISPUTED ** A Memory Leak vulnerability exists in SQLite Project SQLite3 3.35.1 and 3.37.0 via maliciously crafted SQL Queries (made via editing the Database File), it is possible to query a record, and leak subsequent bytes of memory that extend beyond the record, which could let a malicious user obtain sensitive information. NOTE: The developer disputes this as a vulnerability stating that If you give SQLite a corrupted database file and submit a query against the database, it might read parts of the database that you did not intend or expect.
@@ -59,7 +61,7 @@ advisories:
   - https://sqlite.org/forum/forumpost/056d557c2f8c452ed5
   reported: 2022-02-14
   severity: medium
-- affected_versions: =3.36.0
+- affected_versions: ==3.36.0
   cve: CVE-2021-36690
   description: |
     ** DISPUTED ** A segmentation fault can occur in the sqlite3.exe command-line component of SQLite 3.36.0 via the idxGetTableInfo function when there is a crafted SQL query. NOTE: the vendor disputes the relevance of this report because a sqlite3.exe user already has full privileges (e.g., is intentionally allowed to execute commands). This report does NOT imply any problem in the SQLite library.
@@ -137,7 +139,7 @@ advisories:
   - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
   reported: 2020-04-09
   severity: high
-- affected_versions: =3.27.2
+- affected_versions: ==3.27.2
   cve: CVE-2019-9937
   description: |
     In SQLite 3.27.2, interleaving reads and writes in a single transaction with an fts5 virtual table will lead to a NULL Pointer Dereference in fts5ChunkIterate in sqlite3.c. This is related to ext/fts5/fts5_hash.c and ext/fts5/fts5_index.c.
@@ -160,7 +162,7 @@ advisories:
   - https://lists.debian.org/debian-lts-announce/2020/08/msg00037.html
   reported: 2019-03-22
   severity: high
-- affected_versions: =3.27.2
+- affected_versions: ==3.27.2
   cve: CVE-2019-9936
   description: |
     In SQLite 3.27.2, running fts5 prefix queries inside a transaction could trigger a heap-based buffer over-read in fts5HashEntrySort in sqlite3.c, which may lead to an information leak. This is related to ext/fts5/fts5_hash.c.
@@ -183,7 +185,7 @@ advisories:
   - https://lists.debian.org/debian-lts-announce/2020/08/msg00037.html
   reported: 2019-03-22
   severity: high
-- affected_versions: =3.30.1
+- affected_versions: ==3.30.1
   cve: CVE-2019-20218
   description: |
     selectExpander in select.c in SQLite 3.30.1 proceeds with WITH stack unwinding even after a parsing error.
@@ -199,7 +201,7 @@ advisories:
   - https://lists.debian.org/debian-lts-announce/2020/12/msg00016.html
   reported: 2020-01-02
   severity: high
-- affected_versions: =3.30.1
+- affected_versions: ==3.30.1
   cve: CVE-2019-19959
   description: |
     ext/misc/zipfile.c in SQLite 3.30.1 mishandles certain uses of INSERT INTO in situations involving embedded '\\0' characters in filenames, leading to a memory-management error that can be detected by (for example) valgrind.
@@ -214,7 +216,7 @@ advisories:
   - https://www.oracle.com/security-alerts/cpuapr2020.html
   reported: 2020-01-03
   severity: high
-- affected_versions: =3.30.1
+- affected_versions: ==3.30.1
   cve: CVE-2019-19926
   description: |
     multiSelect in select.c in SQLite 3.30.1 mishandles certain errors during parsing, as demonstrated by errors from sqlite3WindowRewrite() calls. NOTE: this vulnerability exists because of an incomplete fix for CVE-2019-19880.
@@ -235,7 +237,7 @@ advisories:
   - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
   reported: 2019-12-23
   severity: high
-- affected_versions: =3.30.1
+- affected_versions: ==3.30.1
   cve: CVE-2019-19925
   description: |
     zipfileUpdate in ext/misc/zipfile.c in SQLite 3.30.1 mishandles a NULL pathname during an update of a ZIP archive.
@@ -255,7 +257,7 @@ advisories:
   - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
   reported: 2019-12-24
   severity: high
-- affected_versions: =3.30.1
+- affected_versions: ==3.30.1
   cve: CVE-2019-19924
   description: |
     SQLite 3.30.1 mishandles certain parser-tree rewriting, related to expr.c, vdbeaux.c, and window.c. This is caused by incorrect sqlite3WindowRewrite() error handling.
@@ -272,7 +274,7 @@ advisories:
   - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
   reported: 2019-12-24
   severity: medium
-- affected_versions: =3.30.1
+- affected_versions: ==3.30.1
   cve: CVE-2019-19923
   description: |
     flattenSubquery in select.c in SQLite 3.30.1 mishandles certain uses of SELECT DISTINCT involving a LEFT JOIN in which the right-hand side is a view. This can cause a NULL pointer dereference (or incorrect results).
@@ -292,7 +294,7 @@ advisories:
   - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
   reported: 2019-12-24
   severity: high
-- affected_versions: =3.30.1
+- affected_versions: ==3.30.1
   cve: CVE-2019-19880
   description: |
     exprListAppendList in window.c in SQLite 3.30.1 allows attackers to trigger an invalid pointer dereference because constant integer values in ORDER BY clauses of window definitions are mishandled.
@@ -312,7 +314,7 @@ advisories:
   - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
   reported: 2019-12-18
   severity: high
-- affected_versions: =3.30.1
+- affected_versions: ==3.30.1
   cve: CVE-2019-19646
   description: |
     pragma.c in SQLite through 3.30.1 mishandles NOT NULL in an integrity_check PRAGMA command in certain cases of generated columns.
@@ -329,7 +331,7 @@ advisories:
   - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
   reported: 2019-12-09
   severity: critical
-- affected_versions: =3.30.1
+- affected_versions: ==3.30.1
   cve: CVE-2019-19645
   description: |
     alter.c in SQLite through 3.30.1 allows attackers to trigger infinite recursion via certain types of self-referential views in conjunction with ALTER TABLE statements.
@@ -345,7 +347,7 @@ advisories:
   - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
   reported: 2019-12-09
   severity: medium
-- affected_versions: =3.30.1
+- affected_versions: ==3.30.1
   cve: CVE-2019-19603
   description: |
     SQLite 3.30.1 mishandles certain SELECT statements with a nonexistent VIEW, leading to an application crash.
@@ -362,7 +364,7 @@ advisories:
   - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
   reported: 2019-12-09
   severity: high
-- affected_versions: =3.30.1
+- affected_versions: ==3.30.1
   cve: CVE-2019-19317
   description: |
     lookupName in resolve.c in SQLite 3.30.1 omits bits from the colUsed bitmask in the case of a generated column, which allows attackers to cause a denial of service or possibly have unspecified other impact.
@@ -376,7 +378,7 @@ advisories:
   - https://www.oracle.com/security-alerts/cpuapr2020.html
   - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
   reported: 2019-12-05
-- affected_versions: =3.30.1
+- affected_versions: ==3.30.1
   cve: CVE-2019-19244
   description: |
     sqlite3Select in select.c in SQLite 3.30.1 allows a crash if a sub-select uses both DISTINCT and window functions, and also has certain ORDER BY usage.
@@ -502,7 +504,7 @@ advisories:
   - https://kc.mcafee.com/corporate/index?page=content&id=SB10365
   reported: 2019-04-03
   severity: high
-- affected_versions: =3.25.2
+- affected_versions: ==3.25.2
   cve: CVE-2018-20505
   description: |
     SQLite 3.25.2, when queries are run on a table with a malformed PRIMARY KEY, allows remote attackers to cause a denial of service (application crash) by leveraging the ability to run arbitrary SQL statements (such as in certain WebSQL use cases).
@@ -534,7 +536,7 @@ advisories:
   - https://usn.ubuntu.com/4019-1/
   reported: 2019-04-03
   severity: high
-- affected_versions: =3.25.3
+- affected_versions: ==3.25.3
   cve: CVE-2018-20346
   description: |
     SQLite before 3.25.3, when the FTS3 extension is enabled, encounters an integer overflow (and resultant buffer overflow) for FTS3 queries that occur after crafted changes to FTS3 shadow tables, allowing remote attackers to execute arbitrary code by leveraging the ability to run arbitrary SQL statements (such as in certain WebSQL use cases), aka Magellan.
@@ -577,7 +579,7 @@ advisories:
   - https://kc.mcafee.com/corporate/index?page=content&id=SB10365
   reported: 2018-12-21
   severity: high
-- affected_versions: =3.20.1
+- affected_versions: ==3.20.1
   cve: CVE-2017-15286
   description: |
     SQLite 3.20.1 has a NULL pointer dereference in tableColumnList in shell.c because it fails to consider certain cases where `sqlite3_step(pStmt)==SQLITE_ROW` is false and a data structure is never initialized.
@@ -589,7 +591,7 @@ advisories:
   - http://www.securityfocus.com/bid/101285
   reported: 2017-10-12
   severity: high
-- affected_versions: =3.20.0
+- affected_versions: ==3.20.0
   cve: CVE-2017-13685
   description: |
     The dump_callback function in SQLite 3.20.0 allows remote attackers to cause a denial of service (EXC_BAD_ACCESS and application crash) via a crafted file.
@@ -775,7 +777,7 @@ advisories:
   - https://security.gentoo.org/glsa/202210-40
   reported: 2021-03-23
   severity: medium
-- affected_versions: =3.31.1
+- affected_versions: ==3.31.1
   cve: CVE-2020-9327
   description: |
     In SQLite 3.31.1, isAuxiliaryVtabOperator allows attackers to trigger a NULL pointer dereference and segmentation fault because of generated column optimizations.
@@ -796,7 +798,7 @@ advisories:
   - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
   reported: 2020-02-21
   severity: high
-- affected_versions: =3.31.1
+- affected_versions: ==3.31.1
   cve: CVE-2020-35527
   description: |
     In SQLite 3.31.1, there is an out of bounds access problem through ALTER TABLE for views that have a nested FROM clause.
@@ -807,7 +809,7 @@ advisories:
   - https://www.sqlite.org/src/info/c431b3fd8fd0f6a6
   reported: 2022-09-01
   severity: critical
-- affected_versions: =3.32.2
+- affected_versions: ==3.32.2
   cve: CVE-2020-13871
   description: |
     SQLite 3.32.2 has a use-after-free in resetAccumulator in select.c because the parse tree rewrite for window functions is too late.
@@ -986,7 +988,7 @@ advisories:
   - https://security.gentoo.org/glsa/202210-40
   reported: 2022-08-03
   severity: high
-- affected_versions: =3.31.1
+- affected_versions: ==3.31.1
   cve: CVE-2020-35525
   description: |
     In SQlite 3.31.1, a potential null pointer derreference was found in the INTERSEC query processing.
@@ -1038,33 +1040,33 @@ perl_distributions:
   - distributed_library_version: 3.0.4
     perl_module_versions: '>=1.03,<=1.04'
   - distributed_library_version: 3.0.6
-    perl_module_versions: =1.05
+    perl_module_versions: ==1.05
   - distributed_library_version: 3.0.7
-    perl_module_versions: =1.06
+    perl_module_versions: ==1.06
   - distributed_library_version: 3.0.8
-    perl_module_versions: =1.07
+    perl_module_versions: ==1.07
   - distributed_library_version: 3.1.3
-    perl_module_versions: =1.08
+    perl_module_versions: ==1.08
   - distributed_library_version: 3.2.2
-    perl_module_versions: =1.09
+    perl_module_versions: ==1.09
   - distributed_library_version: 3.2.7
     perl_module_versions: '>=1.10,<=1.11'
   - distributed_library_version: 3.3.5
-    perl_module_versions: =1.12
+    perl_module_versions: ==1.12
   - distributed_library_version: 3.3.7
-    perl_module_versions: =1.13
+    perl_module_versions: ==1.13
   - distributed_library_version: 3.4.2
-    perl_module_versions: =1.14
+    perl_module_versions: ==1.14
   - distributed_library_version: 3.6.12
     perl_module_versions: '>=1.19_01,<=1.22_04'
   - distributed_library_version: 3.6.13
     perl_module_versions: '>=1.22_05,<=1.26_01'
   - distributed_library_version: 3.6.15
-    perl_module_versions: =1.26_02
+    perl_module_versions: ==1.26_02
   - distributed_library_version: 3.6.17
-    perl_module_versions: =1.26_03
+    perl_module_versions: ==1.26_03
   - distributed_library_version: 3.6.18
-    perl_module_versions: =1.26_04
+    perl_module_versions: ==1.26_04
   - distributed_library_version: 3.6.19
     perl_module_versions: '>=1.26_05,<=1.26_06'
   - distributed_library_version: 3.6.20
@@ -1074,47 +1076,47 @@ perl_distributions:
   - distributed_library_version: 3.6.23
     perl_module_versions: '>=1.29,<=1.30_02'
   - distributed_library_version: 3.6.23.1
-    perl_module_versions: =1.30_03
+    perl_module_versions: ==1.30_03
   - distributed_library_version: 3.7.2
     perl_module_versions: '>=1.30_04,<=1.31'
   - distributed_library_version: 3.7.4
-    perl_module_versions: =1.32_01
+    perl_module_versions: ==1.32_01
   - distributed_library_version: 3.7.5
-    perl_module_versions: =1.32_02
+    perl_module_versions: ==1.32_02
   - distributed_library_version: 3.7.6.2
-    perl_module_versions: =1.32_03
+    perl_module_versions: ==1.32_03
   - distributed_library_version: 3.7.6.3
-    perl_module_versions: =1.32_04
+    perl_module_versions: ==1.32_04
   - distributed_library_version: 3.7.6.3
-    perl_module_versions: =1.33
+    perl_module_versions: ==1.33
   - distributed_library_version: 3.7.9
     perl_module_versions: '>=1.34_01,<=1.34_03'
   - distributed_library_version: 3.7.10
-    perl_module_versions: =1.36_01
+    perl_module_versions: ==1.36_01
   - distributed_library_version: 3.7.9
-    perl_module_versions: =1.36_02
+    perl_module_versions: ==1.36_02
   - distributed_library_version: 3.7.11
-    perl_module_versions: =1.36_03
+    perl_module_versions: ==1.36_03
   - distributed_library_version: 3.7.12
-    perl_module_versions: =1.36_04
+    perl_module_versions: ==1.36_04
   - distributed_library_version: 3.7.12.1
-    perl_module_versions: =1.37
+    perl_module_versions: ==1.37
   - distributed_library_version: 3.7.14
-    perl_module_versions: =1.38_01
+    perl_module_versions: ==1.38_01
   - distributed_library_version: 3.7.16.1
-    perl_module_versions: =1.38_02
+    perl_module_versions: ==1.38_02
   - distributed_library_version: 3.7.17
     perl_module_versions: '>=1.38_03,<=1.40'
   - distributed_library_version: 3.8.0
-    perl_module_versions: =1.41_01
+    perl_module_versions: ==1.41_01
   - distributed_library_version: 3.8.0.1
-    perl_module_versions: =1.41_02
+    perl_module_versions: ==1.41_02
   - distributed_library_version: 3.8.0.2
-    perl_module_versions: =1.41_03
+    perl_module_versions: ==1.41_03
   - distributed_library_version: 3.8.2
     perl_module_versions: '>=1.41_04,<=1.41_05'
   - distributed_library_version: 3.8.3.1
-    perl_module_versions: =1.41_06
+    perl_module_versions: ==1.41_06
   - distributed_library_version: 3.8.4.1
     perl_module_versions: '>=1.41_07,<=1.43_02'
   - distributed_library_version: 3.8.5
@@ -1126,7 +1128,7 @@ perl_distributions:
   - distributed_library_version: 3.8.7.2
     perl_module_versions: '>=1.45_06,<=1.46'
   - distributed_library_version: 3.8.8.2
-    perl_module_versions: =1.47_01
+    perl_module_versions: ==1.47_01
   - distributed_library_version: 3.8.9
     perl_module_versions: '>=1.47_02,<1.47_04'
   - distributed_library_version: 3.8.10
@@ -1136,35 +1138,35 @@ perl_distributions:
   - distributed_library_version: 3.9.2
     perl_module_versions: '>=1.49_03,<=1.49_04'
   - distributed_library_version: 3.10.0
-    perl_module_versions: =1.49_05
+    perl_module_versions: ==1.49_05
   - distributed_library_version: 3.10.1
-    perl_module_versions: =1.49_06
+    perl_module_versions: ==1.49_06
   - distributed_library_version: 3.10.2
     perl_module_versions: '>=1.49_07,<=1.50'
   - distributed_library_version: 3.11.0
     perl_module_versions: '>=1.51_01,<=1.51_03'
   - distributed_library_version: 3.11.1
-    perl_module_versions: =1.51_04
+    perl_module_versions: ==1.51_04
   - distributed_library_version: 3.13.0
-    perl_module_versions: =1.51_05
+    perl_module_versions: ==1.51_05
   - distributed_library_version: 3.15.0
-    perl_module_versions: =1.51_06
+    perl_module_versions: ==1.51_06
   - distributed_library_version: 3.13.0
     perl_module_versions: '>=1.51_07,<=1.54'
   - distributed_library_version: 3.16.0
-    perl_module_versions: =1.55_01
+    perl_module_versions: ==1.55_01
   - distributed_library_version: 3.16.2
-    perl_module_versions: =1.55_02
+    perl_module_versions: ==1.55_02
   - distributed_library_version: 3.17.0
-    perl_module_versions: =1.55_03
+    perl_module_versions: ==1.55_03
   - distributed_library_version: 3.21.0
     perl_module_versions: '>=1.55_04,<=1.55_05'
   - distributed_library_version: 3.19.3
-    perl_module_versions: =1.55_06
+    perl_module_versions: ==1.55_06
   - distributed_library_version: 3.22.0
     perl_module_versions: '>=1.55_07,<=1.58'
   - distributed_library_version: 3.25.0
-    perl_module_versions: =1.59_01
+    perl_module_versions: ==1.59_01
   - distributed_library_version: 3.25.2
     perl_module_versions: '>=1.59_02,<=1.60'
   - distributed_library_version: 3.25.3
@@ -1174,29 +1176,29 @@ perl_distributions:
   - distributed_library_version: 3.27.1
     perl_module_versions: '>=1.63_02,<=1.63_03'
   - distributed_library_version: 3.28.0
-    perl_module_versions: =1.63_04
+    perl_module_versions: ==1.63_04
   - distributed_library_version: 3.29.0
     perl_module_versions: '>=1.63_05,<=1.64'
   - distributed_library_version: 3.30.1
-    perl_module_versions: =1.65_01
+    perl_module_versions: ==1.65_01
   - distributed_library_version: 3.31.1
-    perl_module_versions: =1.65_02
+    perl_module_versions: ==1.65_02
   - distributed_library_version: 3.32.3
     perl_module_versions: '>=1.65_03,<=1.66'
   - distributed_library_version: 3.33.0
-    perl_module_versions: =1.67_01
+    perl_module_versions: ==1.67_01
   - distributed_library_version: 3.34.0
-    perl_module_versions: =1.67_02
+    perl_module_versions: ==1.67_02
   - distributed_library_version: 3.35.3
-    perl_module_versions: =1.67_03
+    perl_module_versions: ==1.67_03
   - distributed_library_version: 3.35.5
     perl_module_versions: '>=1.67_04,<=1.67_06'
   - distributed_library_version: 3.36.0
     perl_module_versions: '>=1.67_07,<=1.70'
   - distributed_library_version: 3.37.0
-    perl_module_versions: =1.71_01
+    perl_module_versions: ==1.71_01
   - distributed_library_version: 3.37.2
-    perl_module_versions: =1.71_02
+    perl_module_versions: ==1.71_02
   - distributed_library_version: 3.38.0
     perl_module_versions: '>=1.71_03,<=1.71_06'
   - distributed_library_version: 3.39.4
