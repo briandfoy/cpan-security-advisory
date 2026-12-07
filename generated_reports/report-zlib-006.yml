@@ -174,8 +174,8 @@ cpansa_version: 2
 distribution: SPVM-Resource-Zlib-V1_2_11
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:18:59 2026
+  date: Mon Dec  7 17:40:04 2026
   from: external_reports/zlib.yml
-last_checked: 1796681939
+last_checked: 1796683204
 latest_version: 0.03
 repo: ~

@@ -68,8 +68,8 @@ cpansa_version: 2
 distribution: DBD-SQLite
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:18:54 2026
+  date: Mon Dec  7 17:39:57 2026
   from: external_reports/sqlite.yml
-last_checked: 1796681934
+last_checked: 1796683197
 latest_version: 1.78
 repo: https://github.com/DBD-SQLite/DBD-SQLite

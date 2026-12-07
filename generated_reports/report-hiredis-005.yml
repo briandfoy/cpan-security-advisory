@@ -37,8 +37,8 @@ cpansa_version: 2
 distribution: EV-Hiredis
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:17:34 2026
+  date: Mon Dec  7 17:38:46 2026
   from: external_reports/hiredis.yml
-last_checked: 1796681854
+last_checked: 1796683126
 latest_version: 0.07
 repo: https://github.com/typester/EV-Hiredis.git

@@ -270,8 +270,8 @@ cpansa_version: 2
 distribution: Git-Raw
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:18:28 2026
+  date: Mon Dec  7 17:39:35 2026
   from: external_reports/libgit2.yml
-last_checked: 1796681908
+last_checked: 1796683175
 latest_version: 0.90
 repo: git://github.com/jacquesg/p5-Git-Raw.git

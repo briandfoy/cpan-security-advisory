@@ -198,8 +198,8 @@ cpansa_version: 2
 distribution: Git-XS
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:19:02 2026
+  date: Mon Dec  7 17:40:06 2026
   from: external_reports/zlib.yml
-last_checked: 1796681942
+last_checked: 1796683206
 latest_version: 0.02
 repo: ~

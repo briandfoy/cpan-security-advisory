@@ -38,8 +38,8 @@ cpansa_version: 2
 distribution: Win32-File-Summary
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:18:35 2026
+  date: Mon Dec  7 17:39:42 2026
   from: external_reports/mxml.yml
-last_checked: 1796681915
+last_checked: 1796683182
 latest_version: 0.01
 repo: ~
