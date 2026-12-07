@@ -1,5 +1,5 @@
-# created by util/generate at Mon Dec  7 22:42:14 2026
-# https://github.com/briandfoy/cpan-security-advisory.git 59042a79f35ac4001dd9b1d85b958ec08933a574
+# created by util/generate at Mon Dec  7 23:01:03 2026
+# https://github.com/briandfoy/cpan-security-advisory.git 504bf6890ed118cd23c60d7ddee0b8ea151fdfdb
 
 =encoding utf8
 
@@ -82,7 +82,7 @@ package CPANSA::DB;
 use strict;
 use warnings;
 
-our $VERSION = '20261207.002';
+our $VERSION = '20261207.003';
 
 sub db {
 	{
@@ -18676,7 +18676,7 @@ sub db {
         {
           "date" => "2014-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.019010",
+          "perl_release" => "5.01901",
           "version" => "2.04"
         },
         {
@@ -18700,7 +18700,7 @@ sub db {
         {
           "date" => "2017-02-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.02501",
+          "perl_release" => "5.025010",
           "version" => "2.17"
         },
         {
@@ -23891,7 +23891,7 @@ sub db {
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038",
+          "perl_release" => "5.038000",
           "version" => "2.204_001"
         }
       ]
@@ -26378,7 +26378,7 @@ sub db {
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038",
+          "perl_release" => "5.038000",
           "version" => "2.204_001"
         }
       ]
@@ -37488,7 +37488,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -37516,7 +37516,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -37559,7 +37559,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -37586,7 +37586,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -37623,7 +37623,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -37660,7 +37660,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -37679,7 +37679,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -37702,7 +37702,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -37721,7 +37721,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -37753,7 +37753,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -37784,7 +37784,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -37815,7 +37815,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -37847,7 +37847,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -37876,7 +37876,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -37909,7 +37909,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -37936,7 +37936,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -37966,7 +37966,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -38000,7 +38000,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -38038,7 +38038,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -38076,7 +38076,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -38096,7 +38096,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -38113,7 +38113,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.05"
+            "==1.05"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -38137,7 +38137,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -38165,7 +38165,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -38208,7 +38208,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -38235,7 +38235,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -38272,7 +38272,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -38309,7 +38309,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -38328,7 +38328,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -38351,7 +38351,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -38370,7 +38370,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -38402,7 +38402,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -38433,7 +38433,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -38464,7 +38464,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -38496,7 +38496,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -38525,7 +38525,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -38558,7 +38558,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -38585,7 +38585,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -38615,7 +38615,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -38649,7 +38649,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -38687,7 +38687,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -38725,7 +38725,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -38745,7 +38745,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -38762,7 +38762,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.06"
+            "==1.06"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -38786,7 +38786,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -38814,7 +38814,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -38857,7 +38857,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -38884,7 +38884,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -38921,7 +38921,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -38958,7 +38958,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -38977,7 +38977,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -39000,7 +39000,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -39019,7 +39019,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -39051,7 +39051,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -39082,7 +39082,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -39113,7 +39113,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -39145,7 +39145,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -39174,7 +39174,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -39207,7 +39207,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -39234,7 +39234,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -39264,7 +39264,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -39298,7 +39298,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -39336,7 +39336,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -39374,7 +39374,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -39394,7 +39394,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -39411,7 +39411,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.07"
+            "==1.07"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -39435,7 +39435,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -39463,7 +39463,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -39506,7 +39506,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -39533,7 +39533,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -39570,7 +39570,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -39607,7 +39607,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -39626,7 +39626,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -39649,7 +39649,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -39668,7 +39668,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -39700,7 +39700,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -39731,7 +39731,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -39762,7 +39762,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -39794,7 +39794,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -39823,7 +39823,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -39856,7 +39856,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -39883,7 +39883,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -39913,7 +39913,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -39947,7 +39947,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -39985,7 +39985,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -40023,7 +40023,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -40043,7 +40043,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -40060,7 +40060,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.08"
+            "==1.08"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -40084,7 +40084,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -40112,7 +40112,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -40155,7 +40155,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -40182,7 +40182,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -40219,7 +40219,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -40256,7 +40256,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -40275,7 +40275,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -40298,7 +40298,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -40317,7 +40317,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -40349,7 +40349,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -40380,7 +40380,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -40411,7 +40411,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -40443,7 +40443,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -40472,7 +40472,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -40505,7 +40505,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -40532,7 +40532,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -40562,7 +40562,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -40596,7 +40596,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -40634,7 +40634,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -40672,7 +40672,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -40692,7 +40692,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -40709,7 +40709,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.09"
+            "==1.09"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -41382,7 +41382,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -41410,7 +41410,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -41453,7 +41453,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -41480,7 +41480,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -41517,7 +41517,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -41554,7 +41554,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -41573,7 +41573,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -41596,7 +41596,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -41615,7 +41615,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -41647,7 +41647,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -41678,7 +41678,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -41709,7 +41709,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -41741,7 +41741,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -41770,7 +41770,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -41803,7 +41803,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -41830,7 +41830,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -41860,7 +41860,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -41894,7 +41894,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -41932,7 +41932,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -41970,7 +41970,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -41990,7 +41990,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -42007,7 +42007,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.12"
+            "==1.12"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -42031,7 +42031,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -42059,7 +42059,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -42102,7 +42102,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -42129,7 +42129,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -42166,7 +42166,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -42203,7 +42203,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -42222,7 +42222,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -42245,7 +42245,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -42264,7 +42264,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -42296,7 +42296,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -42327,7 +42327,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -42358,7 +42358,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -42390,7 +42390,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -42419,7 +42419,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -42452,7 +42452,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -42479,7 +42479,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -42509,7 +42509,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -42543,7 +42543,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -42581,7 +42581,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -42619,7 +42619,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -42639,7 +42639,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -42656,7 +42656,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.13"
+            "==1.13"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -42680,7 +42680,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -42708,7 +42708,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -42751,7 +42751,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -42778,7 +42778,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -42815,7 +42815,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -42852,7 +42852,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -42871,7 +42871,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -42894,7 +42894,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -42913,7 +42913,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -42945,7 +42945,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -42976,7 +42976,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -43007,7 +43007,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -43039,7 +43039,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -43068,7 +43068,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -43101,7 +43101,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -43128,7 +43128,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -43158,7 +43158,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -43192,7 +43192,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -43230,7 +43230,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -43268,7 +43268,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -43288,7 +43288,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -43305,7 +43305,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.14"
+            "==1.14"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -44627,7 +44627,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -44655,7 +44655,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -44698,7 +44698,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -44725,7 +44725,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -44762,7 +44762,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -44799,7 +44799,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -44818,7 +44818,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -44841,7 +44841,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -44860,7 +44860,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -44892,7 +44892,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -44923,7 +44923,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -44954,7 +44954,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -44986,7 +44986,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -45015,7 +45015,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -45048,7 +45048,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -45075,7 +45075,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -45105,7 +45105,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -45139,7 +45139,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -45177,7 +45177,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -45215,7 +45215,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -45235,7 +45235,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -45252,7 +45252,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_02"
+            "==1.26_02"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -45276,7 +45276,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -45304,7 +45304,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -45347,7 +45347,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -45374,7 +45374,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -45411,7 +45411,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -45448,7 +45448,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -45467,7 +45467,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -45490,7 +45490,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -45509,7 +45509,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -45541,7 +45541,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -45572,7 +45572,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -45603,7 +45603,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -45635,7 +45635,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -45664,7 +45664,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -45697,7 +45697,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -45724,7 +45724,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -45754,7 +45754,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -45788,7 +45788,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -45826,7 +45826,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -45864,7 +45864,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -45884,7 +45884,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -45901,7 +45901,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_03"
+            "==1.26_03"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -45925,7 +45925,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -45953,7 +45953,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -45996,7 +45996,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -46023,7 +46023,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -46060,7 +46060,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -46097,7 +46097,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -46116,7 +46116,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -46139,7 +46139,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -46158,7 +46158,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -46190,7 +46190,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -46221,7 +46221,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -46252,7 +46252,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -46284,7 +46284,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -46313,7 +46313,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -46346,7 +46346,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -46373,7 +46373,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -46403,7 +46403,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -46437,7 +46437,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -46475,7 +46475,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -46513,7 +46513,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -46533,7 +46533,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -46550,7 +46550,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.26_04"
+            "==1.26_04"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -49170,7 +49170,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -49198,7 +49198,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -49241,7 +49241,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -49268,7 +49268,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -49305,7 +49305,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -49342,7 +49342,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -49361,7 +49361,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -49384,7 +49384,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -49403,7 +49403,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -49435,7 +49435,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -49466,7 +49466,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -49497,7 +49497,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -49529,7 +49529,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -49558,7 +49558,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -49591,7 +49591,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -49618,7 +49618,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -49648,7 +49648,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -49682,7 +49682,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -49720,7 +49720,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -49758,7 +49758,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -49778,7 +49778,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -49795,7 +49795,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.30_03"
+            "==1.30_03"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -50468,7 +50468,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -50496,7 +50496,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -50539,7 +50539,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -50566,7 +50566,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -50603,7 +50603,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -50640,7 +50640,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -50659,7 +50659,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -50682,7 +50682,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -50701,7 +50701,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -50733,7 +50733,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -50764,7 +50764,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -50795,7 +50795,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -50827,7 +50827,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -50856,7 +50856,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -50889,7 +50889,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -50916,7 +50916,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -50946,7 +50946,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -50980,7 +50980,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -51018,7 +51018,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -51056,7 +51056,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -51076,7 +51076,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -51093,7 +51093,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_01"
+            "==1.32_01"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -51117,7 +51117,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -51145,7 +51145,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -51188,7 +51188,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -51215,7 +51215,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -51252,7 +51252,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -51289,7 +51289,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -51308,7 +51308,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -51331,7 +51331,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -51350,7 +51350,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -51382,7 +51382,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -51413,7 +51413,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -51444,7 +51444,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -51476,7 +51476,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -51505,7 +51505,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -51538,7 +51538,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -51565,7 +51565,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -51595,7 +51595,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -51629,7 +51629,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -51667,7 +51667,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -51705,7 +51705,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -51725,7 +51725,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -51742,7 +51742,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_02"
+            "==1.32_02"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -51766,7 +51766,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -51794,7 +51794,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -51837,7 +51837,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -51864,7 +51864,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -51901,7 +51901,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -51938,7 +51938,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -51957,7 +51957,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -51980,7 +51980,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -51999,7 +51999,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -52031,7 +52031,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -52062,7 +52062,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -52093,7 +52093,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -52125,7 +52125,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -52154,7 +52154,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -52187,7 +52187,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -52214,7 +52214,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -52244,7 +52244,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -52278,7 +52278,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -52316,7 +52316,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -52354,7 +52354,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -52374,7 +52374,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -52391,7 +52391,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_03"
+            "==1.32_03"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -52415,7 +52415,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -52443,7 +52443,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -52486,7 +52486,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -52513,7 +52513,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -52550,7 +52550,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -52587,7 +52587,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -52606,7 +52606,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -52629,7 +52629,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -52648,7 +52648,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -52680,7 +52680,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -52711,7 +52711,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -52742,7 +52742,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -52774,7 +52774,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -52803,7 +52803,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -52836,7 +52836,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -52863,7 +52863,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -52893,7 +52893,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -52927,7 +52927,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -52965,7 +52965,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -53003,7 +53003,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -53023,7 +53023,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -53040,7 +53040,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.32_04"
+            "==1.32_04"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -53064,7 +53064,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -53092,7 +53092,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -53135,7 +53135,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -53162,7 +53162,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -53199,7 +53199,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -53236,7 +53236,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -53255,7 +53255,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -53278,7 +53278,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -53297,7 +53297,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -53329,7 +53329,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -53360,7 +53360,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -53391,7 +53391,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -53423,7 +53423,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -53452,7 +53452,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -53485,7 +53485,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -53512,7 +53512,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -53542,7 +53542,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -53576,7 +53576,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -53614,7 +53614,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -53652,7 +53652,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -53672,7 +53672,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -53689,7 +53689,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.33"
+            "==1.33"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -54362,7 +54362,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -54390,7 +54390,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -54433,7 +54433,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -54460,7 +54460,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -54497,7 +54497,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -54534,7 +54534,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -54553,7 +54553,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -54576,7 +54576,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -54595,7 +54595,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -54627,7 +54627,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -54658,7 +54658,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -54689,7 +54689,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -54721,7 +54721,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -54750,7 +54750,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -54783,7 +54783,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -54810,7 +54810,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -54840,7 +54840,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -54874,7 +54874,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -54912,7 +54912,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -54950,7 +54950,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -54970,7 +54970,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -54987,7 +54987,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_01"
+            "==1.36_01"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -55011,7 +55011,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -55039,7 +55039,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -55082,7 +55082,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -55109,7 +55109,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -55146,7 +55146,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -55183,7 +55183,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -55202,7 +55202,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -55225,7 +55225,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -55244,7 +55244,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -55276,7 +55276,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -55307,7 +55307,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -55338,7 +55338,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -55370,7 +55370,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -55399,7 +55399,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -55432,7 +55432,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -55459,7 +55459,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -55489,7 +55489,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -55523,7 +55523,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -55561,7 +55561,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -55599,7 +55599,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -55619,7 +55619,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -55636,7 +55636,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_02"
+            "==1.36_02"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -55660,7 +55660,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -55688,7 +55688,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -55731,7 +55731,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -55758,7 +55758,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -55795,7 +55795,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -55832,7 +55832,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -55851,7 +55851,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -55874,7 +55874,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -55893,7 +55893,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -55925,7 +55925,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -55956,7 +55956,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -55987,7 +55987,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -56019,7 +56019,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -56048,7 +56048,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -56081,7 +56081,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -56108,7 +56108,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -56138,7 +56138,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -56172,7 +56172,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -56210,7 +56210,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -56248,7 +56248,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -56268,7 +56268,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -56285,7 +56285,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_03"
+            "==1.36_03"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -56309,7 +56309,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -56337,7 +56337,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -56380,7 +56380,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -56407,7 +56407,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -56444,7 +56444,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -56481,7 +56481,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -56500,7 +56500,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -56523,7 +56523,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -56542,7 +56542,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -56574,7 +56574,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -56605,7 +56605,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -56636,7 +56636,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -56668,7 +56668,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -56697,7 +56697,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -56730,7 +56730,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -56757,7 +56757,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -56787,7 +56787,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -56821,7 +56821,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -56859,7 +56859,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -56897,7 +56897,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -56917,7 +56917,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -56934,7 +56934,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.36_04"
+            "==1.36_04"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -56958,7 +56958,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -56986,7 +56986,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -57029,7 +57029,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -57056,7 +57056,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -57093,7 +57093,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -57130,7 +57130,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -57149,7 +57149,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -57172,7 +57172,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -57191,7 +57191,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -57223,7 +57223,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -57254,7 +57254,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -57285,7 +57285,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -57317,7 +57317,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -57346,7 +57346,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -57379,7 +57379,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -57406,7 +57406,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -57436,7 +57436,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -57470,7 +57470,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -57508,7 +57508,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -57546,7 +57546,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -57566,7 +57566,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -57583,7 +57583,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.37"
+            "==1.37"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -57607,7 +57607,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -57635,7 +57635,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -57678,7 +57678,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -57705,7 +57705,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -57742,7 +57742,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -57779,7 +57779,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -57798,7 +57798,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -57821,7 +57821,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -57840,7 +57840,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -57872,7 +57872,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -57903,7 +57903,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -57934,7 +57934,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -57966,7 +57966,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -57995,7 +57995,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -58028,7 +58028,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -58055,7 +58055,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -58085,7 +58085,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -58119,7 +58119,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -58157,7 +58157,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -58195,7 +58195,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -58215,7 +58215,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -58232,7 +58232,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_01"
+            "==1.38_01"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -58256,7 +58256,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -58284,7 +58284,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -58327,7 +58327,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -58354,7 +58354,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -58391,7 +58391,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -58428,7 +58428,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -58447,7 +58447,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -58470,7 +58470,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -58489,7 +58489,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -58521,7 +58521,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -58552,7 +58552,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -58583,7 +58583,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -58615,7 +58615,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -58644,7 +58644,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -58677,7 +58677,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -58704,7 +58704,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -58734,7 +58734,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -58768,7 +58768,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -58806,7 +58806,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -58844,7 +58844,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -58864,7 +58864,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -58881,7 +58881,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.38_02"
+            "==1.38_02"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -59554,7 +59554,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -59582,7 +59582,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -59625,7 +59625,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -59652,7 +59652,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -59689,7 +59689,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -59726,7 +59726,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -59745,7 +59745,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -59768,7 +59768,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -59787,7 +59787,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -59819,7 +59819,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -59850,7 +59850,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -59881,7 +59881,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -59913,7 +59913,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -59942,7 +59942,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -59975,7 +59975,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -60002,7 +60002,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -60032,7 +60032,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -60066,7 +60066,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -60104,7 +60104,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -60142,7 +60142,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -60162,7 +60162,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -60179,7 +60179,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_01"
+            "==1.41_01"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -60203,7 +60203,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -60231,7 +60231,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -60274,7 +60274,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -60301,7 +60301,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -60338,7 +60338,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -60375,7 +60375,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -60394,7 +60394,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -60417,7 +60417,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -60436,7 +60436,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -60468,7 +60468,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -60499,7 +60499,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -60530,7 +60530,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -60562,7 +60562,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -60591,7 +60591,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -60624,7 +60624,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -60651,7 +60651,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -60681,7 +60681,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -60715,7 +60715,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -60753,7 +60753,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -60791,7 +60791,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -60811,7 +60811,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -60828,7 +60828,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_02"
+            "==1.41_02"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -60852,7 +60852,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -60880,7 +60880,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -60923,7 +60923,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -60950,7 +60950,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -60987,7 +60987,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -61024,7 +61024,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -61043,7 +61043,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2013-7443"
@@ -61066,7 +61066,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -61085,7 +61085,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -61117,7 +61117,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -61148,7 +61148,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -61179,7 +61179,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -61211,7 +61211,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -61240,7 +61240,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -61273,7 +61273,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -61300,7 +61300,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -61330,7 +61330,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -61364,7 +61364,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -61402,7 +61402,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -61440,7 +61440,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -61460,7 +61460,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -61477,7 +61477,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_03"
+            "==1.41_03"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -62127,7 +62127,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -62155,7 +62155,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -62198,7 +62198,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -62225,7 +62225,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -62262,7 +62262,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -62299,7 +62299,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -62318,7 +62318,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -62337,7 +62337,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -62369,7 +62369,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -62400,7 +62400,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -62431,7 +62431,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -62463,7 +62463,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -62492,7 +62492,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -62525,7 +62525,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -62552,7 +62552,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -62582,7 +62582,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -62616,7 +62616,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -62654,7 +62654,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -62692,7 +62692,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -62712,7 +62712,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -62729,7 +62729,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.41_06"
+            "==1.41_06"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -65883,7 +65883,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -65911,7 +65911,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -65954,7 +65954,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -65981,7 +65981,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -66018,7 +66018,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -66055,7 +66055,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -66074,7 +66074,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2015-6607"
@@ -66093,7 +66093,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2015-3416"
@@ -66125,7 +66125,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2015-3415"
@@ -66156,7 +66156,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2015-3414"
@@ -66187,7 +66187,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -66219,7 +66219,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -66248,7 +66248,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -66281,7 +66281,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -66308,7 +66308,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -66338,7 +66338,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -66372,7 +66372,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -66410,7 +66410,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -66448,7 +66448,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -66468,7 +66468,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -66485,7 +66485,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.47_01"
+            "==1.47_01"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -68561,7 +68561,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -68589,7 +68589,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -68632,7 +68632,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -68659,7 +68659,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -68696,7 +68696,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -68733,7 +68733,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -68752,7 +68752,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -68784,7 +68784,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -68813,7 +68813,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -68846,7 +68846,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -68873,7 +68873,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -68903,7 +68903,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -68937,7 +68937,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -68975,7 +68975,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -69013,7 +69013,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -69033,7 +69033,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -69050,7 +69050,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_05"
+            "==1.49_05"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -69074,7 +69074,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -69102,7 +69102,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -69145,7 +69145,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -69172,7 +69172,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -69209,7 +69209,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -69246,7 +69246,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -69265,7 +69265,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -69297,7 +69297,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -69326,7 +69326,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -69359,7 +69359,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -69386,7 +69386,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -69416,7 +69416,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -69450,7 +69450,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -69488,7 +69488,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -69526,7 +69526,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -69546,7 +69546,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -69563,7 +69563,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.49_06"
+            "==1.49_06"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -70613,7 +70613,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2016-6153"
@@ -70641,7 +70641,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -70684,7 +70684,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -70711,7 +70711,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -70748,7 +70748,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -70785,7 +70785,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -70804,7 +70804,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -70836,7 +70836,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -70865,7 +70865,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -70898,7 +70898,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -70925,7 +70925,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -70955,7 +70955,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -70989,7 +70989,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -71027,7 +71027,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -71065,7 +71065,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -71085,7 +71085,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -71102,7 +71102,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_04"
+            "==1.51_04"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -71126,7 +71126,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_05"
+            "==1.51_05"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -71169,7 +71169,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_05"
+            "==1.51_05"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -71196,7 +71196,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_05"
+            "==1.51_05"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -71233,7 +71233,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_05"
+            "==1.51_05"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -71270,7 +71270,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_05"
+            "==1.51_05"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -71289,7 +71289,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_05"
+            "==1.51_05"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -71321,7 +71321,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_05"
+            "==1.51_05"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -71350,7 +71350,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_05"
+            "==1.51_05"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -71383,7 +71383,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_05"
+            "==1.51_05"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -71410,7 +71410,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_05"
+            "==1.51_05"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -71440,7 +71440,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_05"
+            "==1.51_05"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -71474,7 +71474,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_05"
+            "==1.51_05"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -71512,7 +71512,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_05"
+            "==1.51_05"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -71550,7 +71550,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_05"
+            "==1.51_05"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -71570,7 +71570,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_05"
+            "==1.51_05"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -71587,7 +71587,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_05"
+            "==1.51_05"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -71611,7 +71611,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_06"
+            "==1.51_06"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -71654,7 +71654,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_06"
+            "==1.51_06"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -71681,7 +71681,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_06"
+            "==1.51_06"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -71718,7 +71718,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_06"
+            "==1.51_06"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -71755,7 +71755,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_06"
+            "==1.51_06"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -71774,7 +71774,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_06"
+            "==1.51_06"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -71806,7 +71806,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_06"
+            "==1.51_06"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -71835,7 +71835,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_06"
+            "==1.51_06"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -71868,7 +71868,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_06"
+            "==1.51_06"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -71895,7 +71895,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_06"
+            "==1.51_06"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -71925,7 +71925,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_06"
+            "==1.51_06"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -71959,7 +71959,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_06"
+            "==1.51_06"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -71997,7 +71997,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_06"
+            "==1.51_06"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -72035,7 +72035,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_06"
+            "==1.51_06"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -72055,7 +72055,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_06"
+            "==1.51_06"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -72072,7 +72072,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.51_06"
+            "==1.51_06"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -72581,7 +72581,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_01"
+            "==1.55_01"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -72624,7 +72624,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_01"
+            "==1.55_01"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -72651,7 +72651,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_01"
+            "==1.55_01"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -72688,7 +72688,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_01"
+            "==1.55_01"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -72725,7 +72725,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_01"
+            "==1.55_01"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -72744,7 +72744,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_01"
+            "==1.55_01"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -72776,7 +72776,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_01"
+            "==1.55_01"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -72805,7 +72805,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_01"
+            "==1.55_01"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -72838,7 +72838,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_01"
+            "==1.55_01"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -72865,7 +72865,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_01"
+            "==1.55_01"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -72895,7 +72895,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_01"
+            "==1.55_01"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -72929,7 +72929,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_01"
+            "==1.55_01"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -72967,7 +72967,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_01"
+            "==1.55_01"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -73005,7 +73005,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_01"
+            "==1.55_01"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -73025,7 +73025,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_01"
+            "==1.55_01"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -73042,7 +73042,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_01"
+            "==1.55_01"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -73066,7 +73066,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_02"
+            "==1.55_02"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -73109,7 +73109,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_02"
+            "==1.55_02"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -73136,7 +73136,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_02"
+            "==1.55_02"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -73173,7 +73173,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_02"
+            "==1.55_02"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -73210,7 +73210,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_02"
+            "==1.55_02"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -73229,7 +73229,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_02"
+            "==1.55_02"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -73261,7 +73261,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_02"
+            "==1.55_02"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -73290,7 +73290,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_02"
+            "==1.55_02"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -73323,7 +73323,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_02"
+            "==1.55_02"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -73350,7 +73350,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_02"
+            "==1.55_02"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -73380,7 +73380,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_02"
+            "==1.55_02"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -73414,7 +73414,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_02"
+            "==1.55_02"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -73452,7 +73452,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_02"
+            "==1.55_02"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -73490,7 +73490,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_02"
+            "==1.55_02"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -73510,7 +73510,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_02"
+            "==1.55_02"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -73527,7 +73527,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_02"
+            "==1.55_02"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -73551,7 +73551,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_03"
+            "==1.55_03"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -73594,7 +73594,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_03"
+            "==1.55_03"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -73621,7 +73621,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_03"
+            "==1.55_03"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -73658,7 +73658,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_03"
+            "==1.55_03"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -73695,7 +73695,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_03"
+            "==1.55_03"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -73714,7 +73714,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_03"
+            "==1.55_03"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -73746,7 +73746,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_03"
+            "==1.55_03"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -73775,7 +73775,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_03"
+            "==1.55_03"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -73808,7 +73808,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_03"
+            "==1.55_03"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -73835,7 +73835,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_03"
+            "==1.55_03"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -73865,7 +73865,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_03"
+            "==1.55_03"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -73899,7 +73899,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_03"
+            "==1.55_03"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -73937,7 +73937,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_03"
+            "==1.55_03"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -73975,7 +73975,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_03"
+            "==1.55_03"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -73995,7 +73995,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_03"
+            "==1.55_03"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -74012,7 +74012,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_03"
+            "==1.55_03"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -74489,7 +74489,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_06"
+            "==1.55_06"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -74532,7 +74532,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_06"
+            "==1.55_06"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -74559,7 +74559,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_06"
+            "==1.55_06"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -74596,7 +74596,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_06"
+            "==1.55_06"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -74633,7 +74633,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_06"
+            "==1.55_06"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -74652,7 +74652,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_06"
+            "==1.55_06"
           ],
           "cves" => [
             "CVE-2017-10989"
@@ -74684,7 +74684,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_06"
+            "==1.55_06"
           ],
           "cves" => [
             "CVE-2018-8740"
@@ -74713,7 +74713,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_06"
+            "==1.55_06"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -74746,7 +74746,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_06"
+            "==1.55_06"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -74773,7 +74773,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_06"
+            "==1.55_06"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -74803,7 +74803,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_06"
+            "==1.55_06"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -74837,7 +74837,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_06"
+            "==1.55_06"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -74875,7 +74875,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_06"
+            "==1.55_06"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -74913,7 +74913,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_06"
+            "==1.55_06"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -74933,7 +74933,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_06"
+            "==1.55_06"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -74950,7 +74950,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.55_06"
+            "==1.55_06"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -75427,7 +75427,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.59_01"
+            "==1.59_01"
           ],
           "cves" => [
             "CVE-2018-20506"
@@ -75470,7 +75470,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.59_01"
+            "==1.59_01"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -75497,7 +75497,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.59_01"
+            "==1.59_01"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -75534,7 +75534,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.59_01"
+            "==1.59_01"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -75571,7 +75571,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.59_01"
+            "==1.59_01"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -75590,7 +75590,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.59_01"
+            "==1.59_01"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -75623,7 +75623,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.59_01"
+            "==1.59_01"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -75650,7 +75650,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.59_01"
+            "==1.59_01"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -75680,7 +75680,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.59_01"
+            "==1.59_01"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -75714,7 +75714,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.59_01"
+            "==1.59_01"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -75752,7 +75752,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.59_01"
+            "==1.59_01"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -75790,7 +75790,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.59_01"
+            "==1.59_01"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -75810,7 +75810,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.59_01"
+            "==1.59_01"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -75827,7 +75827,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.59_01"
+            "==1.59_01"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -76211,6 +76211,44 @@ sub db {
           ],
           "reported" => "2020-06-27",
           "severity" => "medium"
+        },
+        {
+          "affected_versions" => [
+            ">=1.59_02,<=1.60"
+          ],
+          "cves" => [
+            "CVE-2018-20505"
+          ],
+          "description" => "SQLite 3.25.2, when queries are run on a table with a malformed PRIMARY KEY, allows remote attackers to cause a denial of service (application crash) by leveraging the ability to run arbitrary SQL statements (such as in certain WebSQL use cases).\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2018-20505-sqlite",
+          "references" => [
+            "https://support.apple.com/kb/HT209451",
+            "https://support.apple.com/kb/HT209450",
+            "https://support.apple.com/kb/HT209448",
+            "https://support.apple.com/kb/HT209447",
+            "https://support.apple.com/kb/HT209446",
+            "https://support.apple.com/kb/HT209443",
+            "https://sqlite.org/src/info/1a84668dcfdebaf12415d",
+            "https://seclists.org/bugtraq/2019/Jan/39",
+            "https://seclists.org/bugtraq/2019/Jan/33",
+            "https://seclists.org/bugtraq/2019/Jan/32",
+            "https://seclists.org/bugtraq/2019/Jan/31",
+            "https://seclists.org/bugtraq/2019/Jan/29",
+            "https://seclists.org/bugtraq/2019/Jan/28",
+            "http://www.securityfocus.com/bid/106698",
+            "http://seclists.org/fulldisclosure/2019/Jan/69",
+            "http://seclists.org/fulldisclosure/2019/Jan/68",
+            "http://seclists.org/fulldisclosure/2019/Jan/67",
+            "http://seclists.org/fulldisclosure/2019/Jan/66",
+            "http://seclists.org/fulldisclosure/2019/Jan/64",
+            "http://seclists.org/fulldisclosure/2019/Jan/62",
+            "https://security.netapp.com/advisory/ntap-20190502-0004/",
+            "https://usn.ubuntu.com/4019-1/"
+          ],
+          "reported" => "2019-04-03",
+          "severity" => "high"
         },
         {
           "affected_versions" => [
@@ -76592,6 +76630,55 @@ sub db {
           ],
           "reported" => "2020-06-27",
           "severity" => "medium"
+        },
+        {
+          "affected_versions" => [
+            ">=1.61_01,<=1.61_02"
+          ],
+          "cves" => [
+            "CVE-2018-20346"
+          ],
+          "description" => "SQLite before 3.25.3, when the FTS3 extension is enabled, encounters an integer overflow (and resultant buffer overflow) for FTS3 queries that occur after crafted changes to FTS3 shadow tables, allowing remote attackers to execute arbitrary code by leveraging the ability to run arbitrary SQL statements (such as in certain WebSQL use cases), aka Magellan.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2018-20346-sqlite",
+          "references" => [
+            "https://www.sqlite.org/releaselog/3_25_3.html",
+            "https://www.mail-archive.com/sqlite-users\@mailinglists.sqlite.org/msg113218.html",
+            "https://crbug.com/900910",
+            "https://chromium.googlesource.com/chromium/src/+/c368e30ae55600a1c3c9cb1710a54f9c55de786e",
+            "https://chromereleases.googleblog.com/2018/12/stable-channel-update-for-desktop.html",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=1659677",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=1659379",
+            "https://blade.tencent.com/magellan/index_en.html",
+            "https://access.redhat.com/articles/3758321",
+            "https://worthdoingbadly.com/sqlitebug/",
+            "https://sqlite.org/src/info/d44318f59044162e",
+            "https://sqlite.org/src/info/940f2adc8541a838",
+            "https://news.ycombinator.com/item?id=18685296",
+            "https://github.com/zhuowei/worthdoingbadly.com/blob/master/_posts/2018-12-14-sqlitebug.html",
+            "https://lists.debian.org/debian-lts-announce/2018/12/msg00012.html",
+            "https://www.synology.com/security/advisory/Synology_SA_18_61",
+            "http://www.securityfocus.com/bid/106323",
+            "https://www.freebsd.org/security/advisories/FreeBSD-EN-19:03.sqlite.asc",
+            "http://lists.opensuse.org/opensuse-security-announce/2019-04/msg00040.html",
+            "http://lists.opensuse.org/opensuse-security-announce/2019-04/msg00070.html",
+            "https://security.gentoo.org/glsa/201904-21",
+            "https://usn.ubuntu.com/4019-1/",
+            "https://usn.ubuntu.com/4019-2/",
+            "https://lists.fedoraproject.org/archives/list/package-announce\@lists.fedoraproject.org/message/PU4NZ6DDU4BEM3ACM3FM6GLEPX56ZQXK/",
+            "https://support.apple.com/HT209448",
+            "https://support.apple.com/HT209447",
+            "https://support.apple.com/HT209446",
+            "https://support.apple.com/HT209451",
+            "https://support.apple.com/HT209443",
+            "https://support.apple.com/HT209450",
+            "https://www.oracle.com/security-alerts/cpuapr2020.html",
+            "https://lists.debian.org/debian-lts-announce/2020/08/msg00037.html",
+            "https://kc.mcafee.com/corporate/index?page=content&id=SB10365"
+          ],
+          "reported" => "2018-12-21",
+          "severity" => "high"
         },
         {
           "affected_versions" => [
@@ -77418,7 +77505,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.63_04"
+            "==1.63_04"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -77445,7 +77532,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.63_04"
+            "==1.63_04"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -77482,7 +77569,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.63_04"
+            "==1.63_04"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -77519,7 +77606,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.63_04"
+            "==1.63_04"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -77538,7 +77625,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.63_04"
+            "==1.63_04"
           ],
           "cves" => [
             "CVE-2019-16168"
@@ -77571,7 +77658,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.63_04"
+            "==1.63_04"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -77598,7 +77685,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.63_04"
+            "==1.63_04"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -77628,7 +77715,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.63_04"
+            "==1.63_04"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -77662,7 +77749,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.63_04"
+            "==1.63_04"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -77700,7 +77787,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.63_04"
+            "==1.63_04"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -77738,7 +77825,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.63_04"
+            "==1.63_04"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -77758,7 +77845,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.63_04"
+            "==1.63_04"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -77775,7 +77862,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.63_04"
+            "==1.63_04"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -78180,7 +78267,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_01"
+            "==1.65_01"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -78207,7 +78294,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_01"
+            "==1.65_01"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -78244,7 +78331,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_01"
+            "==1.65_01"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -78281,7 +78368,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_01"
+            "==1.65_01"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -78300,7 +78387,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_01"
+            "==1.65_01"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -78327,7 +78414,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_01"
+            "==1.65_01"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -78357,7 +78444,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_01"
+            "==1.65_01"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -78391,7 +78478,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_01"
+            "==1.65_01"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -78429,7 +78516,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_01"
+            "==1.65_01"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -78467,7 +78554,287 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_01"
+            "==1.65_01"
+          ],
+          "cves" => [
+            "CVE-2019-20218"
+          ],
+          "description" => "selectExpander in select.c in SQLite 3.30.1 proceeds with WITH stack unwinding even after a parsing error.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2019-20218-sqlite",
+          "references" => [
+            "https://github.com/sqlite/sqlite/commit/a6c1a71cde082e09750465d5675699062922e387",
+            "https://usn.ubuntu.com/4298-1/",
+            "https://www.oracle.com/security-alerts/cpuapr2020.html",
+            "https://security.gentoo.org/glsa/202007-26",
+            "https://lists.debian.org/debian-lts-announce/2020/08/msg00037.html",
+            "https://lists.debian.org/debian-lts-announce/2020/12/msg00016.html"
+          ],
+          "reported" => "2020-01-02",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            "==1.65_01"
+          ],
+          "cves" => [
+            "CVE-2019-19959"
+          ],
+          "description" => "ext/misc/zipfile.c in SQLite 3.30.1 mishandles certain uses of INSERT INTO in situations involving embedded '\\\\0' characters in filenames, leading to a memory-management error that can be detected by (for example) valgrind.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2019-19959-sqlite",
+          "references" => [
+            "https://github.com/sqlite/sqlite/commit/1e490c4ca6b43a9cf8637d695907888349f69bec",
+            "https://github.com/sqlite/sqlite/commit/d8f2d46cbc9925e034a68aaaf60aad788d9373c1",
+            "https://security.netapp.com/advisory/ntap-20200204-0001/",
+            "https://usn.ubuntu.com/4298-1/",
+            "https://www.oracle.com/security-alerts/cpuapr2020.html"
+          ],
+          "reported" => "2020-01-03",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            "==1.65_01"
+          ],
+          "cves" => [
+            "CVE-2019-19926"
+          ],
+          "description" => "multiSelect in select.c in SQLite 3.30.1 mishandles certain errors during parsing, as demonstrated by errors from sqlite3WindowRewrite() calls. NOTE: this vulnerability exists because of an incomplete fix for CVE-2019-19880.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2019-19926-sqlite",
+          "references" => [
+            "https://github.com/sqlite/sqlite/commit/8428b3b437569338a9d1e10c4cd8154acbe33089",
+            "https://security.netapp.com/advisory/ntap-20200114-0003/",
+            "http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00010.html",
+            "http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00015.html",
+            "https://access.redhat.com/errata/RHSA-2020:0514",
+            "http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00025.html",
+            "https://www.debian.org/security/2020/dsa-4638",
+            "https://usn.ubuntu.com/4298-1/",
+            "https://www.oracle.com/security-alerts/cpuapr2020.html",
+            "https://usn.ubuntu.com/4298-2/",
+            "https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf"
+          ],
+          "reported" => "2019-12-23",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            "==1.65_01"
+          ],
+          "cves" => [
+            "CVE-2019-19925"
+          ],
+          "description" => "zipfileUpdate in ext/misc/zipfile.c in SQLite 3.30.1 mishandles a NULL pathname during an update of a ZIP archive.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2019-19925-sqlite",
+          "references" => [
+            "https://github.com/sqlite/sqlite/commit/54d501092d88c0cf89bec4279951f548fb0b8618",
+            "https://security.netapp.com/advisory/ntap-20200114-0003/",
+            "http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00010.html",
+            "http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00015.html",
+            "https://access.redhat.com/errata/RHSA-2020:0514",
+            "http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00025.html",
+            "https://www.debian.org/security/2020/dsa-4638",
+            "https://usn.ubuntu.com/4298-1/",
+            "https://www.oracle.com/security-alerts/cpuapr2020.html",
+            "https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf"
+          ],
+          "reported" => "2019-12-24",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            "==1.65_01"
+          ],
+          "cves" => [
+            "CVE-2019-19924"
+          ],
+          "description" => "SQLite 3.30.1 mishandles certain parser-tree rewriting, related to expr.c, vdbeaux.c, and window.c. This is caused by incorrect sqlite3WindowRewrite() error handling.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2019-19924-sqlite",
+          "references" => [
+            "https://github.com/sqlite/sqlite/commit/8654186b0236d556aa85528c2573ee0b6ab71be3",
+            "https://security.netapp.com/advisory/ntap-20200114-0003/",
+            "https://usn.ubuntu.com/4298-1/",
+            "https://www.oracle.com/security-alerts/cpuapr2020.html",
+            "https://lists.apache.org/thread.html/rf4c02775860db415b4955778a131c2795223f61cb8c6a450893651e4\@%3Cissues.bookkeeper.apache.org%3E",
+            "https://lists.apache.org/thread.html/r58af02e294bd07f487e2c64ffc0a29b837db5600e33b6e698b9d696b\@%3Cissues.bookkeeper.apache.org%3E",
+            "https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf"
+          ],
+          "reported" => "2019-12-24",
+          "severity" => "medium"
+        },
+        {
+          "affected_versions" => [
+            "==1.65_01"
+          ],
+          "cves" => [
+            "CVE-2019-19923"
+          ],
+          "description" => "flattenSubquery in select.c in SQLite 3.30.1 mishandles certain uses of SELECT DISTINCT involving a LEFT JOIN in which the right-hand side is a view. This can cause a NULL pointer dereference (or incorrect results).\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2019-19923-sqlite",
+          "references" => [
+            "https://github.com/sqlite/sqlite/commit/396afe6f6aa90a31303c183e11b2b2d4b7956b35",
+            "https://security.netapp.com/advisory/ntap-20200114-0003/",
+            "http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00010.html",
+            "http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00015.html",
+            "https://access.redhat.com/errata/RHSA-2020:0514",
+            "http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00025.html",
+            "https://www.debian.org/security/2020/dsa-4638",
+            "https://usn.ubuntu.com/4298-1/",
+            "https://www.oracle.com/security-alerts/cpuapr2020.html",
+            "https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf"
+          ],
+          "reported" => "2019-12-24",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            "==1.65_01"
+          ],
+          "cves" => [
+            "CVE-2019-19880"
+          ],
+          "description" => "exprListAppendList in window.c in SQLite 3.30.1 allows attackers to trigger an invalid pointer dereference because constant integer values in ORDER BY clauses of window definitions are mishandled.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2019-19880-sqlite",
+          "references" => [
+            "https://github.com/sqlite/sqlite/commit/75e95e1fcd52d3ec8282edb75ac8cd0814095d54",
+            "https://security.netapp.com/advisory/ntap-20200114-0001/",
+            "http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00010.html",
+            "http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00015.html",
+            "https://access.redhat.com/errata/RHSA-2020:0514",
+            "http://lists.opensuse.org/opensuse-security-announce/2020-02/msg00025.html",
+            "https://www.debian.org/security/2020/dsa-4638",
+            "https://usn.ubuntu.com/4298-1/",
+            "https://www.oracle.com/security-alerts/cpuapr2020.html",
+            "https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf"
+          ],
+          "reported" => "2019-12-18",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            "==1.65_01"
+          ],
+          "cves" => [
+            "CVE-2019-19646"
+          ],
+          "description" => "pragma.c in SQLite through 3.30.1 mishandles NOT NULL in an integrity_check PRAGMA command in certain cases of generated columns.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2019-19646-sqlite",
+          "references" => [
+            "https://github.com/sqlite/sqlite/commit/ebd70eedd5d6e6a890a670b5ee874a5eae86b4dd",
+            "https://github.com/sqlite/sqlite/commit/926f796e8feec15f3836aa0a060ed906f8ae04d3",
+            "https://www.sqlite.org/",
+            "https://security.netapp.com/advisory/ntap-20191223-0001/",
+            "https://www.oracle.com/security-alerts/cpuapr2020.html",
+            "https://www.tenable.com/security/tns-2021-14",
+            "https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf"
+          ],
+          "reported" => "2019-12-09",
+          "severity" => "critical"
+        },
+        {
+          "affected_versions" => [
+            "==1.65_01"
+          ],
+          "cves" => [
+            "CVE-2019-19645"
+          ],
+          "description" => "alter.c in SQLite through 3.30.1 allows attackers to trigger infinite recursion via certain types of self-referential views in conjunction with ALTER TABLE statements.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2019-19645-sqlite",
+          "references" => [
+            "https://github.com/sqlite/sqlite/commit/38096961c7cd109110ac21d3ed7dad7e0cb0ae06",
+            "https://security.netapp.com/advisory/ntap-20191223-0001/",
+            "https://www.oracle.com/security-alerts/cpuapr2020.html",
+            "https://usn.ubuntu.com/4394-1/",
+            "https://www.tenable.com/security/tns-2021-14",
+            "https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf"
+          ],
+          "reported" => "2019-12-09",
+          "severity" => "medium"
+        },
+        {
+          "affected_versions" => [
+            "==1.65_01"
+          ],
+          "cves" => [
+            "CVE-2019-19603"
+          ],
+          "description" => "SQLite 3.30.1 mishandles certain SELECT statements with a nonexistent VIEW, leading to an application crash.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2019-19603-sqlite",
+          "references" => [
+            "https://github.com/sqlite/sqlite/commit/527cbd4a104cb93bf3994b3dd3619a6299a78b13",
+            "https://www.sqlite.org/",
+            "https://security.netapp.com/advisory/ntap-20191223-0001/",
+            "https://www.oracle.com/security-alerts/cpuapr2020.html",
+            "https://usn.ubuntu.com/4394-1/",
+            "https://lists.apache.org/thread.html/rc713534b10f9daeee2e0990239fa407e2118e4aa9e88a7041177497c\@%3Cissues.guacamole.apache.org%3E",
+            "https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf"
+          ],
+          "reported" => "2019-12-09",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            "==1.65_01"
+          ],
+          "cves" => [
+            "CVE-2019-19317"
+          ],
+          "description" => "lookupName in resolve.c in SQLite 3.30.1 omits bits from the colUsed bitmask in the case of a generated column, which allows attackers to cause a denial of service or possibly have unspecified other impact.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2019-19317-sqlite",
+          "references" => [
+            "https://github.com/sqlite/sqlite/commit/522ebfa7cee96fb325a22ea3a2464a63485886a8",
+            "https://github.com/sqlite/sqlite/commit/73bacb7f93eab9f4bd5a65cbc4ae242acf63c9e3",
+            "https://security.netapp.com/advisory/ntap-20191223-0001/",
+            "https://www.oracle.com/security-alerts/cpuapr2020.html",
+            "https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf"
+          ],
+          "reported" => "2019-12-05",
+          "severity" => undef
+        },
+        {
+          "affected_versions" => [
+            "==1.65_01"
+          ],
+          "cves" => [
+            "CVE-2019-19244"
+          ],
+          "description" => "sqlite3Select in select.c in SQLite 3.30.1 allows a crash if a sub-select uses both DISTINCT and window functions, and also has certain ORDER BY usage.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2019-19244-sqlite",
+          "references" => [
+            "https://github.com/sqlite/sqlite/commit/e59c562b3f6894f84c715772c4b116d7b5c01348",
+            "https://usn.ubuntu.com/4205-1/",
+            "https://www.oracle.com/security-alerts/cpuapr2020.html",
+            "https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf"
+          ],
+          "reported" => "2019-11-25",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            "==1.65_01"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -78487,7 +78854,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_01"
+            "==1.65_01"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -78504,7 +78871,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_01"
+            "==1.65_01"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -78528,7 +78895,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_02"
+            "==1.65_02"
           ],
           "cves" => [
             "CVE-2020-13632"
@@ -78555,7 +78922,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_02"
+            "==1.65_02"
           ],
           "cves" => [
             "CVE-2020-13631"
@@ -78592,7 +78959,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_02"
+            "==1.65_02"
           ],
           "cves" => [
             "CVE-2020-13630"
@@ -78629,7 +78996,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_02"
+            "==1.65_02"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -78648,7 +79015,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_02"
+            "==1.65_02"
           ],
           "cves" => [
             "CVE-2020-11656"
@@ -78675,7 +79042,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_02"
+            "==1.65_02"
           ],
           "cves" => [
             "CVE-2020-11655"
@@ -78705,7 +79072,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_02"
+            "==1.65_02"
           ],
           "cves" => [
             "CVE-2020-13435"
@@ -78739,7 +79106,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_02"
+            "==1.65_02"
           ],
           "cves" => [
             "CVE-2020-13434"
@@ -78777,7 +79144,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_02"
+            "==1.65_02"
           ],
           "cves" => [
             "CVE-2020-15358"
@@ -78815,7 +79182,68 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_02"
+            "==1.65_02"
+          ],
+          "cves" => [
+            "CVE-2020-9327"
+          ],
+          "description" => "In SQLite 3.31.1, isAuxiliaryVtabOperator allows attackers to trigger a NULL pointer dereference and segmentation fault because of generated column optimizations.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2020-9327-sqlite",
+          "references" => [
+            "https://www.sqlite.org/cgi/src/info/4374860b29383380",
+            "https://www.sqlite.org/cgi/src/info/abc473fb8fb99900",
+            "https://www.sqlite.org/cgi/src/info/9d0d4ab95dc0c56e",
+            "https://security.netapp.com/advisory/ntap-20200313-0002/",
+            "https://security.gentoo.org/glsa/202003-16",
+            "https://usn.ubuntu.com/4298-1/",
+            "https://www.oracle.com/security-alerts/cpujul2020.html",
+            "https://www.oracle.com/security-alerts/cpuoct2020.html",
+            "https://www.oracle.com/security-alerts/cpujan2021.html",
+            "https://www.oracle.com/security-alerts/cpuApr2021.html",
+            "https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf"
+          ],
+          "reported" => "2020-02-21",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            "==1.65_02"
+          ],
+          "cves" => [
+            "CVE-2020-35527"
+          ],
+          "description" => "In SQLite 3.31.1, there is an out of bounds access problem through ALTER TABLE for views that have a nested FROM clause.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2020-35527-sqlite",
+          "references" => [
+            "https://www.sqlite.org/src/info/c431b3fd8fd0f6a6"
+          ],
+          "reported" => "2022-09-01",
+          "severity" => "critical"
+        },
+        {
+          "affected_versions" => [
+            "==1.65_02"
+          ],
+          "cves" => [
+            "CVE-2020-35525"
+          ],
+          "description" => "In SQlite 3.31.1, a potential null pointer derreference was found in the INTERSEC query processing.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2020-35525-sqlite",
+          "references" => [
+            "https://www.sqlite.org/src/info/a67cf5b7d37d5b14"
+          ],
+          "reported" => "2022-09-01",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            "==1.65_02"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -78835,7 +79263,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_02"
+            "==1.65_02"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -78852,7 +79280,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.65_02"
+            "==1.65_02"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -78994,7 +79422,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.67_01"
+            "==1.67_01"
           ],
           "cves" => [
             "CVE-2021-20223"
@@ -79013,7 +79441,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.67_01"
+            "==1.67_01"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -79033,7 +79461,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.67_01"
+            "==1.67_01"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -79050,7 +79478,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.67_01"
+            "==1.67_01"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -79074,7 +79502,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.67_02"
+            "==1.67_02"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -79094,7 +79522,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.67_02"
+            "==1.67_02"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -79111,7 +79539,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.67_02"
+            "==1.67_02"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -79135,7 +79563,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.67_03"
+            "==1.67_03"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -79155,7 +79583,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.67_03"
+            "==1.67_03"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -79172,7 +79600,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.67_03"
+            "==1.67_03"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -79260,6 +79688,32 @@ sub db {
             ">=1.67_07,<=1.70"
           ],
           "cves" => [
+            "CVE-2021-36690"
+          ],
+          "description" => "** DISPUTED ** A segmentation fault can occur in the sqlite3.exe command-line component of SQLite 3.36.0 via the idxGetTableInfo function when there is a crafted SQL query. NOTE: the vendor disputes the relevance of this report because a sqlite3.exe user already has full privileges (e.g., is intentionally allowed to execute commands). This report does NOT imply any problem in the SQLite library.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2021-36690-sqlite",
+          "references" => [
+            "https://www.sqlite.org/forum/forumpost/718c0a8d17",
+            "https://support.apple.com/kb/HT213488",
+            "https://support.apple.com/kb/HT213446",
+            "https://support.apple.com/kb/HT213486",
+            "https://support.apple.com/kb/HT213487",
+            "http://seclists.org/fulldisclosure/2022/Oct/41",
+            "http://seclists.org/fulldisclosure/2022/Oct/28",
+            "http://seclists.org/fulldisclosure/2022/Oct/39",
+            "http://seclists.org/fulldisclosure/2022/Oct/47",
+            "http://seclists.org/fulldisclosure/2022/Oct/49"
+          ],
+          "reported" => "2021-08-24",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            ">=1.67_07,<=1.70"
+          ],
+          "cves" => [
             "CVE-2019-19242"
           ],
           "description" => "SQLite 3.30.1 mishandles pExpr->y.pTab, as demonstrated by the TK_COLUMN case in sqlite3ExprCodeTarget in expr.c.\n",
@@ -79318,7 +79772,28 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.71_01"
+            "==1.71_01"
+          ],
+          "cves" => [
+            "CVE-2021-45346"
+          ],
+          "description" => "** DISPUTED ** A Memory Leak vulnerability exists in SQLite Project SQLite3 3.35.1 and 3.37.0 via maliciously crafted SQL Queries (made via editing the Database File), it is possible to query a record, and leak subsequent bytes of memory that extend beyond the record, which could let a malicious user obtain sensitive information. NOTE: The developer disputes this as a vulnerability stating that If you give SQLite a corrupted database file and submit a query against the database, it might read parts of the database that you did not intend or expect.\n",
+          "distribution" => "DBD-SQLite",
+          "fixed_versions" => [],
+          "id" => "CPANSA-DBD-SQLite-2021-45346-sqlite",
+          "references" => [
+            "https://github.com/guyinatuxedo/sqlite3_record_leaking",
+            "https://security.netapp.com/advisory/ntap-20220303-0001/",
+            "https://sqlite.org/forum/forumpost/53de8864ba114bf6",
+            "https://www.sqlite.org/cves.html#status_of_recent_sqlite_cves",
+            "https://sqlite.org/forum/forumpost/056d557c2f8c452ed5"
+          ],
+          "reported" => "2022-02-14",
+          "severity" => "medium"
+        },
+        {
+          "affected_versions" => [
+            "==1.71_01"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -79338,7 +79813,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.71_01"
+            "==1.71_01"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -79355,7 +79830,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.71_01"
+            "==1.71_01"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -79379,7 +79854,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.71_02"
+            "==1.71_02"
           ],
           "cves" => [
             "CVE-2019-19242"
@@ -79399,7 +79874,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.71_02"
+            "==1.71_02"
           ],
           "cves" => [
             "CVE-2018-3906"
@@ -79416,7 +79891,7 @@ sub db {
         },
         {
           "affected_versions" => [
-            "=1.71_02"
+            "==1.71_02"
           ],
           "cves" => [
             "CVE-2021-20227"
@@ -86395,7 +86870,7 @@ sub db {
         {
           "date" => "2007-12-18T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.01",
+          "perl_release" => "5.010000",
           "version" => "2.121_14"
         },
         {
@@ -86527,7 +87002,7 @@ sub db {
         {
           "date" => "2015-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.02101",
+          "perl_release" => "5.021010",
           "version" => "2.158"
         },
         {
@@ -86647,7 +87122,7 @@ sub db {
         {
           "date" => "2023-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.03701",
+          "perl_release" => "5.037010",
           "version" => "2.188"
         },
         {
@@ -89569,7 +90044,7 @@ sub db {
         {
           "date" => "2003-10-27T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.009",
+          "perl_release" => "5.009000",
           "version" => "2.008"
         },
         {
@@ -90474,7 +90949,7 @@ sub db {
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038",
+          "perl_release" => "5.038000",
           "version" => "2.58_01"
         }
       ]
@@ -96113,7 +96588,7 @@ sub db {
         {
           "date" => "2015-06-01T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.022000",
+          "perl_release" => "5.022",
           "version" => "7.04_01"
         },
         {
@@ -96590,7 +97065,7 @@ sub db {
         {
           "date" => "2007-12-18T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.01",
+          "perl_release" => "5.010000",
           "version" => "2.18_02"
         },
         {
@@ -96638,7 +97113,7 @@ sub db {
         {
           "date" => "2012-05-26T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.017000",
+          "perl_release" => "5.017",
           "version" => "3.17"
         },
         {
@@ -98529,7 +99004,7 @@ sub db {
         {
           "date" => "2016-05-09T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.024",
+          "perl_release" => "5.024000",
           "version" => "2.12_01"
         }
       ]
@@ -113752,7 +114227,7 @@ sub db {
         {
           "date" => "2007-12-18T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.01",
+          "perl_release" => "5.010000",
           "version" => "0.40_1"
         },
         {
@@ -176440,7 +176915,7 @@ sub db {
         {
           "date" => "2015-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.02101",
+          "perl_release" => "5.021010",
           "version" => "3.55"
         },
         {
@@ -176596,7 +177071,7 @@ sub db {
         {
           "date" => "2023-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.03701",
+          "perl_release" => "5.037010",
           "version" => "3.89"
         },
         {
@@ -194659,7 +195134,7 @@ sub db {
         {
           "date" => "2007-12-18T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.01",
+          "perl_release" => "5.010000",
           "version" => "1.80"
         },
         {
@@ -197704,7 +198179,7 @@ sub db {
         {
           "date" => "2013-05-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.019",
+          "perl_release" => "5.019000",
           "version" => "2.42"
         },
         {
@@ -197818,7 +198293,7 @@ sub db {
         {
           "date" => "2017-02-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.02501",
+          "perl_release" => "5.025010",
           "version" => "2.62"
         },
         {
@@ -197944,13 +198419,13 @@ sub db {
         {
           "date" => "2023-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.03701",
+          "perl_release" => "5.037010",
           "version" => "3.31"
         },
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038",
+          "perl_release" => "5.038000",
           "version" => "3.32"
         },
         {
@@ -198657,7 +199132,7 @@ sub db {
         {
           "date" => "2002-07-19T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.008",
+          "perl_release" => "5.008000",
           "version" => "0.03"
         },
         {
@@ -228127,7 +228602,7 @@ sub db {
         {
           "date" => "2002-07-19T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.008",
+          "perl_release" => "5.008000",
           "version" => "2.65"
         },
         {
@@ -234220,7 +234695,7 @@ sub db {
         {
           "date" => "2002-07-19T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.008",
+          "perl_release" => "5.008000",
           "version" => "1.33"
         },
         {
@@ -234250,7 +234725,7 @@ sub db {
         {
           "date" => "2007-12-18T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.01",
+          "perl_release" => "5.010000",
           "version" => "2.16"
         },
         {
@@ -234292,7 +234767,7 @@ sub db {
         {
           "date" => "2024-04-27T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.039010",
+          "perl_release" => "5.03901",
           "version" => "5.01_01"
         },
         {
@@ -234331,9 +234806,9 @@ sub db {
     }
   },
   "meta" => {
-    "commit" => "59042a79f35ac4001dd9b1d85b958ec08933a574",
-    "date" => "Mon Dec  7 22:42:12 2026",
-    "epoch" => 1796683332,
+    "commit" => "504bf6890ed118cd23c60d7ddee0b8ea151fdfdb",
+    "date" => "Mon Dec  7 23:01:02 2026",
+    "epoch" => 1796684462,
     "generator" => "util/generate",
     "repo" => "https://github.com/briandfoy/cpan-security-advisory.git"
   },
