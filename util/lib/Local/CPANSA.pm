@@ -679,7 +679,7 @@ sub find_root :Export_Ok :Export_Tag("file") ( $file = __FILE__, $target = 'Make
 	state $root;
 	return $root if defined $root;
 
-    my $dir = Mojo::File->new(__FILE__)->to_abs->dirname;
+    my $dir = Mojo::File->new($file)->to_abs->dirname;
 
     while(1) {
     	if( -e $dir->child($target) ) {
