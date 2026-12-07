@@ -1,0 +1,205 @@
+---
+advisories:
+  - affected_versions:
+      - '>=0.01,<=0.02'
+    cves:
+      - CVE-2018-25032
+    description: "zlib before 1.2.12 allows memory corruption when deflating (i.e., when compressing) if the input has many distant matches.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-jc36-42cf-vqwj
+    id: CPANSA-Git-XS-2018-25032-zlib
+    references:
+      - https://rt.cpan.org/Ticket/Display.html?id=143579
+      - https://www.openwall.com/lists/oss-security/2022/03/24/1
+      - https://github.com/madler/zlib/commit/5c44459c3b28a9bd3283aaceab7c615f8020c531
+      - http://www.openwall.com/lists/oss-security/2022/03/25/2
+      - http://www.openwall.com/lists/oss-security/2022/03/26/1
+      - https://www.openwall.com/lists/oss-security/2022/03/28/1
+      - https://github.com/madler/zlib/compare/v1.2.11...v1.2.12
+      - https://www.openwall.com/lists/oss-security/2022/03/28/3
+      - https://github.com/madler/zlib/issues/605
+      - https://www.debian.org/security/2022/dsa-5111
+      - https://lists.debian.org/debian-lts-announce/2022/04/msg00000.html
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/NS2D2GFPFGOJUL4WQ3DUAY7HF4VWQ77F/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/XOKFMSNQ5D5WGMALBNBXU3GE442V74WU/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/VOKNP2L734AEL47NRYGVZIKEFOUBQY5Y/
+      - https://lists.debian.org/debian-lts-announce/2022/05/msg00008.html
+      - https://support.apple.com/kb/HT213255
+      - https://support.apple.com/kb/HT213256
+      - https://support.apple.com/kb/HT213257
+      - http://seclists.org/fulldisclosure/2022/May/33
+      - http://seclists.org/fulldisclosure/2022/May/35
+      - http://seclists.org/fulldisclosure/2022/May/38
+      - https://security.netapp.com/advisory/ntap-20220526-0009/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/DF62MVMH3QUGMBDCB3DY2ERQ6EBHTADB/
+    reported: 2022-03-25
+    severity: high
+  - affected_versions:
+      - '>=0.01,<=0.02'
+    cves:
+      - CVE-2023-45853
+    description: "MiniZip in zlib through 1.3 has an integer overflow and resultant heap-based buffer overflow in zipOpenNewFileInZip4_64 via a long filename, comment, or extra field. NOTE: MiniZip is not a supported part of the zlib product. NOTE: pyminizip through 0.2.6 is also vulnerable because it bundles an affected zlib version, and exposes the applicable MiniZip code through its compress API.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-mq29-j5xf-cjwr
+    id: CPANSA-Git-XS-2023-45853-zlib
+    references:
+      - http://www.openwall.com/lists/oss-security/2023/10/20/9
+      - http://www.openwall.com/lists/oss-security/2024/01/24/10
+      - https://chromium.googlesource.com/chromium/src/+/d709fb23806858847131027da95ef4c548813356
+      - https://chromium.googlesource.com/chromium/src/+/de29dd6c7151d3cd37cb4cf0036800ddfb1d8b61
+      - https://github.com/madler/zlib/blob/ac8f12c97d1afd9bafa9c710f827d40a407d3266/contrib/README.contrib#L1-L4
+      - https://github.com/madler/zlib/pull/843
+      - https://lists.debian.org/debian-lts-announce/2023/11/msg00026.html
+      - https://pypi.org/project/pyminizip/#history
+      - https://security.gentoo.org/glsa/202401-18
+      - https://security.netapp.com/advisory/ntap-20231130-0009/
+      - https://www.winimage.com/zLibDll/minizip.html
+      - http://www.openwall.com/lists/oss-security/2023/10/20/9
+      - http://www.openwall.com/lists/oss-security/2024/01/24/10
+      - https://chromium.googlesource.com/chromium/src/+/d709fb23806858847131027da95ef4c548813356
+      - https://chromium.googlesource.com/chromium/src/+/de29dd6c7151d3cd37cb4cf0036800ddfb1d8b61
+      - https://github.com/madler/zlib/blob/ac8f12c97d1afd9bafa9c710f827d40a407d3266/contrib/README.contrib#L1-L4
+      - https://github.com/madler/zlib/pull/843
+      - https://lists.debian.org/debian-lts-announce/2023/11/msg00026.html
+      - https://pypi.org/project/pyminizip/#history
+      - https://security.gentoo.org/glsa/202401-18
+      - https://security.netapp.com/advisory/ntap-20231130-0009/
+      - https://www.winimage.com/zLibDll/minizip.html
+    reported: 2023-10-14
+    severity: ~
+  - affected_versions:
+      - '>=0.01,<=0.02'
+    cves:
+      - CVE-2026-27171
+    description: "zlib before 1.3.2 allows CPU consumption via crc32_combine64 and crc32_combine_gen64 because x2nmodp can do right shifts within a loop that has no termination condition.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-h858-mf2m-8jf4
+    id: CPANSA-Git-XS-2026-27171-zlib
+    references:
+      - https://7asecurity.com/blog/2026/02/zlib-7asecurity-audit/
+      - https://7asecurity.com/reports/pentest-report-zlib-RC1.1.pdf
+      - https://github.com/madler/zlib/issues/904
+      - https://github.com/madler/zlib/releases/tag/v1.3.2
+      - https://ostif.org/zlib-audit-complete/
+      - https://7asecurity.com/reports/pentest-report-zlib-RC1.1.pdf
+    reported: 2026-02-18
+    severity: ~
+  - affected_versions:
+      - '>=0.01,<=0.02'
+    cves:
+      - CVE-2026-22184
+    description: "zlib versions up to and including 1.3.1.2 include a global buffer overflow in the untgz utility located under contrib/untgz. The vulnerability is limited to the standalone demonstration utility and does not affect the core zlib compression library. The flaw occurs when a user executes the untgz command with an excessively long archive name supplied via the command line, leading to an out-of-bounds write in a fixed-size global buffer.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-7687-3v4j-49fr
+    id: CPANSA-Git-XS-2026-22184-zlib
+    references:
+      - https://github.com/madler/zlib
+      - https://seclists.org/fulldisclosure/2026/Jan/3
+      - https://www.vulncheck.com/advisories/zlib-untgz-global-buffer-overflow-in-tgzfname
+      - https://zlib.net/
+      - https://github.com/madler/zlib/issues/1142
+    reported: 2026-01-07
+    severity: ~
+  - affected_versions:
+      - '>=0.01,<=0.02'
+    cves:
+      - CVE-2022-37434
+    description: "zlib through 1.2.12 has a heap-based buffer over-read or buffer overflow in inflate in inflate.c via a large gzip header extra field. NOTE: only applications that call inflateGetHeader are affected. Some common applications bundle the affected zlib source code but may be unable to call inflateGetHeader (e.g., see the nodejs/node reference).\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-cfmr-vrgj-vqwv
+    id: CPANSA-Git-XS-2022-37434-zlib
+    references:
+      - http://seclists.org/fulldisclosure/2022/Oct/37
+      - http://seclists.org/fulldisclosure/2022/Oct/38
+      - http://seclists.org/fulldisclosure/2022/Oct/41
+      - http://seclists.org/fulldisclosure/2022/Oct/42
+      - http://www.openwall.com/lists/oss-security/2022/08/05/2
+      - http://www.openwall.com/lists/oss-security/2022/08/09/1
+      - https://github.com/curl/curl/issues/9271
+      - https://github.com/ivd38/zlib_overflow
+      - https://github.com/madler/zlib/blob/21767c654d31d2dccdde4330529775c6c5fd5389/zlib.h#L1062-L1063
+      - https://github.com/madler/zlib/commit/1eb7682f845ac9e9bf9ae35bbfb3bad5dacbd91d
+      - https://github.com/madler/zlib/commit/eff308af425b67093bab25f80f1ae950166bece1
+      - https://github.com/nodejs/node/blob/75b68c6e4db515f76df73af476eccf382bbcb00a/deps/zlib/inflate.c#L762-L764
+      - https://lists.debian.org/debian-lts-announce/2022/09/msg00012.html
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/JWN4VE3JQR4O2SOUS5TXNLANRPMHWV4I/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/NMBOJ77A7T7PQCARMDUK75TE6LLESZ3O/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/PAVPQNCG3XRLCLNSQRM3KAN5ZFMVXVTY/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/X5U7OTKZSHY2I3ZFJSR2SHFHW72RKGDK/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/YRQAI7H4M4RQZ2IWZUEEXECBE5D56BH2/
+      - https://security.netapp.com/advisory/ntap-20220901-0005/
+      - https://security.netapp.com/advisory/ntap-20230427-0007/
+      - https://support.apple.com/kb/HT213488
+      - https://support.apple.com/kb/HT213489
+      - https://support.apple.com/kb/HT213490
+      - https://support.apple.com/kb/HT213491
+      - https://support.apple.com/kb/HT213493
+      - https://support.apple.com/kb/HT213494
+      - https://www.debian.org/security/2022/dsa-5218
+      - http://seclists.org/fulldisclosure/2022/Oct/37
+      - http://seclists.org/fulldisclosure/2022/Oct/38
+      - http://seclists.org/fulldisclosure/2022/Oct/41
+      - http://seclists.org/fulldisclosure/2022/Oct/42
+      - http://www.openwall.com/lists/oss-security/2022/08/05/2
+      - http://www.openwall.com/lists/oss-security/2022/08/09/1
+      - https://github.com/curl/curl/issues/9271
+      - https://github.com/ivd38/zlib_overflow
+      - https://github.com/madler/zlib/blob/21767c654d31d2dccdde4330529775c6c5fd5389/zlib.h#L1062-L1063
+      - https://github.com/madler/zlib/commit/eff308af425b67093bab25f80f1ae950166bece1
+      - https://github.com/nodejs/node/blob/75b68c6e4db515f76df73af476eccf382bbcb00a/deps/zlib/inflate.c#L762-L764
+      - https://lists.debian.org/debian-lts-announce/2022/09/msg00012.html
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/JWN4VE3JQR4O2SOUS5TXNLANRPMHWV4I/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/NMBOJ77A7T7PQCARMDUK75TE6LLESZ3O/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/PAVPQNCG3XRLCLNSQRM3KAN5ZFMVXVTY/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/X5U7OTKZSHY2I3ZFJSR2SHFHW72RKGDK/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/YRQAI7H4M4RQZ2IWZUEEXECBE5D56BH2/
+      - https://security.netapp.com/advisory/ntap-20220901-0005/
+      - https://security.netapp.com/advisory/ntap-20230427-0007/
+      - https://support.apple.com/kb/HT213488
+      - https://support.apple.com/kb/HT213489
+      - https://support.apple.com/kb/HT213490
+      - https://support.apple.com/kb/HT213491
+      - https://support.apple.com/kb/HT213493
+      - https://support.apple.com/kb/HT213494
+      - https://www.debian.org/security/2022/dsa-5218
+      - https://github.com/curl/curl/issues/9271
+    reported: 2022-08-05
+    severity: ~
+  - affected_versions:
+      - '>=0.01,<=0.02'
+    cves:
+      - CVE-2015-1191
+    description: "Multiple directory traversal vulnerabilities in pigz 2.3.1 allow remote attackers to write to arbitrary files via a (1) full pathname or (2) .. (dot dot) in an archive.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-7cfm-r6gg-c84j
+    id: CPANSA-Git-XS-2015-1191-zlib
+    references:
+      - http://lists.opensuse.org/opensuse-updates/2016-03/msg00013.html
+      - http://lists.opensuse.org/opensuse-updates/2016-03/msg00017.html
+      - http://www.openwall.com/lists/oss-security/2015/01/18/3
+      - http://www.securityfocus.com/bid/72109
+      - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=774978
+      - https://github.com/madler/pigz/commit/fdad1406b3ec809f4954ff7cdf9e99eb18c2458f
+      - http://lists.opensuse.org/opensuse-updates/2016-03/msg00013.html
+      - http://lists.opensuse.org/opensuse-updates/2016-03/msg00017.html
+      - http://www.openwall.com/lists/oss-security/2015/01/18/3
+      - http://www.securityfocus.com/bid/72109
+      - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=774978
+      - https://github.com/madler/pigz/commit/fdad1406b3ec809f4954ff7cdf9e99eb18c2458f
+    reported: 2015-01-21
+    severity: ~
+cpansa_version: 2
+distribution: Git-XS
+generated:
+  by: util/invert-third-party.pl
+  date: Mon Dec  7 16:36:41 2026
+  from: external_reports/zlib.yml
+last_checked: 1796679401
+latest_version: 0.02
+repo: ~

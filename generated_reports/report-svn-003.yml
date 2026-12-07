@@ -1,0 +1,143 @@
+---
+advisories:
+  - affected_versions:
+      - '>=1.6.12.0,<=1.6.12.1'
+    cves:
+      - CVE-2010-4644
+    description: "Multiple memory leaks in rev_hunt.c in Apache Subversion before 1.6.15 allow remote authenticated users to cause a denial of service (memory consumption and daemon crash) via the -g option to the blame command.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-hhpj-h4jc-w378
+    id: CPANSA-Alien-SVN-2010-4644-svn
+    references:
+      - http://mail-archives.apache.org/mod_mbox/www-announce/201011.mbox/%3CAANLkTi=5+NOi-Cp=fKCx6mAW-TofFVW=ikEQkXgQB8Bt@mail.gmail.com%3E
+      - http://www.vupen.com/english/advisories/2011/0015
+      - http://svn.haxx.se/dev/archive-2010-11/0102.shtml
+      - http://mail-archives.apache.org/mod_mbox/subversion-users/201011.mbox/%3C4CD33B61.7030203@thepond.com%3E
+      - http://openwall.com/lists/oss-security/2011/01/05/4
+      - http://openwall.com/lists/oss-security/2011/01/02/1
+      - http://svn.apache.org/repos/asf/subversion/tags/1.6.15/CHANGES
+      - http://svn.apache.org/viewvc?view=revision&revision=1032808
+      - http://openwall.com/lists/oss-security/2011/01/04/8
+      - http://secunia.com/advisories/42780
+      - http://www.securityfocus.com/bid/45655
+      - http://openwall.com/lists/oss-security/2011/01/04/10
+      - http://www.securitytracker.com/id?1024935
+      - http://www.mandriva.com/security/advisories?name=MDVSA-2011:006
+      - http://www.vupen.com/english/advisories/2011/0103
+      - http://lists.fedoraproject.org/pipermail/package-announce/2011-January/053230.html
+      - http://secunia.com/advisories/42969
+      - http://www.vupen.com/english/advisories/2011/0162
+      - http://www.ubuntu.com/usn/USN-1053-1
+      - http://www.vupen.com/english/advisories/2011/0264
+      - http://secunia.com/advisories/43139
+      - http://www.redhat.com/support/errata/RHSA-2011-0258.html
+      - http://secunia.com/advisories/43115
+      - http://www.redhat.com/support/errata/RHSA-2011-0257.html
+      - http://secunia.com/advisories/43346
+      - http://lists.opensuse.org/opensuse-security-announce/2011-04/msg00000.html
+      - https://exchange.xforce.ibmcloud.com/vulnerabilities/64473
+    reported: 2011-01-07
+    severity: ~
+  - affected_versions:
+      - '>=1.6.12.0,<=1.6.12.1'
+    cves:
+      - CVE-2013-1968
+    description: "Subversion before 1.6.23 and 1.7.x before 1.7.10 allows remote authenticated users to cause a denial of service (FSFS repository corruption) via a newline character in a file name.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-rx9x-73jj-929p
+    id: CPANSA-Alien-SVN-2013-1968-svn
+    references:
+      - http://lists.opensuse.org/opensuse-updates/2013-07/msg00015.html
+      - https://subversion.apache.org/security/CVE-2013-1968-advisory.txt
+      - http://www.ubuntu.com/usn/USN-1893-1
+      - http://mail-archives.apache.org/mod_mbox/subversion-announce/201305.mbox/%3CCADkdwvTxsMFeHgc8bK2V-2PrSrKoBffTi8%2BxbHA5tocrrewWew%40mail.gmail.com%3E
+      - http://mail-archives.apache.org/mod_mbox/subversion-announce/201305.mbox/%3CCADkdwvRK51pQsybfvsAzjxQJrmVpL0fEa1K4WGkUP9Tzz6KFDw%40mail.gmail.com%3E
+      - http://www.debian.org/security/2013/dsa-2703
+      - http://rhn.redhat.com/errata/RHSA-2014-0255.html
+      - https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A18986
+    reported: 2013-07-31
+    severity: ~
+  - affected_versions:
+      - '>=1.6.12.0,<=1.6.12.1'
+    cves:
+      - CVE-2015-3187
+    description: "The svn_repos_trace_node_locations function in Apache Subversion before 1.7.21 and 1.8.x before 1.8.14, when path-based authorization is used, allows remote authenticated users to obtain sensitive path information by reading the history of a node that has been moved from a hidden path.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-c79q-h5wc-3724
+    id: CPANSA-Alien-SVN-2015-3187-svn
+    references:
+      - http://www.securitytracker.com/id/1033215
+      - http://subversion.apache.org/security/CVE-2015-3187-advisory.txt
+      - http://www.debian.org/security/2015/dsa-3331
+      - http://lists.opensuse.org/opensuse-updates/2015-08/msg00022.html
+      - http://rhn.redhat.com/errata/RHSA-2015-1633.html
+      - https://support.apple.com/HT206172
+      - http://lists.apple.com/archives/security-announce/2016/Mar/msg00003.html
+      - http://www.securityfocus.com/bid/76273
+      - http://rhn.redhat.com/errata/RHSA-2015-1742.html
+      - http://www.ubuntu.com/usn/USN-2721-1
+      - https://security.gentoo.org/glsa/201610-05
+    reported: 2015-08-12
+    severity: ~
+  - affected_versions:
+      - '>=1.6.12.0,<=1.6.12.1'
+    cves:
+      - CVE-2017-9800
+    description: "A maliciously constructed svn+ssh:// URL would cause Subversion clients before 1.8.19, 1.9.x before 1.9.7, and 1.10.0.x through 1.10.0-alpha3 to run an arbitrary shell command. Such a URL could be generated by a malicious server, by a malicious user committing to a honest server (to attack another user of that server's repositories), or by a proxy server. The vulnerability affects all clients, including those that use file://, http://, and plain (untunneled) svn://.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-34wf-vr8w-7xh4
+    id: CPANSA-Alien-SVN-2017-9800-svn
+    references:
+      - https://subversion.apache.org/security/CVE-2017-9800-advisory.txt
+      - https://lists.apache.org/thread.html/cb607dc2f13bab9769147759ddccb14a4f9d8e5cdcad5e99c0d03b63@%3Cannounce.apache.org%3E
+      - http://www.securitytracker.com/id/1039127
+      - http://www.securityfocus.com/bid/100259
+      - https://confluence.atlassian.com/sourcetreekb/sourcetree-security-advisory-2017-08-11-933099891.html
+      - http://packetstormsecurity.com/files/143722/Apache-Subversion-Arbitrary-Code-Execution.html
+      - https://security.gentoo.org/glsa/201709-09
+      - https://support.apple.com/HT208103
+      - http://www.debian.org/security/2017/dsa-3932
+      - https://access.redhat.com/errata/RHSA-2017:2480
+      - http://www.securityfocus.com/archive/1/540999/100/0/threaded
+      - https://lists.apache.org/thread.html/d8cf53affd700dfce90bad4968fb8b1dfb69cf7c443052c70398ff76@%3Ccommits.subversion.apache.org%3E
+      - https://www.oracle.com/security-alerts/cpuoct2020.html
+    reported: 2017-08-11
+    severity: critical
+  - affected_versions:
+      - '>=1.6.12.0,<=1.6.12.1'
+    cves:
+      - CVE-2014-3528
+    description: "Apache Subversion 1.0.0 through 1.7.x before 1.7.17 and 1.8.x before 1.8.10 uses an MD5 hash of the URL and authentication realm to store cached credentials, which makes it easier for remote servers to obtain the credentials via a crafted authentication realm.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-vxf6-xw9g-6cfc
+    id: CPANSA-Alien-SVN-2014-3528-svn
+    references:
+      - http://subversion.apache.org/security/CVE-2014-3528-advisory.txt
+      - http://www.ubuntu.com/usn/USN-2316-1
+      - http://secunia.com/advisories/60722
+      - http://lists.opensuse.org/opensuse-updates/2014-08/msg00038.html
+      - http://lists.apple.com/archives/security-announce/2015/Mar/msg00003.html
+      - https://support.apple.com/HT204427
+      - http://rhn.redhat.com/errata/RHSA-2015-0166.html
+      - http://rhn.redhat.com/errata/RHSA-2015-0165.html
+      - http://www.oracle.com/technetwork/topics/security/bulletinoct2015-2511968.html
+      - http://www.securityfocus.com/bid/68995
+      - http://secunia.com/advisories/59584
+      - http://secunia.com/advisories/59432
+      - https://security.gentoo.org/glsa/201610-05
+    reported: 2014-08-19
+    severity: ~
+cpansa_version: 2
+distribution: Alien-SVN
+generated:
+  by: util/invert-third-party.pl
+  date: Mon Dec  7 16:36:36 2026
+  from: external_reports/svn.yml
+last_checked: 1796679396
+latest_version: v1.8.11.0
+repo: https://github.com/evalEmpire/Alien-SVN/

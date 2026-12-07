@@ -1,0 +1,46 @@
+---
+advisories:
+  - affected_versions:
+      - '>=2.207,<2.218'
+    cves:
+      - CVE-2026-27171
+    description: "zlib before 1.3.2 allows CPU consumption via crc32_combine64 and crc32_combine_gen64 because x2nmodp can do right shifts within a loop that has no termination condition.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-h858-mf2m-8jf4
+    id: CPANSA-Compress-Raw-Zlib-2026-27171-zlib
+    references:
+      - https://7asecurity.com/blog/2026/02/zlib-7asecurity-audit/
+      - https://7asecurity.com/reports/pentest-report-zlib-RC1.1.pdf
+      - https://github.com/madler/zlib/issues/904
+      - https://github.com/madler/zlib/releases/tag/v1.3.2
+      - https://ostif.org/zlib-audit-complete/
+      - https://7asecurity.com/reports/pentest-report-zlib-RC1.1.pdf
+    reported: 2026-02-18
+    severity: ~
+  - affected_versions:
+      - '>=2.207,<2.218'
+    cves:
+      - CVE-2026-22184
+    description: "zlib versions up to and including 1.3.1.2 include a global buffer overflow in the untgz utility located under contrib/untgz. The vulnerability is limited to the standalone demonstration utility and does not affect the core zlib compression library. The flaw occurs when a user executes the untgz command with an excessively long archive name supplied via the command line, leading to an out-of-bounds write in a fixed-size global buffer.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-7687-3v4j-49fr
+    id: CPANSA-Compress-Raw-Zlib-2026-22184-zlib
+    references:
+      - https://github.com/madler/zlib
+      - https://seclists.org/fulldisclosure/2026/Jan/3
+      - https://www.vulncheck.com/advisories/zlib-untgz-global-buffer-overflow-in-tgzfname
+      - https://zlib.net/
+      - https://github.com/madler/zlib/issues/1142
+    reported: 2026-01-07
+    severity: ~
+cpansa_version: 2
+distribution: Compress-Raw-Zlib
+generated:
+  by: util/invert-third-party.pl
+  date: Mon Dec  7 16:36:39 2026
+  from: external_reports/zlib.yml
+last_checked: 1796679399
+latest_version: 2.226
+repo: git://github.com/pmqs/Compress-Raw-Zlib.git

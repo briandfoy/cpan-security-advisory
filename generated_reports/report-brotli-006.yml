@@ -1,0 +1,70 @@
+---
+advisories:
+  - affected_versions:
+      - '>=1.0.7.7,<=1.0.7.9'
+    cves:
+      - CVE-2020-8927
+    description: "A buffer overflow exists in the Brotli library versions prior to 1.0.8 where an attacker controlling the input length of a \"one-shot\" decompression request to a script can trigger a crash, which happens when copying over chunks of data larger than 2 GiB. It is recommended to update your Brotli library to 1.0.8 or later. If one cannot update, we recommend to use the \"streaming\" API as opposed to the \"one-shot\" API, and impose chunk size limits.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-5v8v-66v8-mwm7
+    id: CPANSA-XS-libbrotli-2020-8927-brotli
+    references:
+      - https://github.com/google/brotli/releases/tag/v1.0.9
+      - http://lists.opensuse.org/opensuse-security-announce/2020-09/msg00108.html
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/MMBKACMLSRX7JJSKBTR35UOEP2WFR6QP/
+      - https://usn.ubuntu.com/4568-1/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/WW62OZEY2GHJL4JCOLJRBSRETXDHMWRK/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/M4VCDOJGL6BK3HB4XRD2WETBPYX2ITF6/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/J4E265WKWKYMK2RYYSIXBEGZTDY5IQE6/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/W23CUADGMVMQQNFKHPHXVP7RPZJZNN6I/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/356JOYTWW4BWSZ42SEFLV7NYHL3S3AEH/
+      - https://lists.debian.org/debian-lts-announce/2020/12/msg00003.html
+      - https://www.debian.org/security/2020/dsa-4801
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/ZXEQ3GQVELA2T4HNZG7VPMS2HDVXMJRG/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/MQLM7ABVCYJLF6JRPF3M3EBXW63GNC27/
+      - https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/4TOGTZ2ZWDH662ZNFFSZVL3M5AJXV6JF/
+    reported: 2020-09-15
+    severity: medium
+  - affected_versions:
+      - '>=1.0.7.7,<=1.0.7.9'
+    cves:
+      - CVE-2026-111497
+    description: "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream. Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or 1.2.1.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-9v8h-qqgm-4m35
+    id: CPANSA-XS-libbrotli-2026-111497-brotli
+    references:
+      - http://www.openwall.com/lists/oss-security/2026/10/23/25
+      - http://www.openwall.com/lists/oss-security/2026/10/24/6
+      - http://www.openwall.com/lists/oss-security/2026/10/26/12
+      - http://www.openwall.com/lists/oss-security/2026/10/26/13
+      - http://www.openwall.com/lists/oss-security/2026/10/26/16
+      - https://broccoli2shell.com
+      - https://cert-portal.siemens.com/productcert/html/ssa-045512.html
+      - https://cert-portal.siemens.com/productcert/html/ssa-443410.html
+      - https://cert-portal.siemens.com/productcert/html/ssa-898633.html
+      - https://ellio.tech/en/blog/node2shell-cve-2026-111497-rce-on-stock-nodejs-builds/
+      - https://github.com/advisories/GHSA-9v8h-qqgm-4m35
+      - https://github.com/andybalholm/brotli/releases/tag/v1.2.7
+      - https://github.com/dotnet/announcements/issues/494
+      - https://github.com/google/brotli/releases/tag/v1.0.10
+      - https://github.com/google/brotli/releases/tag/v1.1.1
+      - https://github.com/google/brotli/releases/tag/v1.2.1
+      - https://lists.debian.org/debian-lts-announce/2026/10/msg00049.html
+      - https://nodejs.org/en/blog/vulnerability/october-2026-security-releases#nodejs-brotli-decoder-out-of-bounds-write-permits-remote-code-execution-cve-2026-111497---high
+      - https://patchtheplanet.org/brotli
+      - https://www.aikido.dev/blog/node2shell-nodejs-brotli-rce-cve-2026-111497
+      - https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-111497
+    reported: 2026-10-22
+    severity: critical
+cpansa_version: 2
+distribution: XS-libbrotli
+generated:
+  by: util/invert-third-party.pl
+  date: Mon Dec  7 16:35:12 2026
+  from: external_reports/brotli.yml
+last_checked: 1796679312
+latest_version: v1.2.1.0
+repo: ~

@@ -1,0 +1,112 @@
+---
+advisories:
+  - affected_versions:
+      - '>0.017.1,<0.018.1'
+    cves:
+      - CVE-2021-45931
+    description: HarfBuzz 2.9.0 has an out-of-bounds write in hb_bit_set_invertible_t::set (called from hb_sparseset_t<hb_bit_set_invertible_t>::set and hb_set_copy).
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-77w9-6m5g-vpj2
+    id: CPANSA-HarfBuzz-Shaper-2021-45931-harfbuzz
+    references:
+      - https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=37425
+      - https://github.com/google/oss-fuzz-vulns/blob/main/vulns/harfbuzz/OSV-2021-1159.yaml
+      - https://github.com/harfbuzz/harfbuzz/commit/d3e09bf4654fe5478b6dbf2b26ebab6271317d81
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/4EAIZKL4O67FN2CWJYHYKZEMNYWNWO3D/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/5A7TCR2MY46YK3NHQZB3SLESUH354IEA/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/DI6247WOAKB46CZZ6SCDSJVWWCW3GMZH/
+      - https://security.gentoo.org/glsa/202209-11
+      - https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=37425
+      - https://github.com/google/oss-fuzz-vulns/blob/main/vulns/harfbuzz/OSV-2021-1159.yaml
+      - https://github.com/harfbuzz/harfbuzz/commit/d3e09bf4654fe5478b6dbf2b26ebab6271317d81
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/4EAIZKL4O67FN2CWJYHYKZEMNYWNWO3D/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/5A7TCR2MY46YK3NHQZB3SLESUH354IEA/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/DI6247WOAKB46CZZ6SCDSJVWWCW3GMZH/
+      - https://security.gentoo.org/glsa/202209-11
+    reported: 2022-01-01
+    severity: ~
+  - affected_versions:
+      - '>0.017.1,<0.018.1'
+    cves:
+      - CVE-2022-33068
+    description: An integer overflow in the component hb-ot-shape-fallback.cc of Harfbuzz v4.3.0 allows attackers to cause a Denial of Service (DoS) via unspecified vectors.
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-cq67-chj5-8385
+    id: CPANSA-HarfBuzz-Shaper-2022-33068-harfbuzz
+    references:
+      - https://github.com/harfbuzz/harfbuzz/commit/62e803b36173fd096d7ad460dd1d1db9be542593
+      - https://github.com/harfbuzz/harfbuzz/issues/3557
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/FQBJ24W6TXLSAQWCFW7IBGUMX4AJI3S4/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/QQMEXOVDL3T2UXKBCON7JSOCE646G7HG/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/W56WTC5IY4EIUHVUIHMCXA3BSBZLSZCI/
+      - https://security.gentoo.org/glsa/202209-11
+      - https://github.com/harfbuzz/harfbuzz/commit/62e803b36173fd096d7ad460dd1d1db9be542593
+      - https://github.com/harfbuzz/harfbuzz/issues/3557
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/FQBJ24W6TXLSAQWCFW7IBGUMX4AJI3S4/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/QQMEXOVDL3T2UXKBCON7JSOCE646G7HG/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/W56WTC5IY4EIUHVUIHMCXA3BSBZLSZCI/
+      - https://security.gentoo.org/glsa/202209-11
+    reported: 2022-06-23
+    severity: ~
+  - affected_versions:
+      - '>0.017.1,<0.018.1'
+    cves:
+      - CVE-2023-25193
+    description: hb-ot-layout-gsubgpos.hh in HarfBuzz through 6.0.0 allows attackers to trigger O(n^2) growth via consecutive marks during the process of looking back for base glyphs when attaching marks.
+    fixed_versions: []
+    github_security_advisory:
+      - GHSA-v8ff-vmc3-wr4m
+    id: CPANSA-HarfBuzz-Shaper-2023-25193-harfbuzz
+    references:
+      - https://chromium.googlesource.com/chromium/src/+/e1f324aa681af54101c1f2d173d92adb80e37088/DEPS#361
+      - https://github.com/harfbuzz/harfbuzz/blob/2822b589bc837fae6f66233e2cf2eef0f6ce8470/src/hb-ot-layout-gsubgpos.hh
+      - https://github.com/harfbuzz/harfbuzz/commit/85be877925ddbf34f74a1229f3ca1716bb6170dc
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/KWCHWSICWVZSAXP2YAXM65JC2GR53547/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/YZ5M2GSAIHFPLHYJXUPQ2QDJCLWXUGO3/
+      - https://security.netapp.com/advisory/ntap-20230725-0006/
+      - https://chromium.googlesource.com/chromium/src/+/e1f324aa681af54101c1f2d173d92adb80e37088/DEPS#361
+      - https://github.com/harfbuzz/harfbuzz/blob/2822b589bc837fae6f66233e2cf2eef0f6ce8470/src/hb-ot-layout-gsubgpos.hh
+      - https://github.com/harfbuzz/harfbuzz/commit/85be877925ddbf34f74a1229f3ca1716bb6170dc
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/KWCHWSICWVZSAXP2YAXM65JC2GR53547/
+      - https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/YZ5M2GSAIHFPLHYJXUPQ2QDJCLWXUGO3/
+      - https://security.netapp.com/advisory/ntap-20230725-0006/
+    reported: 2023-02-04
+    severity: ~
+  - affected_versions:
+      - '>0.017.1,<0.018.1'
+    cves:
+      - CVE-0000-0000
+    description: 'When debug messaging is enabled using hb_buffer_set_message_func, a maliciously crafted font can trigger a buffer overflow using a complicated sequence lookup, leading to unauthorised overwriting of other data.'
+    fixed_versions: []
+    github_security_advisory: []
+    id: CPANSA-HarfBuzz-Shaper-0000-0000-harfbuzz
+    references:
+      - https://github.com/harfbuzz/harfbuzz/security/advisories/GHSA-p965-5rr7-9mhq
+    reported: ~
+    severity: ~
+  - affected_versions:
+      - '>0.017.1,<0.018.1'
+    cves:
+      - CVE-2026-22693
+    description: 'HarfBuzz is a text shaping engine. Prior to version 12.3.0, a null pointer dereference vulnerability exists in the SubtableUnicodesCache::create function located in src/hb-ot-cmap-table.hh. The function fails to check if hb_malloc returns NULL before using placement new to construct an object at the returned pointer address. When hb_malloc fails to allocate memory (which can occur in low-memory conditions or when using custom allocators that simulate allocation failures), it returns NULL. The code then attempts to call the constructor on this null pointer using placement new syntax, resulting in undefined behavior and a Segmentation Fault. This issue has been patched in version 12.3.0.'
+    fixed_versions: []
+    github_security_advisory: []
+    id: CPANSA-HarfBuzz-Shaper-2026-22693-harfbuzz
+    references:
+      - https://github.com/harfbuzz/harfbuzz/commit/1265ff8d990284f04d8768f35b0e20ae5f60daae
+      - https://github.com/harfbuzz/harfbuzz/security/advisories/GHSA-xvjr-f2r9-c7ww
+      - http://www.openwall.com/lists/oss-security/2026/01/11/1
+      - http://www.openwall.com/lists/oss-security/2026/01/12/1
+    reported: 2026-01-10
+    severity: ~
+cpansa_version: 2
+distribution: HarfBuzz-Shaper
+generated:
+  by: util/invert-third-party.pl
+  date: Mon Dec  7 16:35:15 2026
+  from: external_reports/harfbuzz.yml
+last_checked: 1796679315
+latest_version: 0.033
+repo: https://github.com/sciurius/perl-HarfBuzz-Shaper.git
