@@ -49,12 +49,31 @@
 
 <%
 my( $affected, $fixed ) = do {
-	local $_ = $cve->{'description'};
-	if( /\bversions? before (\S+)/ )          { "<$1", ">=$1" }
-	elsif( /\bversions through (\S+)/ ) {
-		if( $cve->{'latest'} eq $1 )          { '>0', '' }
-		else                                  { "<$cve->{'latest'}", ">=$cve->{'latest'}" }
+	my $v      = qr/v?\d+(?:[._]\d+)*[a-z]?/;
+	my $latest = $cve->{'latest'} // '';
+	# only the first sentence; a dot inside a version isn't followed by space
+	local $_ = ( $cve->{'description'} =~ /\A\s*(.*?\.)(?:\s|\z)/s )[0] // $cve->{'description'};
+
+	if( /\bversions? ((?:from $v before $v(?:, )?)+) for Perl/ ) {
+		my @pairs = $1 =~ /from ($v) before ($v)/g;
+		my( @a, @f );
+		while( my( $from, $before ) = splice @pairs, 0, 2 ) {
+			push @a, ">=$from,<$before";
+			$f[-1] .= ",<$from" if @f;
+			push @f, ">=$before";
+			}
+		( join( '; ', @a ), join( '; ', @f ) )
 		}
+	elsif( /\b(?:from )?($v) through ($v)\b/ ) {
+		if( $latest eq $2 )                   { ">=$1", '' }
+		else                                  { ">=$1,<=$2", '' }
+		}
+	elsif( /\b(?:through|up to and including) (?:version )?($v)\b/ or /\b($v) and earlier\b/ ) {
+		if( $latest eq $1 )                   { '>0', '' }
+		else                                  { "<=$1", '' }
+		}
+	elsif( /\bbefore (?:version )?($v)\b/ )   { "<$1", ">=$1" }
+	elsif( /\bversions? ($v) for Perl/ )      { "==$1", '' }
 	else                                      { ( '', '' ) }
 	};
 
