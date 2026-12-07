@@ -8,6 +8,7 @@ use lib qw(/Users/brian/Dev/cpan-security-advisory/lib);
 use lib qw(/Users/brian/Dev/cpan-security-advisory/util/lib);
 use Local::Config::make_record;
 use Local::CPANSA qw(:cve :file :reports);
+use File::Basename qw(dirname);
 
 sub main ($c) {
 	my $cves = get_all_cve();
@@ -125,6 +126,13 @@ sub add_advisory ($c, $cve_details) {
 	$c->app->log->debug( "add_advisory: Data: " . dumper($data) );
 
 	save_report( $extra{'report_path'}, $data );
+
+	my $message = sprintf 'CVE-%s for %s',
+		$advisory{'cves'}[0] =~ s/\ACVE-//r, $extra{'distribution'};
+	my @git = ( 'git', '-C', dirname( $extra{'report_path'} ) );
+	system( @git, 'add', '--', $extra{'report_path'} ) == 0
+		and system( @git, 'commit', '-q', '-m', $message, '--', $extra{'report_path'} ) == 0
+		or $c->app->log->error( "add_advisory: could not commit <$extra{'report_path'}> as <$message>" );
 
 	return {
 		advisory => \%advisory,
