@@ -61,7 +61,7 @@ advisories:
   cve: CVE-2019-19791
   description: |
     Apache access rules and SOAP/REST endpoints
-  fixed_versions: '>=2.07'
+  fixed_versions: '>=2.0.7'
   github_security_advisory:
   - GHSA-c639-6g37-r8wm
   references:
