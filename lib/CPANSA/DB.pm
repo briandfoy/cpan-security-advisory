@@ -1,5 +1,5 @@
-# created by util/generate at Tue Dec  1 07:04:00 2026
-# https://github.com/briandfoy/cpan-security-advisory.git fc065d1d087d566d7e426a20a27fa6277666d291
+# created by util/generate at Mon Dec  7 14:52:55 2026
+# https://github.com/briandfoy/cpan-security-advisory.git 53fc336be1d124b2d50183c9574c2eee46dc06a0
 
 =encoding utf8
 
@@ -82,7 +82,7 @@ package CPANSA::DB;
 use strict;
 use warnings;
 
-our $VERSION = '20261201.001';
+our $VERSION = '20261207.001';
 
 sub db {
 	{
@@ -7159,6 +7159,10 @@ sub db {
         {
           "date" => "2026-11-26T02:37:59",
           "version" => "2.121000"
+        },
+        {
+          "date" => "2026-12-03T03:51:58",
+          "version" => "2.122000"
         }
       ]
     },
@@ -8599,6 +8603,10 @@ sub db {
         {
           "date" => "2019-12-10T20:02:45",
           "version" => "0.51"
+        },
+        {
+          "date" => "2026-12-07T14:16:34",
+          "version" => "0.52"
         }
       ]
     },
@@ -15598,7 +15606,7 @@ sub db {
         {
           "date" => "2014-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.019010",
+          "perl_release" => "5.01901",
           "version" => "2.04"
         },
         {
@@ -17402,6 +17410,14 @@ sub db {
         {
           "date" => "2026-11-09T20:24:23",
           "version" => "v0.62.1"
+        },
+        {
+          "date" => "2026-12-04T08:48:11",
+          "version" => "v0.62.2"
+        },
+        {
+          "date" => "2026-12-06T21:58:44",
+          "version" => "v0.62.3"
         }
       ]
     },
@@ -20804,7 +20820,7 @@ sub db {
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038000",
+          "perl_release" => "5.038",
           "version" => "2.204_001"
         }
       ]
@@ -21419,7 +21435,7 @@ sub db {
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038000",
+          "perl_release" => "5.038",
           "version" => "2.204_001"
         }
       ]
@@ -25672,6 +25688,364 @@ sub db {
         }
       ]
     },
+    "Crypt-OpenPGP" => {
+      "advisories" => [
+        {
+          "affected_versions" => [
+            "<1.22"
+          ],
+          "cves" => [
+            "CVE-2026-107442"
+          ],
+          "description" => "Crypt::OpenPGP versions before 1.22 for Perl allow memory exhaustion via unbounded inflation of compressed data packets in decompress.\n\nA compressed data packet is inflated in a single Compress::Zlib call with no limit on the output size, and the whole output is held in memory before any packet in it is parsed. Both handle and verify inflate a leading compressed packet before any signature is checked. After decryption, decrypt inflates one too, and with public-key encryption anyone holding the recipient's public key can produce a message that decrypts.\n\nA remote attacker who supplies a message to handle, verify or decrypt can exhaust the process's memory with a small packet.",
+          "distribution" => "Crypt-OpenPGP",
+          "fixed_versions" => [
+            ">=1.22"
+          ],
+          "id" => "CPANSA-Crypt-OpenPGP-2026-107442",
+          "references" => [
+            "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/355edb6236096834932462a0c70e18efd7b80d86.patch",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/Compressed.pm",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+          ],
+          "reported" => "2026-12-05",
+          "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            "<1.22"
+          ],
+          "cves" => [
+            "CVE-2026-137701"
+          ],
+          "description" => "Crypt::OpenPGP versions before 1.22 for Perl report a user ID as the signer without checking its self-certification, so a rewritten user ID names the signer of a genuine signature.\n\nA key block's primary user ID is the first user ID packet in the block, whatever it says. A user ID is tied to the key by a certification signature the primary key makes over both, and nothing checks for one. verify returns the primary user ID as its result for a good signature, and sign, encrypt and decrypt attach it to the key as its owner.\n\nAn attacker who can change a keyring file or supply a key block for import can rewrite a key's user ID without touching key material, and a genuine signature by that key then verifies with the attacker's text returned as the signer.",
+          "distribution" => "Crypt-OpenPGP",
+          "fixed_versions" => [
+            ">=1.22"
+          ],
+          "id" => "CPANSA-Crypt-OpenPGP-2026-137701",
+          "references" => [
+            "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/503ab4d46ac8d6934cbdd074bd9daedebff6fdf0.patch",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/KeyBlock.pm",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes",
+            "https://www.rfc-editor.org/rfc/rfc4880#section-5.2.3.3"
+          ],
+          "reported" => "2026-12-06",
+          "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            "<1.22"
+          ],
+          "cves" => [
+            "CVE-2026-134869"
+          ],
+          "description" => "Crypt::OpenPGP versions before 1.22 for Perl exit pgplet --decrypt with status 0 and no warning when the signature on a signed and encrypted message cannot be verified.\n\npgplet --decrypt prints the text decrypt returns, which it does whether or not the signature on it is good. The warning for a signature that could not be verified compares errstr, which ends in a newline, against a bare string, so it never fires. A signature that verifies as bad is reported, but with exit status 0, the same as a good one. pgplet run on the file with no command refuses a message whose signature cannot be verified.\n\nAn attacker with the recipient's public key and any signed message from the claimed sender can alter the signed text and encrypt it to the recipient, and pgplet --decrypt prints it with nothing to tell it from text that was never signed.",
+          "distribution" => "Crypt-OpenPGP",
+          "fixed_versions" => [
+            ">=1.22"
+          ],
+          "id" => "CPANSA-Crypt-OpenPGP-2026-134869",
+          "references" => [
+            "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/2560a40d922679b67ec0131e26b57f418377e6ef.patch",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/bin/pgplet",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+          ],
+          "reported" => "2026-12-06",
+          "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            "<1.22"
+          ],
+          "cves" => [
+            "CVE-2026-134760"
+          ],
+          "description" => "Crypt::OpenPGP versions before 1.22 for Perl report a valid signature for data the signer did not sign when the input to verify carries a signed message of its own.\n\nverify, and handle which calls it, hash the data carried next to the signature whenever the input has any. Data or Files given with a signature that is not detached are ignored in favour of the data inside the signed message. When the signature block of a clear-signed message holds a whole signed message or a compressed packet, the packets in the block are verified and the displayed text is ignored. Message parsing looks for armour anywhere in the input, including in decompressed data, so armoured text inside a binary packet is parsed and verified in place of the packets around it.\n\nAn attacker who supplies the signature input and holds any signed message from a key the verifier trusts can have an arbitrary file or arbitrary displayed text reported as signed by that key.",
+          "distribution" => "Crypt-OpenPGP",
+          "fixed_versions" => [
+            ">=1.22"
+          ],
+          "id" => "CPANSA-Crypt-OpenPGP-2026-134760",
+          "references" => [
+            "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/bfd1d7dc396e7f32d750bc5d09531d981b7a19e6.patch",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP.pm",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/Message.pm",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+          ],
+          "reported" => "2026-12-06",
+          "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            "<1.22"
+          ],
+          "cves" => [
+            "CVE-2026-134729"
+          ],
+          "description" => "Crypt::OpenPGP versions before 1.22 for Perl accept a signature over text to which trailing whitespace has been added, as verify tries the hash with and without it.\n\nFor a text signature, verify hashes the data twice, with and without whitespace at the end of each line removed, and accepts the signature if either hash matches. Whether the data is hashed as text follows the mode of the literal data packet, which the signature does not cover, rather than the signature type. A binary signature over data that text canonicalisation leaves unchanged therefore accepts the same addition once the packet is marked as text.\n\nAn attacker who can alter a signed message can add whitespace at the end of any line, and verify still reports the signature valid.",
+          "distribution" => "Crypt-OpenPGP",
+          "fixed_versions" => [
+            ">=1.22"
+          ],
+          "id" => "CPANSA-Crypt-OpenPGP-2026-134729",
+          "references" => [
+            "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/d7ba121dc26101b7786e06b33fa9b751658e23b5.patch",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP.pm",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes",
+            "https://www.rfc-editor.org/rfc/rfc4880#section-5.2.4"
+          ],
+          "reported" => "2026-12-06",
+          "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            "<1.22"
+          ],
+          "cves" => [
+            "CVE-2026-134728"
+          ],
+          "description" => "Crypt::OpenPGP versions before 1.22 for Perl use a subkey without checking its binding signature, so a signature by a subkey added to a key block verifies as the key's owner.\n\nA key block takes every subkey packet that follows its primary key as one of its keys. A subkey is tied to the primary key by a binding signature the primary key makes over both, and nothing checks for one. key_by_id, signing_key and encrypting_key return such a subkey, and find_keyblock_by_keyid matches a key block through it.\n\nAn attacker who can change a keyring file or a key server's response can add a subkey of their own to another key block. A message signed with it then verifies as signed by that key's owner, and a message encrypted to the owner can go to the attacker's subkey when the primary key cannot encrypt.",
+          "distribution" => "Crypt-OpenPGP",
+          "fixed_versions" => [
+            ">=1.22"
+          ],
+          "id" => "CPANSA-Crypt-OpenPGP-2026-134728",
+          "references" => [
+            "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/908d64e9ee4173bde391eace78d5a86fbd275091.patch",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/KeyBlock.pm",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes",
+            "https://www.rfc-editor.org/rfc/rfc4880#section-11.1"
+          ],
+          "reported" => "2026-12-05",
+          "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            "<1.22"
+          ],
+          "cves" => [
+            "CVE-2026-134727"
+          ],
+          "description" => "Crypt::OpenPGP versions before 1.22 for Perl decrypt messages that carry no modification detection code, so changes an attacker makes to the ciphertext alter the plaintext undetected.\n\nWhether the plaintext is checked against a modification detection code is decided by the type of the encrypted data packet in the message. A Symmetrically Encrypted Data packet carries none, and decrypt, and handle which calls it, accept one with no option to require the code. encrypt produces this packet type unless MDC is set.\n\nAn attacker who can alter a message before it is decrypted can flip chosen bits of the plaintext, as the data is encrypted in CFB mode, and the caller gets the changed plaintext with no error.",
+          "distribution" => "Crypt-OpenPGP",
+          "fixed_versions" => [
+            ">=1.22"
+          ],
+          "id" => "CPANSA-Crypt-OpenPGP-2026-134727",
+          "references" => [
+            "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/9051cd1a739253cf5cf1c36cc487af1f5e4e001c.patch",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/Ciphertext.pm",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes",
+            "https://www.rfc-editor.org/rfc/rfc9580#section-5.7"
+          ],
+          "reported" => "2026-12-05",
+          "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            "<1.22"
+          ],
+          "cves" => [
+            "CVE-2026-134725"
+          ],
+          "description" => "Crypt::OpenPGP versions before 1.22 for Perl die on malformed messages in verify and decrypt instead of returning an error.\n\nverify and decrypt, and handle which calls them, use packets from the message and from the decrypted content as the expected kind without checking what they are. A signature with no issuer subpacket, a one-pass signature packet with no signature after it, a message or decrypted content with no data packet where one is expected, a session key packet with an unsupported or mismatched algorithm, and a signature that names a key that cannot sign each make Perl die rather than return an error. These are reached before any cryptographic check, or with no more than the recipient's public key.\n\nThe documented contract is to return undef and set errstr, so a remote attacker who supplies such a message ends a process that calls verify, decrypt or handle without eval.",
+          "distribution" => "Crypt-OpenPGP",
+          "fixed_versions" => [
+            ">=1.22"
+          ],
+          "id" => "CPANSA-Crypt-OpenPGP-2026-134725",
+          "references" => [
+            "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/5d1d3bc5d1d74f7abb0cbddddf7863b026b51da7.patch",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP.pm",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+          ],
+          "reported" => "2026-12-06",
+          "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            "<1.22"
+          ],
+          "cves" => [
+            "CVE-2026-134622"
+          ],
+          "description" => "Crypt::OpenPGP versions before 1.22 for Perl let a key with a colliding short key ID stand in for the intended key in encrypt and verify.\n\nfind_keyblock_by_keyid matches a key when the trailing bytes of its key ID equal the ID given, however short. key_by_id falls back to the last 4 bytes when the full 8-byte key ID has no match. The key server lookup cuts the key ID to its last 4 bytes before querying and takes the first key returned. No lookup compares a fingerprint.\n\nencrypt treats a Recipients entry of 8 hex digits as a 4-byte key ID and encrypts to every key in the keyring whose ID ends in those bytes. verify fetches the signer's key from the key server by its last 4 bytes when AutoKeyRetrieve is set and the keyring has no match.\n\nAn attacker who places a key with a colliding 32-bit key ID in the keyring or on the key server in use gets a copy of each message encrypted to the short ID, and has signatures made with that key reported valid under a user ID of their choosing.",
+          "distribution" => "Crypt-OpenPGP",
+          "fixed_versions" => [
+            ">=1.22"
+          ],
+          "id" => "CPANSA-Crypt-OpenPGP-2026-134622",
+          "references" => [
+            "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/baa36d1f8fbc8ce537787c584d3e23f3a09a893d.patch",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP.pm",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/KeyBlock.pm",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/KeyRing.pm",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/KeyServer.pm",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+          ],
+          "reported" => "2026-12-05",
+          "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            "<1.22"
+          ],
+          "cves" => [
+            "CVE-2026-125429"
+          ],
+          "description" => "Crypt::OpenPGP versions before 1.22 for Perl accept any signature type as a document signature in verify.\n\nThe signature packet's type is read only to decide whether the data is canonicalised as text and is never checked against the document signature types. The digest covers the supplied data followed by the signature's own trailer, so a user ID certification, subkey binding, direct key or revocation signature verifies over a document consisting of the key and user ID material it covers.\n\nAn attacker holding any signature a key has issued, such as the self-certification on a published key, can pair it with that document, and verify reports a valid signature by the key.",
+          "distribution" => "Crypt-OpenPGP",
+          "fixed_versions" => [
+            ">=1.22"
+          ],
+          "id" => "CPANSA-Crypt-OpenPGP-2026-125429",
+          "references" => [
+            "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/39327341ee14ceaecb976bd2533d4c908d5b6986.patch",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP.pm#L368",
+            "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes",
+            "https://www.rfc-editor.org/rfc/rfc4880#section-5.2.1"
+          ],
+          "reported" => "2026-12-05",
+          "severity" => ""
+        }
+      ],
+      "main_module" => "Crypt::OpenPGP",
+      "versions" => [
+        {
+          "date" => "2001-07-27T17:31:45",
+          "version" => "0.09"
+        },
+        {
+          "date" => "2001-07-28T01:02:14",
+          "version" => "0.10"
+        },
+        {
+          "date" => "2001-07-29T14:11:42",
+          "version" => "0.11"
+        },
+        {
+          "date" => "2001-07-30T06:04:04",
+          "version" => "0.12"
+        },
+        {
+          "date" => "2001-07-31T21:31:15",
+          "version" => "0.13"
+        },
+        {
+          "date" => "2001-08-09T19:14:40",
+          "version" => "0.14"
+        },
+        {
+          "date" => "2001-08-15T22:21:26",
+          "version" => "0.15"
+        },
+        {
+          "date" => "2001-08-16T01:05:25",
+          "version" => "0.16"
+        },
+        {
+          "date" => "2001-09-16T04:56:07",
+          "version" => "0.17"
+        },
+        {
+          "date" => "2002-01-29T18:10:25",
+          "version" => "0.18"
+        },
+        {
+          "date" => "2002-02-27T06:06:07",
+          "version" => "1.00"
+        },
+        {
+          "date" => "2002-07-15T21:19:34",
+          "version" => "1.01"
+        },
+        {
+          "date" => "2002-10-12T22:04:50",
+          "version" => "1.02"
+        },
+        {
+          "date" => "2002-12-10T04:13:07",
+          "version" => "1.03"
+        },
+        {
+          "date" => "2009-12-11T05:52:12",
+          "version" => "1.04"
+        },
+        {
+          "date" => "2010-12-06T22:04:38",
+          "version" => "1.05"
+        },
+        {
+          "date" => "2010-12-08T05:48:18",
+          "version" => "1.06"
+        },
+        {
+          "date" => "2014-06-23T15:41:47",
+          "version" => "1.07"
+        },
+        {
+          "date" => "2014-11-19T23:41:16",
+          "version" => "1.08"
+        },
+        {
+          "date" => "2015-07-02T08:36:49",
+          "version" => "1.09"
+        },
+        {
+          "date" => "2015-07-06T18:15:17",
+          "version" => "1.10"
+        },
+        {
+          "date" => "2015-07-20T19:14:30",
+          "version" => "1.11"
+        },
+        {
+          "date" => "2015-08-16T11:35:42",
+          "version" => "1.12"
+        },
+        {
+          "date" => "2024-09-30T02:14:38",
+          "version" => "1.13"
+        },
+        {
+          "date" => "2024-10-01T21:55:04",
+          "version" => "1.14"
+        },
+        {
+          "date" => "2024-10-02T10:47:18",
+          "version" => "1.15"
+        },
+        {
+          "date" => "2024-10-14T14:08:04",
+          "version" => "1.16"
+        },
+        {
+          "date" => "2024-10-14T17:25:14",
+          "version" => "1.17"
+        },
+        {
+          "date" => "2024-10-15T01:11:09",
+          "version" => "1.18"
+        },
+        {
+          "date" => "2024-12-22T23:21:31",
+          "version" => "1.19"
+        },
+        {
+          "date" => "2026-06-16T08:18:19",
+          "version" => "1.20"
+        },
+        {
+          "date" => "2026-06-18T01:41:01",
+          "version" => "1.21"
+        },
+        {
+          "date" => "2026-12-05T16:58:18",
+          "version" => "1.22"
+        }
+      ]
+    },
     "Crypt-OpenSSL-DSA" => {
       "advisories" => [
         {
@@ -27977,6 +28351,10 @@ sub db {
         {
           "date" => "2026-05-05T07:36:32",
           "version" => "0.024"
+        },
+        {
+          "date" => "2026-12-03T22:00:59",
+          "version" => "0.025"
         }
       ]
     },
@@ -38255,6 +38633,10 @@ sub db {
         {
           "date" => "2026-12-01T06:07:39",
           "version" => "0.000033"
+        },
+        {
+          "date" => "2026-12-02T22:41:16",
+          "version" => "0.000034"
         }
       ]
     },
@@ -40782,6 +41164,10 @@ sub db {
           "version" => "2.183"
         },
         {
+          "date" => "2026-12-02T16:55:06",
+          "version" => "2.193"
+        },
+        {
           "date" => "2001-04-08T00:00:00",
           "dual_lived" => 1,
           "perl_release" => "5.006001",
@@ -41012,7 +41398,7 @@ sub db {
         {
           "date" => "2019-04-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.02901",
+          "perl_release" => "5.029010",
           "version" => "2.174"
         },
         {
@@ -41078,7 +41464,7 @@ sub db {
         {
           "date" => "2023-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.03701",
+          "perl_release" => "5.037010",
           "version" => "2.188"
         },
         {
@@ -43332,6 +43718,10 @@ sub db {
         {
           "date" => "2026-09-01T16:26:04",
           "version" => "7.00"
+        },
+        {
+          "date" => "2026-12-01T19:36:55",
+          "version" => "7.01"
         }
       ]
     },
@@ -44901,7 +45291,7 @@ sub db {
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038000",
+          "perl_release" => "5.038",
           "version" => "2.58_01"
         }
       ]
@@ -50501,7 +50891,7 @@ sub db {
         {
           "date" => "2000-03-22T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.006",
+          "perl_release" => "5.006000",
           "version" => "5.45"
         },
         {
@@ -50519,7 +50909,7 @@ sub db {
         {
           "date" => "2015-06-01T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.022",
+          "perl_release" => "5.022000",
           "version" => "7.04_01"
         },
         {
@@ -51020,7 +51410,7 @@ sub db {
         {
           "date" => "2011-05-14T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.014000",
+          "perl_release" => "5.014",
           "version" => "2.2210"
         },
         {
@@ -51128,7 +51518,7 @@ sub db {
         {
           "date" => "2018-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.027010",
+          "perl_release" => "5.02701",
           "version" => "3.39"
         },
         {
@@ -52851,6 +53241,10 @@ sub db {
           "version" => "2.19"
         },
         {
+          "date" => "2026-12-02T12:47:38",
+          "version" => "2.20"
+        },
+        {
           "date" => "1995-03-14T00:00:00",
           "dual_lived" => 1,
           "perl_release" => "5.001",
@@ -52883,7 +53277,7 @@ sub db {
         {
           "date" => "2000-03-22T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.006",
+          "perl_release" => "5.006000",
           "version" => "1.0403"
         },
         {
@@ -52931,7 +53325,7 @@ sub db {
         {
           "date" => "2016-05-09T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.024",
+          "perl_release" => "5.024000",
           "version" => "2.12_01"
         }
       ]
@@ -53986,6 +54380,18 @@ sub db {
         {
           "date" => "2026-11-27T20:18:37",
           "version" => "v5.5.3"
+        },
+        {
+          "date" => "2026-12-03T20:18:41",
+          "version" => "v5.5.4"
+        },
+        {
+          "date" => "2026-12-04T17:00:21",
+          "version" => "v5.5.5"
+        },
+        {
+          "date" => "2026-12-05T17:35:26",
+          "version" => "v5.5.6"
         }
       ]
     },
@@ -55357,6 +55763,10 @@ sub db {
         {
           "date" => "2026-08-16T08:04:07",
           "version" => "2.91"
+        },
+        {
+          "date" => "2026-12-07T11:51:14",
+          "version" => "2.92"
         }
       ]
     },
@@ -57531,6 +57941,18 @@ sub db {
         {
           "date" => "2026-11-23T06:47:36",
           "version" => "0.15"
+        },
+        {
+          "date" => "2026-12-01T23:14:38",
+          "version" => "0.151"
+        },
+        {
+          "date" => "2026-12-05T22:48:09",
+          "version" => "0.152"
+        },
+        {
+          "date" => "2026-12-07T05:51:27",
+          "version" => "0.153"
         }
       ]
     },
@@ -65050,6 +65472,14 @@ sub db {
         {
           "date" => "2026-04-07T19:58:44",
           "version" => "13.55"
+        },
+        {
+          "date" => "2026-12-03T20:50:49",
+          "version" => "13.65"
+        },
+        {
+          "date" => "2026-12-06T16:42:26",
+          "version" => "13.66"
         }
       ]
     },
@@ -97324,6 +97754,10 @@ sub db {
         {
           "date" => "2026-11-07T13:27:13",
           "version" => "9.54"
+        },
+        {
+          "date" => "2026-12-06T22:13:14",
+          "version" => "9.55"
         }
       ]
     },
@@ -98338,6 +98772,10 @@ sub db {
         {
           "date" => "2026-11-05T14:12:46",
           "version" => 20261105
+        },
+        {
+          "date" => "2026-12-04T11:10:45",
+          "version" => 20261204
         }
       ]
     },
@@ -102949,6 +103387,10 @@ sub db {
         {
           "date" => "2026-11-26T04:03:51",
           "version" => "0.005"
+        },
+        {
+          "date" => "2026-12-01T17:53:26",
+          "version" => "0.006"
         }
       ]
     },
@@ -104771,6 +105213,339 @@ sub db {
           ],
           "reported" => "2005-05-02",
           "severity" => undef
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-135843"
+          ],
+          "description" => "Net::Server::PSGI versions through 2.018 for Perl allow a client that stops reading a response to hold a server process indefinitely, as the timeout_idle alarm cannot end a blocked write.\n\nprocess_request bounds each request with an alarm whose handler dies, and print_psgi_body writes the response to the blocking client socket. When the alarm interrupts a write that has already sent part of its buffer, perl's I/O layer returns the partial count without running the handler and blocks again on the rest, so the handler runs only once the write ends.\n\nA remote attacker who requests a response larger than the socket buffers and then stops reading holds one server process per connection. Enough such connections to reach max_servers stop the server from answering new requests.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-135843",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PSGI.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-135843-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "critical"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124306"
+          ],
+          "description" => "Net::Server::HTTP versions through 2.018 for Perl allow a remote client to reach an app handler that a reverse proxy blocks, via dot segments that app dispatch does not remove.\n\nThe app setting maps path prefixes to CGI scripts or code references. Dispatch matches each prefix against the request path as received, without removing \".\" and \"..\" segments, so GET /admin/../pub runs the handler configured for /admin.\n\nWhere a reverse proxy enforces access rules on the normalised path and forwards the original request path, a remote client can run a handler the proxy was meant to block.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124306",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124306-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "critical"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124305"
+          ],
+          "description" => "Net::Server::PreFork versions through 2.018 for Perl let local users stop the server accepting connections by locking a lock_file that other users can read.\n\nWith lock_file set, each PreFork and PreForkSimple child opens the file for writing with default permissions, mode 0666 less the umask, which is usually readable by other users. Outside Windows the children serialize accept with an exclusive flock on that file, and flock needs only a read-only handle.\n\nA local user who can open the file and hold the lock keeps every child from accepting connections for as long as they hold it. A server without lock_file uses a temporary lock file with mode 0600 and is not affected.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124305",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PreFork.pm",
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PreForkSimple.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124305-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "medium"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124304"
+          ],
+          "description" => "Net::Server::Proto::SSLEAY versions through 2.018 for Perl allow a remote client to hold a server process at full CPU by disconnecting, via a getline that returns an empty string instead of undef at end of stream.\n\ngetline ignores the failure status of the underlying read, so once the peer has closed the connection every call returns a defined empty string. STDIN is tied to the client, so a handler that reads with while (<STDIN>), as the default process_request does, never sees end of file and loops without blocking. The default handler re-arms its 30-second alarm on every pass, so the alarm never fires.\n\nA client that completes a TLS handshake and disconnects keeps one server process busy indefinitely, and repeating this takes every process.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124304",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/SSLEAY.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124304-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124303"
+          ],
+          "description" => "Net::Server::Proto::SSLEAY versions through 2.018 for Perl allow a remote client to kill the server process by ending a connection without a clean TLS session, via stale OpenSSL errors that close treats as fatal.\n\nRead and write failures are classified with Net::SSLeay::get_error, which leaves the OpenSSL error queue as it is. When the connection is closed after the request, close dies if the queue holds any error, and the exception ends the process. A handshake that fails during post_accept dies the same way. Connections rejected by the allow and deny rules are closed through the same path.\n\nA remote client that sends plaintext or a malformed handshake, or with OpenSSL 3 simply connects and closes, kills the PreFork worker handling it or stops a Single server.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124303",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/SSLEAY.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124303-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124302"
+          ],
+          "description" => "Net::Server::Proto::SSLEAY versions through 2.018 for Perl free the TLS session twice when a client socket is closed a second time, as a PSGI streaming response does.\n\nclose frees the session handle stored on the client socket but leaves the stale pointer in place, so a second close shuts down and frees it again. Net::Server::PSGI hands the client socket to the application as the streaming writer. Closing the writer, as the PSGI specification asks, is the first close, and the server closes the client again after the request.\n\nA remote client that requests a streaming endpoint of a PSGI server on proto ssleay corrupts the heap of the server process, which then crashes. A Single server stops.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124302",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PSGI.pm",
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/SSLEAY.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124302-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "medium"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124301"
+          ],
+          "description" => "Net::Server::HTTP versions through 2.018 for Perl allow process exhaustion via a forked child that returns to the accept loop when a trusted script dies in exec_trusted_perl.\n\nexec_trusted_perl forks and the child loads the script with require. When the script dies before any header is sent, the child re-throws the error instead of exiting. The error unwinds into the request handler the child inherited from the worker, which sends a 500 response and returns to the accept loop. The child is now an extra worker that the server never forked, counts or signals, and it keeps running after the server is stopped.\n\nUnder the PreFork and Single server types, every request the script rejects with die adds one such process, past max_servers. Each extra worker inherits the failed require, so it fails later requests for that script and spawns another.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124301",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124301-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124300"
+          ],
+          "description" => "Net::Server::Thread versions through 2.018 for Perl terminate the whole server when a request timeout alarm fires in a handler thread.\n\nNet::Server::HTTP and Net::Server::PSGI time each request with alarm() and a local ALRM handler. Under the Thread server type that code runs in a handler thread, but the alarm is process-wide and the main thread installs no ALRM handler, so SIGALRM ends the server process.\n\nA remote client that connects and sends an incomplete request, or nothing, stops the server once the header timeout expires.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124300",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PSGI.pm",
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Thread.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124300-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "medium"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124299"
+          ],
+          "description" => "Net::Server versions through 2.018 for Perl allow file access outside the chroot jail via relative paths when post_bind calls chroot without chdir.\n\nThe working directory stays wherever the server was started, outside the new root. Relative paths, and paths climbing from it with .., resolve against the real filesystem.\n\nA request handler that opens a request-influenced relative path can read or write files outside the jail with the run-as user's permissions, which the chroot option exists to prevent.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124299",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124299-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "critical"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124298"
+          ],
+          "description" => "Net::Server versions through 2.018 for Perl keep root's group privileges after the privilege drop when user is set without group.\n\nWhen group is not set, post_bind defaults it to the current group list. In a server started as root that list is root's own, so the gid change is skipped and only the uid changes. The real, effective and saved gid stay 0, and the supplementary groups of the starting process are kept. The documentation says group defaults to nobody.\n\nCode running in the server after the drop, such as a compromised request handler, keeps access to files open to group 0 and to root's supplementary groups.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124298",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm",
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pod",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124298-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124297"
+          ],
+          "description" => "Net::Server::Proto::SSLEAY versions through 2.018 for Perl skip client certificate verification by silently ignoring the verify mode, CA and cipher list options.\n\nSSL_verify_mode, SSL_ca_file, SSL_ca_path and SSL_cipher_list are accepted as configuration and stored on the socket, but bind_SSL applies only the key and certificate files to the TLS context. Nothing warns that the other options have no effect. Net::Server::Proto::SSL honours the same option names.\n\nA server configured to require client certificates completes the handshake with any client and serves it without one. A restricted cipher list falls back to the OpenSSL default.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124297",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/SSLEAY.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124297-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124296"
+          ],
+          "description" => "Net::Server::HTTP versions through 2.018 for Perl allow a single request to abort a worker with out-of-memory via the client's Content-Length used as a read size in exec_cgi.\n\nexec_cgi forwards the request body to the CGI script with read() calls sized by the Content-Length header. Perl grows the buffer to that size before reading, so a request declaring a huge length aborts the worker with an out-of-memory error that no eval can catch.\n\nThe same loop never treats a 0 return from read() as end of input. When the client closes its side before sending the declared body, the remaining length stays unchanged and the loop spins at full CPU until the request times out.\n\nAny server that dispatches requests to a CGI script, including an app target given as an executable, is affected.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124296",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124296-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "critical"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124295"
+          ],
+          "description" => "Net::Server::PSGI versions through 2.018 for Perl allow one malformed request to kill a worker or stop a single-process server, as process_request re-throws the error after sending a 500 response.\n\nWhen header parsing or the application dies, process_request sends the 500 response and then dies with the same error. Nothing above it catches the error without re-throwing it: a PreFork child exits, and the Single server type, whose accept loop has no eval, ends the server.\n\nA remote attacker can kill one worker per request under PreFork, the default server type, for example with an unknown method such as FOO, and can stop a Single server outright.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124295",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PSGI.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124295-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124294"
+          ],
+          "description" => "Net::Server versions through 2.018 for Perl admit unlisted clients when an allow rule contains top-level alternation, as allow_deny anchors only the first and last branch.\n\nEach allow and deny rule is matched against the peer address, and against the peer hostname under reverse_lookups, as /^\$_\$/. In a rule with an ungrouped |, the ^ binds to the first branch and the \$ to the last, so the rule 10\\.0\\.0\\.1|10\\.0\\.0\\.2 matches any address that starts with 10.0.0.1 or ends with 10.0.0.2.\n\nA remote client at an address the operator never listed, such as 10.0.0.15 or 110.0.0.2, passes the allow check. Under double  reverse_lookups, a hostname rule of the same shape also admits a PTR name such as a.example.attacker.test.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124294",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124294-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "critical"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124293"
+          ],
+          "description" => "Net::Server::Thread versions through 2.018 for Perl start a handler thread for every connection regardless of max_servers and exit when thread creation fails.\n\nThe accept loop waits while threads->list() exceeds max_servers, but each handler thread is detached as soon as it is created, and threads->list() does not count detached threads. The count stays near zero, so the limit never applies. When thread creation fails, the loop calls detach on an undefined value and dies.\n\nA remote client that holds connections open makes the server clone a Perl interpreter for each one until memory or thread limits are reached, and the server process then exits.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124293",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Thread.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124293-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "medium"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124292"
+          ],
+          "description" => "Net::Server versions through 2.018 for Perl allow the run-as account to take ownership of any file via a symlink at the log or pid file path, which is opened and chowned as root at startup.\n\nA server started as root with a user to drop to opens log_file, pid_file and, in Net::Server::HTTP, access_log_file before the drop, then chowns each path to the run-as user. Both the open and the chown follow a symlink. Root creates a missing target, or opens an existing one for the log files, and the chown hands it to the run-as account.\n\nAn account that can write to the directory holding these files, typically the run-as account itself, gains ownership of any file it links to at the next start as root.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124292",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm",
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Daemonize.pm",
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124292-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124291"
+          ],
+          "description" => "Net::Server::Proto::SSL versions through 2.018 for Perl allow clients to hold server processes indefinitely via a TLS handshake that has no timeout and runs before allow/deny checks.\n\nThe handshake runs in post_accept, before the client address is read and the allow/deny rules are applied. The listening socket is created without a timeout, so the handshake blocks until the client speaks. A failed handshake dies, and nothing in the server loop catches it without re-throwing it.\n\nA remote client, including one the allow/deny rules reject, can hold a server process with an idle connection, so enough idle connections stop the server from answering. A client that sends plaintext ends a PreFork child process, or stops a Single server.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124291",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm",
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/SSL.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124291-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "medium"
+        },
+        {
+          "affected_versions" => [
+            ">0"
+          ],
+          "cves" => [
+            "CVE-2026-124290"
+          ],
+          "description" => "Net::Server versions through 2.018 for Perl allow CPU exhaustion via a read_until loop that keeps reading after the client disconnects.\n\nread_until reads one byte per iteration and leaves the loop only once it has the requested number of bytes or a match for the end pattern. Nothing checks the return value of read(), so once the peer has closed the connection every read returns 0 and the loop spins at full CPU. The TCP, UNIX and SSL protocol classes and Net::Server::INET share this loop. The SSLEAY protocol class is not affected.\n\nNet::Server::HTTP reads every request header through read_until, so a client that connects and closes before ending its headers holds a worker at full CPU until timeout_header (15 seconds by default) fires. A stream of such short-lived connections keeps every worker busy. Other callers of read_until without their own timeout spin indefinitely.",
+          "distribution" => "Net-Server",
+          "fixed_versions" => [],
+          "id" => "CPANSA-Net-Server-2026-124290",
+          "references" => [
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+            "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Proto/TCP.pm",
+            "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124290-r1.patch"
+          ],
+          "reported" => "2026-11-30",
+          "severity" => "medium"
         }
       ],
       "main_module" => "Net::Server",
@@ -107204,6 +107979,14 @@ sub db {
         {
           "date" => "2025-09-29T08:35:44",
           "version" => "0.24"
+        },
+        {
+          "date" => "2026-12-02T09:20:16",
+          "version" => "0.25"
+        },
+        {
+          "date" => "2026-12-02T11:21:59",
+          "version" => "0.26"
         }
       ]
     },
@@ -111248,7 +112031,7 @@ sub db {
         {
           "date" => "2000-03-22T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.006",
+          "perl_release" => "5.006000",
           "version" => "2.02"
         },
         {
@@ -111290,7 +112073,7 @@ sub db {
         {
           "date" => "2009-10-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.011000",
+          "perl_release" => "5.011",
           "version" => "3.3002"
         },
         {
@@ -111314,7 +112097,7 @@ sub db {
         {
           "date" => "2011-02-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.01301",
+          "perl_release" => "5.013010",
           "version" => "3.37"
         },
         {
@@ -111488,7 +112271,7 @@ sub db {
         {
           "date" => "2019-04-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.02901",
+          "perl_release" => "5.029010",
           "version" => "3.78"
         },
         {
@@ -111548,7 +112331,7 @@ sub db {
         {
           "date" => "2023-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.03701",
+          "perl_release" => "5.037010",
           "version" => "3.89"
         },
         {
@@ -116981,6 +117764,10 @@ sub db {
         {
           "date" => "2026-11-10T17:36:39",
           "version" => "0.70"
+        },
+        {
+          "date" => "2026-12-06T13:51:36",
+          "version" => "0.71"
         }
       ]
     },
@@ -117071,6 +117858,10 @@ sub db {
         {
           "date" => "2026-11-28T13:35:28",
           "version" => "0.09"
+        },
+        {
+          "date" => "2026-12-06T13:51:47",
+          "version" => "0.10"
         }
       ]
     },
@@ -119868,6 +120659,18 @@ sub db {
         {
           "date" => "2026-11-29T13:01:13",
           "version" => "v0.4.18"
+        },
+        {
+          "date" => "2026-12-01T19:40:00",
+          "version" => "v0.5.0"
+        },
+        {
+          "date" => "2026-12-02T17:38:27",
+          "version" => "v0.5.1"
+        },
+        {
+          "date" => "2026-12-03T21:10:15",
+          "version" => "v0.5.2"
         }
       ]
     },
@@ -124843,7 +125646,7 @@ sub db {
         {
           "date" => "2000-03-22T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.006",
+          "perl_release" => "5.006000",
           "version" => "1.72"
         },
         {
@@ -124897,7 +125700,7 @@ sub db {
         {
           "date" => "2009-10-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.011000",
+          "perl_release" => "5.011",
           "version" => "1.84"
         },
         {
@@ -124915,7 +125718,7 @@ sub db {
         {
           "date" => "2010-04-12T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.012000",
+          "perl_release" => "5.012",
           "version" => "1.87"
         },
         {
@@ -124963,7 +125766,7 @@ sub db {
         {
           "date" => "2011-02-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.01301",
+          "perl_release" => "5.013010",
           "version" => "1.94"
         },
         {
@@ -125654,6 +126457,10 @@ sub db {
         {
           "date" => "2026-06-16T16:31:07",
           "version" => "0.37"
+        },
+        {
+          "date" => "2026-12-02T11:39:15",
+          "version" => "0.38"
         }
       ]
     },
@@ -127926,7 +128733,7 @@ sub db {
         {
           "date" => "2013-05-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.019000",
+          "perl_release" => "5.019",
           "version" => "2.42"
         },
         {
@@ -128166,13 +128973,13 @@ sub db {
         {
           "date" => "2023-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.03701",
+          "perl_release" => "5.037010",
           "version" => "3.31"
         },
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038000",
+          "perl_release" => "5.038",
           "version" => "3.32"
         },
         {
@@ -128867,7 +129674,7 @@ sub db {
         {
           "date" => "2000-03-22T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.006",
+          "perl_release" => "5.006000",
           "version" => "0.01"
         },
         {
@@ -128879,7 +129686,7 @@ sub db {
         {
           "date" => "2002-07-19T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.008",
+          "perl_release" => "5.008000",
           "version" => "0.03"
         },
         {
@@ -129385,6 +130192,10 @@ sub db {
         {
           "date" => "2025-03-16T14:25:32",
           "version" => "1.53"
+        },
+        {
+          "date" => "2026-12-03T11:03:54",
+          "version" => "1.54"
         }
       ]
     },
@@ -130769,6 +131580,47 @@ sub db {
           ],
           "reported" => "2026-04-27",
           "severity" => undef
+        },
+        {
+          "affected_versions" => [
+            "<0.7.10"
+          ],
+          "cves" => [
+            "CVE-2026-145760"
+          ],
+          "description" => "Text::Minify::XS versions before 0.7.10 for Perl terminate the process when minify is called with a number or a reference.\n\nText::Minify::XS removes indentation and trailing whitespace from multi-line text.\n\nminify and minify_ascii read the argument's string buffer directly, without converting a number or reference first. For such an argument the pointer and length are meaningless, and the call exits with an \"Out of memory\" error, or crashes, which eval cannot catch. minify_utf8 is an alias for minify.\n\nAn attacker who can send a number or a JSON boolean where an application expects a string, for example in a JSON request body passed to minify, can terminate the process.",
+          "distribution" => "Text-Minify-XS",
+          "fixed_versions" => [
+            ">=0.7.10"
+          ],
+          "id" => "CPANSA-Text-Minify-XS-2026-145760",
+          "references" => [
+            "https://github.com/robrwo/Text-Minify-XS/commit/3459af7081e697cd0149845038be22b3194f674f.patch",
+            "https://metacpan.org/release/RRWO/Text-Minify-XS-v0.7.10/changes"
+          ],
+          "reported" => "2026-12-06",
+          "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            ">=0.3.0,<0.7.10"
+          ],
+          "cves" => [
+            "CVE-2026-136756"
+          ],
+          "description" => "Text::Minify::XS versions from 0.3.0 before 0.7.10 for Perl have a heap buffer overflow in minify on malformed UTF-8 when utf8 warnings are disabled.\n\nText::Minify::XS removes indentation and trailing whitespace from multi-line text.\n\nWith utf8 warnings disabled in the calling scope, a malformed byte decodes to a replacement character that takes more bytes to encode than were read, overflowing the output buffer, which is sized to the input. minify_utf8 is an alias for minify.\n\nThe fix for CVE-2026-7040 in version 0.7.8 rejects malformed UTF-8 only when perl reports a decoding error, which it does only when utf8 warnings are enabled.\n\nAn application that minifies untrusted text with utf8 warnings disabled, for example under \"no warnings\", allows heap corruption and a crash.",
+          "distribution" => "Text-Minify-XS",
+          "fixed_versions" => [
+            ">=0.7.10"
+          ],
+          "id" => "CPANSA-Text-Minify-XS-2026-136756",
+          "references" => [
+            "https://github.com/robrwo/Text-Minify-XS/commit/49b8ace258f2089547e0e3c4ef343477b6a1910a.patch",
+            "https://metacpan.org/release/RRWO/Text-Minify-XS-v0.7.10/changes",
+            "https://www.cve.org/CVERecord?id=CVE-2026-7040"
+          ],
+          "reported" => "2026-12-06",
+          "severity" => ""
         }
       ],
       "main_module" => "Text::Minify::XS",
@@ -130968,6 +131820,10 @@ sub db {
         {
           "date" => "2026-04-27T13:42:40",
           "version" => "v0.7.9"
+        },
+        {
+          "date" => "2026-12-06T10:32:30",
+          "version" => "v0.7.10"
         }
       ]
     },
@@ -150458,7 +151314,7 @@ sub db {
         {
           "date" => "2002-07-19T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.008",
+          "perl_release" => "5.008000",
           "version" => "2.65"
         },
         {
@@ -156551,7 +157407,7 @@ sub db {
         {
           "date" => "2002-07-19T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.008",
+          "perl_release" => "5.008000",
           "version" => "1.33"
         },
         {
@@ -156623,13 +157479,13 @@ sub db {
         {
           "date" => "2024-04-27T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.039010",
+          "perl_release" => "5.03901",
           "version" => "5.01_01"
         },
         {
           "date" => "2024-06-09T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.040000",
+          "perl_release" => "5.04",
           "version" => "5.01_02"
         }
       ]
@@ -156662,9 +157518,9 @@ sub db {
     }
   },
   "meta" => {
-    "commit" => "fc065d1d087d566d7e426a20a27fa6277666d291",
-    "date" => "Tue Dec  1 07:03:55 2026",
-    "epoch" => 1796108635,
+    "commit" => "53fc336be1d124b2d50183c9574c2eee46dc06a0",
+    "date" => "Mon Dec  7 14:52:54 2026",
+    "epoch" => 1796655174,
     "generator" => "util/generate",
     "repo" => "https://github.com/briandfoy/cpan-security-advisory.git"
   },
@@ -157395,6 +158251,7 @@ sub db {
     "App::Netdisco::Web::Plugin::Device::Ports" => "App-Netdisco",
     "App::Netdisco::Web::Plugin::Device::SNMP" => "App-Netdisco",
     "App::Netdisco::Web::Plugin::Device::Vlans" => "App-Netdisco",
+    "App::Netdisco::Web::Plugin::Device::Vrfs" => "App-Netdisco",
     "App::Netdisco::Web::Plugin::Inventory" => "App-Netdisco",
     "App::Netdisco::Web::Plugin::Report::ApChannelDist" => "App-Netdisco",
     "App::Netdisco::Web::Plugin::Report::ApClients" => "App-Netdisco",
@@ -157928,6 +158785,7 @@ sub db {
     "CSS::Declare::Unex" => "Web-Simple",
     "CSS::Minifier::XS" => "CSS-Minifier-XS",
     "CallBackery" => "CallBackery",
+    "CallBackery::Command::showconfig" => "CallBackery",
     "CallBackery::Config" => "CallBackery",
     "CallBackery::Controller::RpcService" => "CallBackery",
     "CallBackery::Database" => "CallBackery",
@@ -158328,6 +159186,69 @@ sub db {
     "Crypt::NaCl::Sodium::shorthash" => "Crypt-NaCl-Sodium",
     "Crypt::NaCl::Sodium::sign" => "Crypt-NaCl-Sodium",
     "Crypt::NaCl::Sodium::stream" => "Crypt-NaCl-Sodium",
+    "Crypt::OpenPGP" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Armour" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Buffer" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::CFB" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Certificate" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Cipher" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Cipher::Blowfish" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Cipher::CAST5" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Cipher::DES3" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Cipher::IDEA" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Cipher::Rijndael" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Cipher::Rijndael192" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Cipher::Rijndael256" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Cipher::Twofish" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Ciphertext" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Compressed" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Config" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Config::GnuPG" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Config::PGP2" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Config::PGP5" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Constants" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Digest" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Digest::MD5" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Digest::RIPEMD160" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Digest::SHA1" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Digest::SHA224" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Digest::SHA256" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Digest::SHA384" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Digest::SHA512" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::ElGamal::Private" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::ElGamal::Public" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::ErrorHandler" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Key" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Key::Public" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Key::Public::DSA" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Key::Public::ElGamal" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Key::Public::RSA" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Key::Secret" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Key::Secret::DSA" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Key::Secret::ElGamal" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Key::Secret::RSA" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::KeyBlock" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::KeyRing" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::KeyServer" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::MDC" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Marker" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Message" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::OnePassSig" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::PacketFactory" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Plaintext" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::S2k" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::S2k::Salt_Iter" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::S2k::Salted" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::S2k::Simple" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::SKSessionKey" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::SessionKey" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Signature" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Signature::SubPacket" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Trust" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::UserAttribute" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::UserID" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Util" => "Crypt-OpenPGP",
+    "Crypt::OpenPGP::Words" => "Crypt-OpenPGP",
     "Crypt::OpenSSL::DSA" => "Crypt-OpenSSL-DSA",
     "Crypt::OpenSSL::PKCS12" => "Crypt-OpenSSL-PKCS12",
     "Crypt::OpenSSL::RSA" => "Crypt-OpenSSL-RSA",
@@ -158751,18 +159672,23 @@ sub db {
     "DBIx::QuickORM::Manual::DBIC" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::DBIxClass" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::Dialects" => "DBIx-QuickORM",
+    "DBIx::QuickORM::Manual::DocSchema" => "DBIx-QuickORM",
+    "DBIx::QuickORM::Manual::DocSchema::Extended" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::Errors" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::Features" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::ForeignKeys" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::Joins" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::Keys" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::Optimizations" => "DBIx-QuickORM",
+    "DBIx::QuickORM::Manual::OrmClasses" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::Querying" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::Quickstart" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::Recipes" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::Relations" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::RowClasses" => "DBIx-QuickORM",
+    "DBIx::QuickORM::Manual::RowData" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::SQLBuilder" => "DBIx-QuickORM",
+    "DBIx::QuickORM::Manual::ScanOverrides" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::Schema" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::SchemaBuilding" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::TempTables" => "DBIx-QuickORM",
@@ -158770,6 +159696,7 @@ sub db {
     "DBIx::QuickORM::Manual::Types" => "DBIx-QuickORM",
     "DBIx::QuickORM::Manual::Values" => "DBIx-QuickORM",
     "DBIx::QuickORM::Map" => "DBIx-QuickORM",
+    "DBIx::QuickORM::Map::Table" => "DBIx-QuickORM",
     "DBIx::QuickORM::MetaTable" => "DBIx-QuickORM",
     "DBIx::QuickORM::ORM" => "DBIx-QuickORM",
     "DBIx::QuickORM::Plugin" => "DBIx-QuickORM",
@@ -158831,6 +159758,8 @@ sub db {
     "DBIx::QuickORM::Test" => "DBIx-QuickORM",
     "DBIx::QuickORM::Transaction" => "DBIx-QuickORM",
     "DBIx::QuickORM::Txn" => "DBIx-QuickORM",
+    "DBIx::QuickORM::Type::Boolean" => "DBIx-QuickORM",
+    "DBIx::QuickORM::Type::Boolean::Strict" => "DBIx-QuickORM",
     "DBIx::QuickORM::Type::DateTime" => "DBIx-QuickORM",
     "DBIx::QuickORM::Type::DateTime::Lazy" => "DBIx-QuickORM",
     "DBIx::QuickORM::Type::JSON" => "DBIx-QuickORM",
@@ -161048,6 +161977,7 @@ sub db {
     "Image::ExifTool::GIMP" => "Image-ExifTool",
     "Image::ExifTool::GM" => "Image-ExifTool",
     "Image::ExifTool::GPS" => "Image-ExifTool",
+    "Image::ExifTool::Garmin" => "Image-ExifTool",
     "Image::ExifTool::GeoTiff" => "Image-ExifTool",
     "Image::ExifTool::Geolocation" => "Image-ExifTool",
     "Image::ExifTool::Geotag" => "Image-ExifTool",
@@ -161113,6 +162043,7 @@ sub db {
     "Image::ExifTool::MakerNotes" => "Image-ExifTool",
     "Image::ExifTool::Matroska" => "Image-ExifTool",
     "Image::ExifTool::Microsoft" => "Image-ExifTool",
+    "Image::ExifTool::Mini" => "Image-ExifTool",
     "Image::ExifTool::Minolta" => "Image-ExifTool",
     "Image::ExifTool::MinoltaRaw" => "Image-ExifTool",
     "Image::ExifTool::Motorola" => "Image-ExifTool",
@@ -161180,6 +162111,7 @@ sub db {
     "Image::ExifTool::Unknown" => "Image-ExifTool",
     "Image::ExifTool::VCard" => "Image-ExifTool",
     "Image::ExifTool::Validate" => "Image-ExifTool",
+    "Image::ExifTool::Vivo" => "Image-ExifTool",
     "Image::ExifTool::Vorbis" => "Image-ExifTool",
     "Image::ExifTool::WPG" => "Image-ExifTool",
     "Image::ExifTool::WTV" => "Image-ExifTool",
