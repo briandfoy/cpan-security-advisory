@@ -15,11 +15,15 @@ advisories:
       - http://www.securityfocus.com/bid/100825
     reported: 2022-05-12
     severity: high
-  - affected_versions:
+  - affected_versions: <1.13.0
+    comment: |
+      The description names only 1.12.0, and no source says when the
+      bug was introduced. CDRIVER-2819 and Red Hat list 1.13.0 as the
+      fix.
     cve: CVE-2018-16790
     description: |
       _bson_iter_next_internal in bson-iter.c in libbson 1.12.0, as used in MongoDB mongo-c-driver and other products, has a heap-based buffer over-read via a crafted bson buffer.
-    fixed_versions: ~
+    fixed_versions: '>=1.13.0'
     github_security_advisory:
       - GHSA-vmg6-94hc-5vqp
     references:
