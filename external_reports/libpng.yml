@@ -593,7 +593,7 @@ advisories:
   severity: ~
 - affected_versions:
   - '>=1.0.6,<=1.0.32'
-  - '>=1.2.0,<=1.0.26'
+  - '>=1.2.0,<=1.2.26'
   - '>=1.4.0,<1.4.1'
   cve: CVE-2008-1382
   description: |
