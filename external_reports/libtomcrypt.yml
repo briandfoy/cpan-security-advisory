@@ -28,17 +28,21 @@ advisories:
   - https://security.gentoo.org/glsa/202007-53
   reported: 2018-06-15
   severity: medium
-- affected_versions: ~
+- affected_versions: <1.18.0
+  comment: |
+    The description names only OP-TEE. libtomcrypt's 1.18.0 changes
+    file lists the Bleichenbacher signature fix.
   cve: CVE-2016-6129
   description: |
     The rsa_verify_hash_ex function in rsa_verify_hash.c in LibTomCrypt, as used in OP-TEE before 2.2.0, does not validate that the message length is equal to the ASN.1 encoded data length, which makes it easier for remote attackers to forge RSA signatures or public certificates by leveraging a Bleichenbacher signature forgery attack.
-  fixed_versions: ~
+  fixed_versions: '>=1.18.0'
   github_security_advisory:
   - ~
   references:
   - https://www.op-tee.org/advisories/
   - https://github.com/libtom/libtomcrypt/commit/5eb9743410ce4657e9d54fef26a2ee31a1b5dd0
   - https://bugzilla.redhat.com/show_bug.cgi?id=1370955
+  - https://github.com/libtom/libtomcrypt/blob/v1.18.0/changes
   reported: 2017-02-13
   severity: high
 cpansa_version: 2
