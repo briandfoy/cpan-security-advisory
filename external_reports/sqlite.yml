@@ -456,17 +456,6 @@ advisories:
   - https://lists.apache.org/thread.html/r58af02e294bd07f487e2c64ffc0a29b837db5600e33b6e698b9d696b@%3Cissues.bookkeeper.apache.org%3E
   reported: 2018-03-17
   severity: high
-- affected_versions: ~
-  cve: CVE-2018-3906
-  description: |
-    An exploitable stack-based buffer overflow vulnerability exists in the retrieval of a database field in video-core's HTTP server of Samsung SmartThings Hub. The video-core process insecurely extracts the shard.videoHostURL field from its SQLite database, leading to a buffer overflow on the stack. An attacker can send an HTTP request to trigger this vulnerability.
-  fixed_versions: ~
-  github_security_advisory:
-  - GHSA-q22m-9gr4-fmwj
-  references:
-  - https://talosintelligence.com/vulnerability_reports/TALOS-2018-0576
-  reported: 2018-09-21
-  severity: high
 - affected_versions: <3.25.3
   cve: CVE-2018-20506
   description: |

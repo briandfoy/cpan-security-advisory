@@ -531,19 +531,6 @@ advisories:
   - affected_versions:
       - ==1.05
     cves:
-      - CVE-2018-3906
-    description: "An exploitable stack-based buffer overflow vulnerability exists in the retrieval of a database field in video-core's HTTP server of Samsung SmartThings Hub. The video-core process insecurely extracts the shard.videoHostURL field from its SQLite database, leading to a buffer overflow on the stack. An attacker can send an HTTP request to trigger this vulnerability.\n"
-    fixed_versions: []
-    github_security_advisory:
-      - GHSA-q22m-9gr4-fmwj
-    id: CPANSA-DBD-SQLite-2018-3906-sqlite
-    references:
-      - https://talosintelligence.com/vulnerability_reports/TALOS-2018-0576
-    reported: 2018-09-21
-    severity: high
-  - affected_versions:
-      - ==1.05
-    cves:
       - CVE-2021-20227
     description: "A flaw was found in SQLite's SELECT query functionality (src/select.c). This flaw allows an attacker who is capable of running SQL queries locally on the SQLite database to cause a denial of service or possible code execution by triggering a use-after-free. The highest threat from this vulnerability is to system availability.\n"
     fixed_versions: []
@@ -565,8 +552,8 @@ cpansa_version: 2
 distribution: DBD-SQLite
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:55:21 2026
+  date: Mon Dec  7 18:52:38 2026
   from: external_reports/sqlite.yml
-last_checked: 1796684121
+last_checked: 1796687558
 latest_version: 1.78
 repo: https://github.com/DBD-SQLite/DBD-SQLite

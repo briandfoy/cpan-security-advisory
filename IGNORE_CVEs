@@ -191,6 +191,7 @@ CVE-2017-12763    An unspecified server utility in NoMachine before 5.3.10 on Ma
 CVE-2017-14867    Git before 2.10.5, 2.11.x before 2.11.4, 2.12.x before 2.12.5, 2.13.x
 CVE-2018-11189    Quest DR Series Disk Backup software version befor
 CVE-2018-20911    cPanel before 70.0.23 allows code execution becaus
+CVE-2018-3906     Samsung SmartThings Hub video-core buffer overflow; not in SQLite
 CVE-2019-20327    Insecure permissions in cwrapper_perl
 CVE-2019-25256    VideoFlow Digital Video Protection DVP 2.10 contains an authenticated direc
 CVE-2020-24045    A sandbox escape issue was discovered in TitanHQ S
