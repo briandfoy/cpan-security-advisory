@@ -106,11 +106,11 @@ sub get_rx () {
 		contents => {
 			type => '//rec',
 			required => {
-				affected_versions        => { type => '//arr', contents => { type => '//any', of => [ '//str', '//nil' ] } },
+				affected_versions        => { type => '//arr', contents => { type => '//any', of => [ 'tag:example.com,EXAMPLE:rx/cpansa-version-range', '//nil' ] } },
 				cves                     => { type => '//arr', contents => { type => "tag:example.com,EXAMPLE:rx/cve" }, },
 				description              => { type => '//str' },
 				distribution             => { type => '//str' },
-				fixed_versions           => { type => '//arr', contents => { type => '//any', of => [ '//str', '//nil' ] } },
+				fixed_versions           => { type => '//arr', contents => { type => '//any', of => [ 'tag:example.com,EXAMPLE:rx/cpansa-version-range', '//nil' ] } },
 				id                       => { type => '//str' },
 				reported                 => { type => "//any", of => [ 'tag:example.com,EXAMPLE:rx/cpansa-date', '//nil' ] },
 				},
