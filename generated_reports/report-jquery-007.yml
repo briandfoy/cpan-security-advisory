@@ -1,64 +1,14 @@
 ---
 advisories:
   - affected_versions:
-      - '>=0.06,<=0.07'
-    cves:
-      - CVE-2015-9251
-    description: "jQuery before 3.0.0 is vulnerable to Cross-site Scripting (XSS) attacks when a cross-domain Ajax request is performed without the dataType option, causing text/javascript responses to be executed.\n"
-    fixed_versions: []
-    github_security_advisory:
-      - GHSA-rmxg-73gg-4p98
-    id: CPANSA-Zabbix-Reporter-2015-9251-jquery
-    references:
-      - https://snyk.io/vuln/npm:jquery:20150627
-      - https://github.com/jquery/jquery/pull/2588/commits/c254d308a7d3f1eac4d0b42837804cfffcba4bb2
-      - https://github.com/jquery/jquery/pull/2588
-      - https://github.com/jquery/jquery/issues/2432
-      - https://github.com/jquery/jquery/commit/f60729f3903d17917dc351f3ac87794de379b0cc
-      - https://sw.aveva.com/hubfs/assets-2018/pdf/security-bulletin/SecurityBulletin_LFSec126.pdf
-      - https://ics-cert.us-cert.gov/advisories/ICSA-18-212-04
-      - http://www.oracle.com/technetwork/security-advisory/cpuoct2018-4428296.html
-      - http://www.securityfocus.com/bid/105658
-      - https://www.oracle.com/technetwork/security-advisory/cpujan2019-5072801.html
-      - https://www.oracle.com/technetwork/security-advisory/cpuapr2019-5072813.html
-      - https://seclists.org/bugtraq/2019/May/18
-      - http://packetstormsecurity.com/files/152787/dotCMS-5.1.1-Vulnerable-Dependencies.html
-      - http://seclists.org/fulldisclosure/2019/May/13
-      - http://seclists.org/fulldisclosure/2019/May/11
-      - http://seclists.org/fulldisclosure/2019/May/10
-      - http://packetstormsecurity.com/files/153237/RetireJS-CORS-Issue-Script-Execution.html
-      - https://www.oracle.com/technetwork/security-advisory/cpujul2019-5072835.html
-      - https://lists.apache.org/thread.html/54df3aeb4239b64b50b356f0ca6f986e3c4ca5b84c515dce077c7854@%3Cuser.flink.apache.org%3E
-      - https://lists.apache.org/thread.html/10f0f3aefd51444d1198c65f44ffdf2d78ca3359423dbc1c168c9731@%3Cdev.flink.apache.org%3E
-      - https://lists.apache.org/thread.html/17ff53f7999e74fbe3cc0ceb4e1c3b00b180b7c5afec8e978837bc49@%3Cuser.flink.apache.org%3E
-      - https://lists.apache.org/thread.html/52bafac05ad174000ea465fe275fd3cc7bd5c25535a7631c0bc9bfb2@%3Cuser.flink.apache.org%3E
-      - https://lists.apache.org/thread.html/ba79cf1658741e9f146e4c59b50aee56656ea95d841d358d006c18b6@%3Ccommits.roller.apache.org%3E
-      - https://www.oracle.com/technetwork/security-advisory/cpuoct2019-5072832.html
-      - https://lists.apache.org/thread.html/b0656d359c7d40ec9f39c8cc61bca66802ef9a2a12ee199f5b0c1442@%3Cdev.drill.apache.org%3E
-      - https://lists.apache.org/thread.html/519eb0fd45642dcecd9ff74cb3e71c20a4753f7d82e2f07864b5108f@%3Cdev.drill.apache.org%3E
-      - https://www.tenable.com/security/tns-2019-08
-      - https://lists.apache.org/thread.html/f9bc3e55f4e28d1dcd1a69aae6d53e609a758e34d2869b4d798e13cc@%3Cissues.drill.apache.org%3E
-      - https://www.oracle.com/security-alerts/cpujan2020.html
-      - https://access.redhat.com/errata/RHSA-2020:0481
-      - https://access.redhat.com/errata/RHSA-2020:0729
-      - http://packetstormsecurity.com/files/156743/OctoberCMS-Insecure-Dependencies.html
-      - http://lists.opensuse.org/opensuse-security-announce/2020-03/msg00041.html
-      - https://www.oracle.com/security-alerts/cpuapr2020.html
-      - https://www.oracle.com/security-alerts/cpujul2020.html
-      - https://www.oracle.com/security-alerts/cpuoct2020.html
-      - https://kb.pulsesecure.net/articles/Pulse_Security_Advisories/SA44601
-      - https://security.netapp.com/advisory/ntap-20210108-0004/
-    reported: 2018-01-18
-    severity: medium
-  - affected_versions:
-      - '>=0.06,<=0.07'
+      - '>=0.010,<=1.088'
     cves:
       - CVE-2019-11358
     description: "jQuery before 3.4.0, as used in Drupal, Backdrop CMS, and other products, mishandles jQuery.extend(true, {}, ...) because of Object.prototype pollution. If an unsanitized source object contained an enumerable __proto__ property, it could extend the native Object.prototype.\n"
     fixed_versions: []
     github_security_advisory:
       - GHSA-6c3j-c64m-qhgq
-    id: CPANSA-Zabbix-Reporter-2019-11358-jquery
+    id: CPANSA-Yancy-2019-11358-jquery
     references:
       - https://www.drupal.org/sa-core-2019-006
       - https://snyk.io/vuln/SNYK-JS-JQUERY-174006
@@ -134,14 +84,14 @@ advisories:
     reported: 2019-04-20
     severity: medium
   - affected_versions:
-      - '>=0.06,<=0.07'
+      - '>=0.010,<=1.088'
     cves:
       - CVE-2020-11023
     description: "In jQuery versions greater than or equal to 1.0.3 and before 3.5.0, passing HTML containing <option> elements from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code. This problem is patched in jQuery 3.5.0.\n"
     fixed_versions: []
     github_security_advisory:
       - GHSA-jpcq-cgw6-v4j6
-    id: CPANSA-Zabbix-Reporter-2020-11023-jquery
+    id: CPANSA-Yancy-2020-11023-jquery
     references:
       - https://jquery.com/upgrade-guide/3.5/
       - https://github.com/jquery/jquery/security/advisories/GHSA-jpcq-cgw6-v4j6
@@ -209,14 +159,14 @@ advisories:
     reported: 2020-04-29
     severity: medium
   - affected_versions:
-      - '>=0.06,<=0.07'
+      - '>=0.010,<=1.088'
     cves:
       - CVE-2020-11022
     description: "In jQuery versions greater than or equal to 1.2 and before 3.5.0, passing HTML from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code. This problem is patched in jQuery 3.5.0.\n"
     fixed_versions: []
     github_security_advisory:
       - GHSA-gxr4-xjj5-5px2
-    id: CPANSA-Zabbix-Reporter-2020-11022-jquery
+    id: CPANSA-Yancy-2020-11022-jquery
     references:
       - https://github.com/jquery/jquery/security/advisories/GHSA-gxr4-xjj5-5px2
       - https://blog.jquery.com/2020/04/10/jquery-3-5-0-released/
@@ -262,11 +212,11 @@ advisories:
     reported: 2020-04-29
     severity: medium
 cpansa_version: 2
-distribution: Zabbix-Reporter
+distribution: Yancy
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 20:07:02 2026
+  date: Mon Dec  7 21:32:19 2026
   from: external_reports/jquery.yml
-last_checked: 1796692022
-latest_version: 0.07
-repo: git://github.com/gittex/Zabbix-Reporter.git
+last_checked: 1796697139
+latest_version: 1.088
+repo: https://github.com/preaction/Yancy.git

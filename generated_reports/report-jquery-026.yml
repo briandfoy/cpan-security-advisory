@@ -1,7 +1,7 @@
 ---
 advisories:
   - affected_versions:
-      - '>=0.12,<=0.16'
+      - '>=0.08,<=0.11'
     cves:
       - CVE-2012-6708
     description: "jQuery before 1.9.0 is vulnerable to Cross-site Scripting (XSS) attacks. The jQuery(strInput) function does not differentiate selectors from HTML in a reliable fashion. In vulnerable versions, jQuery determined whether the input was HTML by looking for the '<' character anywhere in the string, giving attackers more flexibility when attempting to construct a malicious payload. In fixed versions, jQuery only deems the input to be HTML if it explicitly starts with the '<' character, limiting exploitability only to attackers who can control the beginning of a string, which is far less common.\n"
@@ -24,7 +24,7 @@ advisories:
     reported: 2018-01-18
     severity: medium
   - affected_versions:
-      - '>=0.12,<=0.16'
+      - '>=0.08,<=0.11'
     cves:
       - CVE-2020-7656
     description: "jquery prior to 1.9.0 allows Cross-site Scripting attacks via the load method. The load method fails to recognize and remove \"<script>\" HTML tags that contain a whitespace character, i.e: \"</script >\", which results in the enclosed script logic to be executed.\n"
@@ -38,7 +38,7 @@ advisories:
     reported: 2020-05-19
     severity: medium
   - affected_versions:
-      - '>=0.12,<=0.16'
+      - '>=0.08,<=0.11'
     cves:
       - CVE-2015-9251
     description: "jQuery before 3.0.0 is vulnerable to Cross-site Scripting (XSS) attacks when a cross-domain Ajax request is performed without the dataType option, causing text/javascript responses to be executed.\n"
@@ -88,7 +88,7 @@ advisories:
     reported: 2018-01-18
     severity: medium
   - affected_versions:
-      - '>=0.12,<=0.16'
+      - '>=0.08,<=0.11'
     cves:
       - CVE-2019-11358
     description: "jQuery before 3.4.0, as used in Drupal, Backdrop CMS, and other products, mishandles jQuery.extend(true, {}, ...) because of Object.prototype pollution. If an unsanitized source object contained an enumerable __proto__ property, it could extend the native Object.prototype.\n"
@@ -171,7 +171,7 @@ advisories:
     reported: 2019-04-20
     severity: medium
   - affected_versions:
-      - '>=0.12,<=0.16'
+      - '>=0.08,<=0.11'
     cves:
       - CVE-2020-11023
     description: "In jQuery versions greater than or equal to 1.0.3 and before 3.5.0, passing HTML containing <option> elements from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code. This problem is patched in jQuery 3.5.0.\n"
@@ -246,7 +246,7 @@ advisories:
     reported: 2020-04-29
     severity: medium
   - affected_versions:
-      - '>=0.12,<=0.16'
+      - '>=0.08,<=0.11'
     cves:
       - CVE-2020-11022
     description: "In jQuery versions greater than or equal to 1.2 and before 3.5.0, passing HTML from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code. This problem is patched in jQuery 3.5.0.\n"
@@ -302,8 +302,8 @@ cpansa_version: 2
 distribution: Kossy
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 20:07:04 2026
+  date: Mon Dec  7 21:32:22 2026
   from: external_reports/jquery.yml
-last_checked: 1796692024
+last_checked: 1796697142
 latest_version: 0.63
 repo: https://github.com/kazeburo/Kossy.git

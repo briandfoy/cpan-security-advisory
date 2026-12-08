@@ -1,51 +1,14 @@
 ---
 advisories:
   - affected_versions:
-      - '>=0.0.6,<=0.101_102'
-    cves:
-      - CVE-2012-6708
-    description: "jQuery before 1.9.0 is vulnerable to Cross-site Scripting (XSS) attacks. The jQuery(strInput) function does not differentiate selectors from HTML in a reliable fashion. In vulnerable versions, jQuery determined whether the input was HTML by looking for the '<' character anywhere in the string, giving attackers more flexibility when attempting to construct a malicious payload. In fixed versions, jQuery only deems the input to be HTML if it explicitly starts with the '<' character, limiting exploitability only to attackers who can control the beginning of a string, which is far less common.\n"
-    fixed_versions: []
-    github_security_advisory:
-      - GHSA-2pqj-h3vj-pqgw
-    id: CPANSA-YATT-Lite-2012-6708-jquery
-    references:
-      - https://snyk.io/vuln/npm:jquery:20120206
-      - https://github.com/jquery/jquery/commit/05531fc4080ae24070930d15ae0cea7ae056457d
-      - https://bugs.jquery.com/ticket/11290
-      - http://www.securityfocus.com/bid/102792
-      - https://help.ecostruxureit.com/display/public/UADCE725/Security+fixes+in+StruxureWare+Data+Center+Expert+v7.6.0
-      - http://packetstormsecurity.com/files/153237/RetireJS-CORS-Issue-Script-Execution.html
-      - https://lists.apache.org/thread.html/b0656d359c7d40ec9f39c8cc61bca66802ef9a2a12ee199f5b0c1442@%3Cdev.drill.apache.org%3E
-      - https://lists.apache.org/thread.html/519eb0fd45642dcecd9ff74cb3e71c20a4753f7d82e2f07864b5108f@%3Cdev.drill.apache.org%3E
-      - http://lists.opensuse.org/opensuse-security-announce/2020-03/msg00041.html
-      - https://lists.apache.org/thread.html/f9bc3e55f4e28d1dcd1a69aae6d53e609a758e34d2869b4d798e13cc@%3Cissues.drill.apache.org%3E
-      - http://packetstormsecurity.com/files/161972/Linksys-EA7500-2.0.8.194281-Cross-Site-Scripting.html
-    reported: 2018-01-18
-    severity: medium
-  - affected_versions:
-      - '>=0.0.6,<=0.101_102'
-    cves:
-      - CVE-2020-7656
-    description: "jquery prior to 1.9.0 allows Cross-site Scripting attacks via the load method. The load method fails to recognize and remove \"<script>\" HTML tags that contain a whitespace character, i.e: \"</script >\", which results in the enclosed script logic to be executed.\n"
-    fixed_versions: []
-    github_security_advisory:
-      - GHSA-q4m3-2j7h-f7xw
-    id: CPANSA-YATT-Lite-2020-7656-jquery
-    references:
-      - https://snyk.io/vuln/SNYK-JS-JQUERY-569619
-      - https://security.netapp.com/advisory/ntap-20200528-0001/
-    reported: 2020-05-19
-    severity: medium
-  - affected_versions:
-      - '>=0.0.6,<=0.101_102'
+      - '>=0.42_01,<=0.47'
     cves:
       - CVE-2015-9251
     description: "jQuery before 3.0.0 is vulnerable to Cross-site Scripting (XSS) attacks when a cross-domain Ajax request is performed without the dataType option, causing text/javascript responses to be executed.\n"
     fixed_versions: []
     github_security_advisory:
       - GHSA-rmxg-73gg-4p98
-    id: CPANSA-YATT-Lite-2015-9251-jquery
+    id: CPANSA-UR-2015-9251-jquery
     references:
       - https://snyk.io/vuln/npm:jquery:20150627
       - https://github.com/jquery/jquery/pull/2588/commits/c254d308a7d3f1eac4d0b42837804cfffcba4bb2
@@ -88,14 +51,14 @@ advisories:
     reported: 2018-01-18
     severity: medium
   - affected_versions:
-      - '>=0.0.6,<=0.101_102'
+      - '>=0.42_01,<=0.47'
     cves:
       - CVE-2019-11358
     description: "jQuery before 3.4.0, as used in Drupal, Backdrop CMS, and other products, mishandles jQuery.extend(true, {}, ...) because of Object.prototype pollution. If an unsanitized source object contained an enumerable __proto__ property, it could extend the native Object.prototype.\n"
     fixed_versions: []
     github_security_advisory:
       - GHSA-6c3j-c64m-qhgq
-    id: CPANSA-YATT-Lite-2019-11358-jquery
+    id: CPANSA-UR-2019-11358-jquery
     references:
       - https://www.drupal.org/sa-core-2019-006
       - https://snyk.io/vuln/SNYK-JS-JQUERY-174006
@@ -171,14 +134,14 @@ advisories:
     reported: 2019-04-20
     severity: medium
   - affected_versions:
-      - '>=0.0.6,<=0.101_102'
+      - '>=0.42_01,<=0.47'
     cves:
       - CVE-2020-11023
     description: "In jQuery versions greater than or equal to 1.0.3 and before 3.5.0, passing HTML containing <option> elements from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code. This problem is patched in jQuery 3.5.0.\n"
     fixed_versions: []
     github_security_advisory:
       - GHSA-jpcq-cgw6-v4j6
-    id: CPANSA-YATT-Lite-2020-11023-jquery
+    id: CPANSA-UR-2020-11023-jquery
     references:
       - https://jquery.com/upgrade-guide/3.5/
       - https://github.com/jquery/jquery/security/advisories/GHSA-jpcq-cgw6-v4j6
@@ -246,14 +209,14 @@ advisories:
     reported: 2020-04-29
     severity: medium
   - affected_versions:
-      - '>=0.0.6,<=0.101_102'
+      - '>=0.42_01,<=0.47'
     cves:
       - CVE-2020-11022
     description: "In jQuery versions greater than or equal to 1.2 and before 3.5.0, passing HTML from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code. This problem is patched in jQuery 3.5.0.\n"
     fixed_versions: []
     github_security_advisory:
       - GHSA-gxr4-xjj5-5px2
-    id: CPANSA-YATT-Lite-2020-11022-jquery
+    id: CPANSA-UR-2020-11022-jquery
     references:
       - https://github.com/jquery/jquery/security/advisories/GHSA-gxr4-xjj5-5px2
       - https://blog.jquery.com/2020/04/10/jquery-3-5-0-released/
@@ -299,11 +262,11 @@ advisories:
     reported: 2020-04-29
     severity: medium
 cpansa_version: 2
-distribution: YATT-Lite
+distribution: UR
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 20:07:01 2026
+  date: Mon Dec  7 21:32:19 2026
   from: external_reports/jquery.yml
-last_checked: 1796692021
-latest_version: 0.201
-repo: https://github.com/hkoba/yatt_lite
+last_checked: 1796697139
+latest_version: 0.47
+repo: git://github.com/genome/UR.git
