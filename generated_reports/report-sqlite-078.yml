@@ -1,47 +1,33 @@
 ---
 advisories:
   - affected_versions:
-      - ==1.67_03
+      - '>=1.67_07,<=1.70'
     cves:
-      - CVE-2019-19242
-    description: "SQLite 3.30.1 mishandles pExpr->y.pTab, as demonstrated by the TK_COLUMN case in sqlite3ExprCodeTarget in expr.c.\n"
+      - CVE-2021-36690
+    description: "** DISPUTED ** A segmentation fault can occur in the sqlite3.exe command-line component of SQLite 3.36.0 via the idxGetTableInfo function when there is a crafted SQL query. NOTE: the vendor disputes the relevance of this report because a sqlite3.exe user already has full privileges (e.g., is intentionally allowed to execute commands). This report does NOT imply any problem in the SQLite library.\n"
     fixed_versions: []
     github_security_advisory:
-      - GHSA-565m-5c74-6h7v
-    id: CPANSA-DBD-SQLite-2019-19242-sqlite
+      - GHSA-j773-5h44-w4h6
+    id: CPANSA-DBD-SQLite-2021-36690-sqlite
     references:
-      - https://github.com/sqlite/sqlite/commit/57f7ece78410a8aae86aa4625fb7556897db384c
-      - https://usn.ubuntu.com/4205-1/
-      - https://www.oracle.com/security-alerts/cpuapr2020.html
-      - https://cert-portal.siemens.com/productcert/pdf/ssa-389290.pdf
-    reported: 2019-11-27
-    severity: medium
-  - affected_versions:
-      - ==1.67_03
-    cves:
-      - CVE-2021-20227
-    description: "A flaw was found in SQLite's SELECT query functionality (src/select.c). This flaw allows an attacker who is capable of running SQL queries locally on the SQLite database to cause a denial of service or possible code execution by triggering a use-after-free. The highest threat from this vulnerability is to system availability.\n"
-    fixed_versions: []
-    github_security_advisory:
-      - GHSA-w586-cvch-p9ch
-    id: CPANSA-DBD-SQLite-2021-20227-sqlite
-    references:
-      - https://bugzilla.redhat.com/show_bug.cgi?id=1924886
-      - https://www.sqlite.org/releaselog/3_34_1.html
-      - https://security.gentoo.org/glsa/202103-04
-      - https://security.netapp.com/advisory/ntap-20210423-0010/
-      - https://www.oracle.com/security-alerts/cpuApr2021.html
-      - https://www.oracle.com//security-alerts/cpujul2021.html
-      - https://www.oracle.com/security-alerts/cpuoct2021.html
-      - https://security.gentoo.org/glsa/202210-40
-    reported: 2021-03-23
-    severity: medium
+      - https://www.sqlite.org/forum/forumpost/718c0a8d17
+      - https://support.apple.com/kb/HT213488
+      - https://support.apple.com/kb/HT213446
+      - https://support.apple.com/kb/HT213486
+      - https://support.apple.com/kb/HT213487
+      - http://seclists.org/fulldisclosure/2022/Oct/41
+      - http://seclists.org/fulldisclosure/2022/Oct/28
+      - http://seclists.org/fulldisclosure/2022/Oct/39
+      - http://seclists.org/fulldisclosure/2022/Oct/47
+      - http://seclists.org/fulldisclosure/2022/Oct/49
+    reported: 2021-08-24
+    severity: high
 cpansa_version: 2
 distribution: DBD-SQLite
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 18:52:52 2026
+  date: Mon Dec  7 20:26:29 2026
   from: external_reports/sqlite.yml
-last_checked: 1796687572
+last_checked: 1796693189
 latest_version: 1.78
 repo: https://github.com/DBD-SQLite/DBD-SQLite
