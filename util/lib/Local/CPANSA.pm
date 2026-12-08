@@ -337,7 +337,7 @@ sub get_ignored_cves :Export_Ok() :Export_Tag("cve") ( $file = get_file_path('IG
 
 	my %found;
 	while( <$fh> ) {
-		next if $file =~ /\A\s*(?:#|\z)/;
+		next if /\A\s*(?:#|\z)/;
 		my( $cve ) = split;
 		$found{$cve}++;
 		}
