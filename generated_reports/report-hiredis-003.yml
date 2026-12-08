@@ -1,7 +1,7 @@
 ---
 advisories:
   - affected_versions:
-      - ==0.10.2
+      - ==0.10.1
     cves:
       - CVE-2020-7105
     description: "async.c and dict.c in libhiredis.a in hiredis through 0.14.0 allow a NULL pointer dereference because malloc return values are unchecked.\n"
@@ -17,7 +17,7 @@ advisories:
     reported: 2020-01-16
     severity: high
   - affected_versions:
-      - ==0.10.2
+      - ==0.10.1
     cves:
       - CVE-2021-32765
     description: "Hiredis is a minimalistic C client library for the Redis database. In affected versions Hiredis is vulnurable to integer overflow if provided maliciously crafted or corrupted `RESP` `mult-bulk` protocol data. When parsing `multi-bulk` (array-like) replies, hiredis fails to check if `count * sizeof(redisReply*)` can be represented in `SIZE_MAX`. If it can not, and the `calloc()` call doesn't itself make this check, it would result in a short allocation and subsequent buffer overflow. Users of hiredis who are unable to update may set the [maxelements](https://github.com/redis/hiredis#reader-max-array-elements) context option to a value small enough that no overflow is possible.\n"
@@ -37,8 +37,8 @@ cpansa_version: 2
 distribution: Redis-hiredis
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:38:46 2026
+  date: Mon Dec  7 18:04:08 2026
   from: external_reports/hiredis.yml
-last_checked: 1796683126
+last_checked: 1796684648
 latest_version: v0.11.0
 repo: ~
