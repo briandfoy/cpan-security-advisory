@@ -892,7 +892,10 @@ advisories:
   - http://lists.opensuse.org/opensuse-security-announce/2012-05/msg00014.html
   reported: 2012-04-24
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8x
+  - '>=1.0.0,<1.0.0j'
+  - '>=1.0.1,<1.0.1c'
   cve: CVE-2012-2333
   description: |
     Integer underflow in OpenSSL before 0.9.8x, 1.0.0 before 1.0.0j, and 1.0.1 before 1.0.1c, when TLS 1.1, TLS 1.2, or DTLS is used with CBC encryption, allows remote attackers to cause a denial of service (buffer over-read) or possibly have unspecified other impact via a crafted TLS packet that is not properly handled during a certain explicit IV calculation.
@@ -930,7 +933,10 @@ advisories:
   - http://lists.opensuse.org/opensuse-security-announce/2012-05/msg00019.html
   reported: 2012-05-14
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8y
+  - '>=1.0.0,<1.0.0k'
+  - '>=1.0.1,<1.0.1d'
   cve: CVE-2013-0166
   description: |
     OpenSSL before 0.9.8y, 1.0.0 before 1.0.0k, and 1.0.1 before 1.0.1d does not properly perform signature verification for OCSP responses, which allows remote OCSP servers to cause a denial of service (NULL pointer dereference and application crash) via an invalid key.
@@ -967,7 +973,7 @@ advisories:
   - https://support.hpe.com/hpsc/doc/public/display?docLocale=en_US&docId=emr_na-c03883001
   reported: 2013-02-08
   severity: ~
-- affected_versions: ~
+- affected_versions: <1.0.2
   cve: CVE-2013-6449
   description: |
     The ssl_get_algorithm2 function in ssl/s3_lib.c in OpenSSL before 1.0.2 obtains a certain version number from an incorrect data structure, which allows remote attackers to cause a denial of service (daemon crash) via crafted traffic from a TLS 1.2 client.
@@ -1004,7 +1010,10 @@ advisories:
   - http://www.securityfocus.com/archive/1/534161/100/0/threaded
   reported: 2013-12-23
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8za
+  - '>=1.0.0,<1.0.0m'
+  - '>=1.0.1,<1.0.1h'
   cve: CVE-2014-0195
   description: |
     The dtls1_reassemble_fragment function in d1_both.c in OpenSSL before 0.9.8za, 1.0.0 before 1.0.0m, and 1.0.1 before 1.0.1h does not properly validate fragment lengths in DTLS ClientHello messages, which allows remote attackers to execute arbitrary code or cause a denial of service (buffer overflow and application crash) via a long non-initial fragment.
@@ -1140,7 +1149,10 @@ advisories:
   - http://www.securityfocus.com/archive/1/534161/100/0/threaded
   reported: 2014-06-05
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8za
+  - '>=1.0.0,<1.0.0m'
+  - '>=1.0.1,<1.0.1h'
   cve: CVE-2014-0221
   description: |
     The dtls1_get_message_fragment function in d1_both.c in OpenSSL before 0.9.8za, 1.0.0 before 1.0.0m, and 1.0.1 before 1.0.1h allows remote attackers to cause a denial of service (recursion and client crash) via a DTLS hello message in an invalid DTLS handshake.
@@ -1277,7 +1289,10 @@ advisories:
   - http://www.securityfocus.com/archive/1/534161/100/0/threaded
   reported: 2014-06-05
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8za
+  - '>=1.0.0,<1.0.0m'
+  - '>=1.0.1,<1.0.1h'
   cve: CVE-2014-0224
   description: |
     OpenSSL before 0.9.8za, 1.0.0 before 1.0.0m, and 1.0.1 before 1.0.1h does not properly restrict processing of ChangeCipherSpec messages, which allows man-in-the-middle attackers to trigger use of a zero-length master key in certain OpenSSL-to-OpenSSL communications, and consequently hijack sessions or obtain sensitive information, via a crafted TLS handshake, aka the "CCS Injection" vulnerability.
@@ -1590,7 +1605,10 @@ advisories:
   - https://www.arista.com/en/support/advisories-notices/security-advisories/941-security-advisory-0005
   reported: 2014-06-05
   severity: high
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8za
+  - '>=1.0.0,<1.0.0m'
+  - '>=1.0.1,<1.0.1h'
   cve: CVE-2014-3470
   description: |
     The ssl3_send_client_key_exchange function in s3_clnt.c in OpenSSL before 0.9.8za, 1.0.0 before 1.0.0m, and 1.0.1 before 1.0.1h, when an anonymous ECDH cipher suite is used, allows remote attackers to cause a denial of service (NULL pointer dereference and client crash) by triggering a NULL certificate value.
@@ -1750,7 +1768,10 @@ advisories:
   - https://cert-portal.siemens.com/productcert/pdf/ssa-234763.pdf
   reported: 2014-06-05
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - '>=0.9.8,<0.9.8zb'
+  - '>=1.0.0,<1.0.0n'
+  - '>=1.0.1,<1.0.1i'
   cve: CVE-2014-3505
   description: |
     Double free vulnerability in d1_both.c in the DTLS implementation in OpenSSL 0.9.8 before 0.9.8zb, 1.0.0 before 1.0.0n, and 1.0.1 before 1.0.1i allows remote attackers to cause a denial of service (application crash) via crafted DTLS packets that trigger an error condition.
@@ -1810,7 +1831,10 @@ advisories:
   - http://linux.oracle.com/errata/ELSA-2014-1052.html
   reported: 2014-08-13
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - '>=0.9.8,<0.9.8zb'
+  - '>=1.0.0,<1.0.0n'
+  - '>=1.0.1,<1.0.1i'
   cve: CVE-2014-3506
   description: |
     d1_both.c in the DTLS implementation in OpenSSL 0.9.8 before 0.9.8zb, 1.0.0 before 1.0.0n, and 1.0.1 before 1.0.1i allows remote attackers to cause a denial of service (memory consumption) via crafted DTLS handshake messages that trigger memory allocations corresponding to large length values.
@@ -1874,7 +1898,10 @@ advisories:
   - https://exchange.xforce.ibmcloud.com/vulnerabilities/95160
   reported: 2014-08-13
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - '>=0.9.8,<0.9.8zb'
+  - '>=1.0.0,<1.0.0n'
+  - '>=1.0.1,<1.0.1i'
   cve: CVE-2014-3507
   description: |
     Memory leak in d1_both.c in the DTLS implementation in OpenSSL 0.9.8 before 0.9.8zb, 1.0.0 before 1.0.0n, and 1.0.1 before 1.0.1i allows remote attackers to cause a denial of service (memory consumption) via zero-length DTLS fragments that trigger improper handling of the return value of a certain insert function.
@@ -1934,7 +1961,10 @@ advisories:
   - https://exchange.xforce.ibmcloud.com/vulnerabilities/95161
   reported: 2014-08-13
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - '>=0.9.8,<0.9.8zb'
+  - '>=1.0.0,<1.0.0n'
+  - '>=1.0.1,<1.0.1i'
   cve: CVE-2014-3508
   description: |
     The OBJ_obj2txt function in crypto/objects/obj_dat.c in OpenSSL 0.9.8 before 0.9.8zb, 1.0.0 before 1.0.0n, and 1.0.1 before 1.0.1i, when pretty printing is used, does not ensure the presence of '\\0' characters, which allows context-dependent attackers to obtain sensitive information from process stack memory by reading output from X509_name_oneline, X509_name_print_ex, and unspecified other functions.
@@ -2014,7 +2044,10 @@ advisories:
   - https://support.citrix.com/article/CTX216642
   reported: 2014-08-13
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - '>=0.9.8,<0.9.8zb'
+  - '>=1.0.0,<1.0.0n'
+  - '>=1.0.1,<1.0.1i'
   cve: CVE-2014-3510
   description: |
     The ssl3_send_client_key_exchange function in s3_clnt.c in OpenSSL 0.9.8 before 0.9.8zb, 1.0.0 before 1.0.0n, and 1.0.1 before 1.0.1i allows remote DTLS servers to cause a denial of service (NULL pointer dereference and client application crash) via a crafted handshake message in conjunction with a (1) anonymous DH or (2) anonymous ECDH ciphersuite.
@@ -2078,7 +2111,7 @@ advisories:
   - https://exchange.xforce.ibmcloud.com/vulnerabilities/95164
   reported: 2014-08-13
   severity: ~
-- affected_versions: ~
+- affected_versions: <=1.0.1i
   cve: CVE-2014-3566
   description: |
     The SSL protocol 3.0, as used in OpenSSL through 1.0.1i and other products, uses nondeterministic CBC padding, which makes it easier for man-in-the-middle attackers to obtain cleartext data via a padding-oracle attack, aka the "POODLE" issue.
@@ -2331,7 +2364,10 @@ advisories:
   - https://www.arista.com/en/support/advisories-notices/security-advisories/1015-security-advisory-7
   reported: 2014-10-15
   severity: low
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zc
+  - '>=1.0.0,<1.0.0o'
+  - '>=1.0.1,<1.0.1j'
   cve: CVE-2014-3567
   description: |
     Memory leak in the tls_decrypt_ticket function in t1_lib.c in OpenSSL before 0.9.8zc, 1.0.0 before 1.0.0o, and 1.0.1 before 1.0.1j allows remote attackers to cause a denial of service (memory consumption) via a crafted session ticket that triggers an integrity-check failure.
@@ -2397,7 +2433,10 @@ advisories:
   - https://support.citrix.com/article/CTX216642
   reported: 2014-10-19
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zc
+  - '>=1.0.0,<1.0.0o'
+  - '>=1.0.1,<1.0.1j'
   cve: CVE-2014-3568
   description: |
     OpenSSL before 0.9.8zc, 1.0.0 before 1.0.0o, and 1.0.1 before 1.0.1j does not properly enforce the no-ssl3 build option, which allows remote attackers to bypass intended access restrictions via an SSL 3.0 handshake, related to s23_clnt.c and s23_srvr.c.
@@ -2448,7 +2487,10 @@ advisories:
   - https://support.citrix.com/article/CTX216642
   reported: 2014-10-19
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - ==0.9.8zc
+  - ==1.0.0o
+  - ==1.0.1j
   cve: CVE-2014-3569
   description: |
     The ssl23_get_client_hello function in s23_srvr.c in OpenSSL 0.9.8zc, 1.0.0o, and 1.0.1j does not properly handle attempts to use unsupported protocols, which allows remote attackers to cause a denial of service (NULL pointer dereference and daemon crash) via an unexpected handshake, as demonstrated by an SSLv3 handshake to a no-ssl3 application with certain error handling. NOTE: this issue became relevant after the CVE-2014-3568 fix.
@@ -2498,7 +2540,10 @@ advisories:
   - https://support.citrix.com/article/CTX216642
   reported: 2014-12-24
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zd
+  - '>=1.0.0,<1.0.0p'
+  - '>=1.0.1,<1.0.1k'
   cve: CVE-2014-3570
   description: |
     The BN_sqr implementation in OpenSSL before 0.9.8zd, 1.0.0 before 1.0.0p, and 1.0.1 before 1.0.1k does not properly calculate the square of a BIGNUM value, which might make it easier for remote attackers to defeat cryptographic protection mechanisms via unspecified vectors, related to crypto/bn/asm/mips.pl, crypto/bn/asm/x86_64-gcc.c, and crypto/bn/bn_asm.c.
@@ -2549,7 +2594,10 @@ advisories:
   - https://support.citrix.com/article/CTX216642
   reported: 2015-01-09
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zd
+  - '>=1.0.0,<1.0.0p'
+  - '>=1.0.1,<1.0.1k'
   cve: CVE-2014-3571
   description: |
     OpenSSL before 0.9.8zd, 1.0.0 before 1.0.0p, and 1.0.1 before 1.0.1k allows remote attackers to cause a denial of service (NULL pointer dereference and application crash) via a crafted DTLS message that is processed with a different read operation for the handshake header than for the handshake body, related to the dtls1_get_record function in d1_pkt.c and the ssl3_read_n function in s3_pkt.c.
@@ -2596,7 +2644,10 @@ advisories:
   - http://www.oracle.com/technetwork/security-advisory/cpuoct2017-3236626.html
   reported: 2015-01-09
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zd
+  - '>=1.0.0,<1.0.0p'
+  - '>=1.0.1,<1.0.1k'
   cve: CVE-2014-3572
   description: |
     The ssl3_get_key_exchange function in s3_clnt.c in OpenSSL before 0.9.8zd, 1.0.0 before 1.0.0p, and 1.0.1 before 1.0.1k allows remote SSL servers to conduct ECDHE-to-ECDH downgrade attacks and trigger a loss of forward secrecy by omitting the ServerKeyExchange message.
@@ -2643,7 +2694,10 @@ advisories:
   - https://support.citrix.com/article/CTX216642
   reported: 2015-01-09
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8za
+  - '>=1.0.0,<1.0.0m'
+  - '>=1.0.1,<1.0.1h'
   cve: CVE-2014-8176
   description: |
     The dtls1_clear_queues function in ssl/d1_lib.c in OpenSSL before 0.9.8za, 1.0.0 before 1.0.0m, and 1.0.1 before 1.0.1h frees data structures without considering that application data can arrive between a ChangeCipherSpec message and a Finished message, which allows remote DTLS peers to cause a denial of service (memory corruption and application crash) or possibly have unspecified other impact via unexpected application data.
@@ -2673,7 +2727,10 @@ advisories:
   - http://rhn.redhat.com/errata/RHSA-2016-2957.html
   reported: 2015-06-12
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zd
+  - '>=1.0.0,<1.0.0p'
+  - '>=1.0.1,<1.0.1k'
   cve: CVE-2014-8275
   description: |
     OpenSSL before 0.9.8zd, 1.0.0 before 1.0.0p, and 1.0.1 before 1.0.1k does not enforce certain constraints on certificate data, which allows remote attackers to defeat a fingerprint-based certificate-blacklist protection mechanism by including crafted data within a certificate's unsigned portion, related to crypto/asn1/a_verify.c, crypto/dsa/dsa_asn1.c, crypto/ecdsa/ecs_vrf.c, and crypto/x509/x_all.c.
@@ -2723,7 +2780,10 @@ advisories:
   - https://support.citrix.com/article/CTX216642
   reported: 2015-01-09
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zd
+  - '>=1.0.0,<1.0.0p'
+  - '>=1.0.1,<1.0.1k'
   cve: CVE-2015-0204
   description: |
     The ssl3_get_key_exchange function in s3_clnt.c in OpenSSL before 0.9.8zd, 1.0.0 before 1.0.0p, and 1.0.1 before 1.0.1k allows remote SSL servers to conduct RSA-to-EXPORT_RSA downgrade attacks and facilitate brute-force decryption by offering a weak ephemeral RSA key in a noncompliant role, related to the "FREAK" issue. NOTE: the scope of this CVE is only client code based on OpenSSL, not EXPORT_RSA issues associated with servers or other TLS implementations.
@@ -2799,7 +2859,11 @@ advisories:
   - http://www.oracle.com/technetwork/security-advisory/cpujul2018-4258247.html
   reported: 2015-01-09
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zf
+  - '>=1.0.0,<1.0.0r'
+  - '>=1.0.1,<1.0.1m'
+  - '>=1.0.2,<1.0.2a'
   cve: CVE-2015-0286
   description: |
     The ASN1_TYPE_cmp function in crypto/asn1/a_type.c in OpenSSL before 0.9.8zf, 1.0.0 before 1.0.0r, 1.0.1 before 1.0.1m, and 1.0.2 before 1.0.2a does not properly perform boolean-type comparisons, which allows remote attackers to cause a denial of service (invalid read operation and application crash) via a crafted X.509 certificate to an endpoint that uses the certificate-verification feature.
@@ -2860,7 +2924,11 @@ advisories:
   - http://rhn.redhat.com/errata/RHSA-2016-2957.html
   reported: 2015-03-19
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zf
+  - '>=1.0.0,<1.0.0r'
+  - '>=1.0.1,<1.0.1m'
+  - '>=1.0.2,<1.0.2a'
   cve: CVE-2015-0287
   description: |
     The ASN1_item_ex_d2i function in crypto/asn1/tasn_dec.c in OpenSSL before 0.9.8zf, 1.0.0 before 1.0.0r, 1.0.1 before 1.0.1m, and 1.0.2 before 1.0.2a does not reinitialize CHOICE and ADB data structures, which might allow attackers to cause a denial of service (invalid write operation and memory corruption) by leveraging an application that relies on ASN.1 structure reuse.
@@ -2918,7 +2986,11 @@ advisories:
   - https://support.citrix.com/article/CTX216642
   reported: 2015-03-19
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zf
+  - '>=1.0.0,<1.0.0r'
+  - '>=1.0.1,<1.0.1m'
+  - '>=1.0.2,<1.0.2a'
   cve: CVE-2015-0288
   description: |
     The X509_to_X509_REQ function in crypto/x509/x509_req.c in OpenSSL before 0.9.8zf, 1.0.0 before 1.0.0r, 1.0.1 before 1.0.1m, and 1.0.2 before 1.0.2a might allow attackers to cause a denial of service (NULL pointer dereference and application crash) via an invalid certificate key.
@@ -2973,7 +3045,11 @@ advisories:
   - https://support.citrix.com/article/CTX216642
   reported: 2015-03-19
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zf
+  - '>=1.0.0,<1.0.0r'
+  - '>=1.0.1,<1.0.1m'
+  - '>=1.0.2,<1.0.2a'
   cve: CVE-2015-0289
   description: |
     The PKCS#7 implementation in OpenSSL before 0.9.8zf, 1.0.0 before 1.0.0r, 1.0.1 before 1.0.1m, and 1.0.2 before 1.0.2a does not properly handle a lack of outer ContentInfo, which allows attackers to cause a denial of service (NULL pointer dereference and application crash) by leveraging an application that processes arbitrary PKCS#7 data and providing malformed data with ASN.1 encoding, related to crypto/pkcs7/pk7_doit.c and crypto/pkcs7/pk7_lib.c.
@@ -3026,7 +3102,10 @@ advisories:
   - http://www.oracle.com/technetwork/security-advisory/cpuoct2017-3236626.html
   reported: 2015-03-19
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8za
+  - '>=1.0.0,<1.0.0m'
+  - '>=1.0.1,<1.0.1h'
   cve: CVE-2015-0292
   description: |
     Integer underflow in the EVP_DecodeUpdate function in crypto/evp/encode.c in the base64-decoding implementation in OpenSSL before 0.9.8za, 1.0.0 before 1.0.0m, and 1.0.1 before 1.0.1h allows remote attackers to cause a denial of service (memory corruption) or possibly have unspecified other impact via crafted base64 data that triggers a buffer overflow.
@@ -3069,7 +3148,11 @@ advisories:
   - https://support.citrix.com/article/CTX216642
   reported: 2015-03-19
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zf
+  - '>=1.0.0,<1.0.0r'
+  - '>=1.0.1,<1.0.1m'
+  - '>=1.0.2,<1.0.2a'
   cve: CVE-2015-0293
   description: |
     The SSLv2 implementation in OpenSSL before 0.9.8zf, 1.0.0 before 1.0.0r, 1.0.1 before 1.0.1m, and 1.0.2 before 1.0.2a allows remote attackers to cause a denial of service (s2_lib.c assertion failure and daemon exit) via a crafted CLIENT-MASTER-KEY message.
@@ -3132,7 +3215,11 @@ advisories:
   - http://www.oracle.com/technetwork/security-advisory/cpujan2018-3236628.html
   reported: 2015-03-19
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8s
+  - '>=1.0.0,<1.0.0e'
+  - '>=1.0.1,<1.0.1n'
+  - '>=1.0.2,<1.0.2b'
   cve: CVE-2015-1788
   description: |
     The BN_GF2m_mod_inv function in crypto/bn/bn_gf2m.c in OpenSSL before 0.9.8s, 1.0.0 before 1.0.0e, 1.0.1 before 1.0.1n, and 1.0.2 before 1.0.2b does not properly handle ECParameters structures in which the curve is over a malformed binary polynomial field, which allows remote attackers to cause a denial of service (infinite loop) via a session that uses an Elliptic Curve algorithm, as demonstrated by an attack against a server that supports client authentication.
@@ -3187,7 +3274,11 @@ advisories:
   - https://support.citrix.com/article/CTX216642
   reported: 2015-06-12
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zg
+  - '>=1.0.0,<1.0.0s'
+  - '>=1.0.1,<1.0.1n'
+  - '>=1.0.2,<1.0.2b'
   cve: CVE-2015-1789
   description: |
     The X509_cmp_time function in crypto/x509/x509_vfy.c in OpenSSL before 0.9.8zg, 1.0.0 before 1.0.0s, 1.0.1 before 1.0.1n, and 1.0.2 before 1.0.2b allows remote attackers to cause a denial of service (out-of-bounds read and application crash) via a crafted length field in ASN1_TIME data, as demonstrated by an attack against a server that supports client authentication with a custom verification callback.
@@ -3251,7 +3342,11 @@ advisories:
   - https://www.arista.com/en/support/advisories-notices/security-advisories/1144-security-advisory-11
   reported: 2015-06-12
   severity: high
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zg
+  - '>=1.0.0,<1.0.0s'
+  - '>=1.0.1,<1.0.1n'
+  - '>=1.0.2,<1.0.2b'
   cve: CVE-2015-1790
   description: |
     The PKCS7_dataDecodefunction in crypto/pkcs7/pk7_doit.c in OpenSSL before 0.9.8zg, 1.0.0 before 1.0.0s, 1.0.1 before 1.0.1n, and 1.0.2 before 1.0.2b allows remote attackers to cause a denial of service (NULL pointer dereference and application crash) via a PKCS#7 blob that uses ASN.1 encoding and lacks inner EncryptedContent data.
@@ -3313,7 +3408,11 @@ advisories:
   - https://www.arista.com/en/support/advisories-notices/security-advisories/1144-security-advisory-11
   reported: 2015-06-12
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zg
+  - '>=1.0.0,<1.0.0s'
+  - '>=1.0.1,<1.0.1n'
+  - '>=1.0.2,<1.0.2b'
   cve: CVE-2015-1791
   description: |
     Race condition in the ssl3_get_new_session_ticket function in ssl/s3_clnt.c in OpenSSL before 0.9.8zg, 1.0.0 before 1.0.0s, 1.0.1 before 1.0.1n, and 1.0.2 before 1.0.2b, when used for a multi-threaded client, allows remote attackers to cause a denial of service (double free and application crash) or possibly have unspecified other impact by providing a NewSessionTicket during an attempt to reuse a ticket that had been obtained earlier.
@@ -3372,7 +3471,11 @@ advisories:
   - https://www.arista.com/en/support/advisories-notices/security-advisories/1144-security-advisory-11
   reported: 2015-06-12
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zg
+  - '>=1.0.0,<1.0.0s'
+  - '>=1.0.1,<1.0.1n'
+  - '>=1.0.2,<1.0.2b'
   cve: CVE-2015-1792
   description: |
     The do_free_upto function in crypto/cms/cms_smime.c in OpenSSL before 0.9.8zg, 1.0.0 before 1.0.0s, 1.0.1 before 1.0.1n, and 1.0.2 before 1.0.2b allows remote attackers to cause a denial of service (infinite loop) via vectors that trigger a NULL value of a BIO data structure, as demonstrated by an unrecognized X.660 OID for a hash function.
@@ -3429,7 +3532,11 @@ advisories:
   - https://support.citrix.com/article/CTX216642
   reported: 2015-06-12
   severity: ~
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zh
+  - '>=1.0.0,<1.0.0t'
+  - '>=1.0.1,<1.0.1q'
+  - '>=1.0.2,<1.0.2e'
   cve: CVE-2015-3195
   description: |
     The ASN1_TFLG_COMBINE implementation in crypto/asn1/tasn_dec.c in OpenSSL before 0.9.8zh, 1.0.0 before 1.0.0t, 1.0.1 before 1.0.1q, and 1.0.2 before 1.0.2e mishandles errors caused by malformed X509_ATTRIBUTE data, which allows remote attackers to obtain sensitive information from process memory by triggering a decoding failure in a PKCS#7 or CMS application.
@@ -3485,7 +3592,11 @@ advisories:
   - http://www.oracle.com/technetwork/security-advisory/cpujan2018-3236628.html
   reported: 2015-12-06
   severity: medium
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zf
+  - '>=1.0.0,<1.0.0r'
+  - '>=1.0.1,<1.0.1m'
+  - '>=1.0.2,<1.0.2a'
   cve: CVE-2016-0703
   description: |
     The get_client_master_key function in s2_srvr.c in the SSLv2 implementation in OpenSSL before 0.9.8zf, 1.0.0 before 1.0.0r, 1.0.1 before 1.0.1m, and 1.0.2 before 1.0.2a accepts a nonzero CLIENT-MASTER-KEY CLEAR-KEY-LENGTH value for an arbitrary cipher, which allows man-in-the-middle attackers to determine the MASTER-KEY value and decrypt TLS ciphertext data by leveraging a Bleichenbacher RSA padding oracle, a related issue to CVE-2016-0800.
@@ -3525,7 +3636,11 @@ advisories:
   - https://www.arista.com/en/support/advisories-notices/security-advisories/1260-security-advisory-18
   reported: 2016-03-02
   severity: medium
-- affected_versions: ~
+- affected_versions:
+  - <0.9.8zf
+  - '>=1.0.0,<1.0.0r'
+  - '>=1.0.1,<1.0.1m'
+  - '>=1.0.2,<1.0.2a'
   cve: CVE-2016-0704
   description: |
     An oracle protection mechanism in the get_client_master_key function in s2_srvr.c in the SSLv2 implementation in OpenSSL before 0.9.8zf, 1.0.0 before 1.0.0r, 1.0.1 before 1.0.1m, and 1.0.2 before 1.0.2a overwrites incorrect MASTER-KEY bytes during use of export cipher suites, which makes it easier for remote attackers to decrypt TLS ciphertext data by leveraging a Bleichenbacher RSA padding oracle, a related issue to CVE-2016-0800.
@@ -3563,7 +3678,7 @@ advisories:
   - http://www.oracle.com/technetwork/security-advisory/cpujan2018-3236628.html
   reported: 2016-03-02
   severity: medium
-- affected_versions: ~
+- affected_versions: <1.1.0
   cve: CVE-2016-6302
   description: |
     The tls_decrypt_ticket function in ssl/t1_lib.c in OpenSSL before 1.1.0 does not consider the HMAC size during validation of the ticket length, which allows remote attackers to cause a denial of service via a ticket that is too short.
@@ -3599,7 +3714,7 @@ advisories:
   - https://access.redhat.com/errata/RHSA-2018:2185
   reported: 2016-09-16
   severity: high
-- affected_versions: ~
+- affected_versions: <1.1.0
   cve: CVE-2016-6303
   description: |
     Integer overflow in the MDC2_Update function in crypto/mdc2/mdc2dgst.c in OpenSSL before 1.1.0 allows remote attackers to cause a denial of service (out-of-bounds write and application crash) or possibly have unspecified other impact via unknown vectors.
@@ -3628,7 +3743,10 @@ advisories:
   - http://www.oracle.com/technetwork/security-advisory/cpuapr2018-3678067.html
   reported: 2016-09-16
   severity: critical
-- affected_versions: ~
+- affected_versions:
+  - <1.0.1u
+  - '>=1.0.2,<1.0.2i'
+  - '>=1.1.0,<1.1.0a'
   cve: CVE-2016-6304
   description: |
     Multiple memory leaks in t1_lib.c in OpenSSL before 1.0.1u, 1.0.2 before 1.0.2i, and 1.1.0 before 1.1.0a allow remote attackers to cause a denial of service (memory consumption) via large OCSP Status Request extensions.
@@ -3699,7 +3817,7 @@ advisories:
   - http://packetstormsecurity.com/files/139091/OpenSSL-x509-Parsing-Double-Free-Invalid-Free.html
   reported: 2016-09-26
   severity: high
-- affected_versions: ~
+- affected_versions: '>=1.1.0,<1.1.0a'
   cve: CVE-2016-6305
   description: |
     The ssl3_read_bytes function in record/rec_layer_s3.c in OpenSSL 1.1.0 before 1.1.0a allows remote attackers to cause a denial of service (infinite loop) by triggering a zero-length record in an SSL_peek call.
@@ -3726,7 +3844,9 @@ advisories:
   - http://www.oracle.com/technetwork/security-advisory/cpuapr2018-3678067.html
   reported: 2016-09-26
   severity: high
-- affected_versions: ~
+- affected_versions:
+  - <1.0.1u
+  - '>=1.0.2,<1.0.2i'
   cve: CVE-2016-6306
   description: |
     The certificate parser in OpenSSL before 1.0.1u and 1.0.2 before 1.0.2i might allow remote attackers to cause a denial of service (out-of-bounds read) via crafted certificate operations, related to s3_clnt.c and s3_srvr.c.
@@ -3791,7 +3911,14 @@ advisories:
   - http://lists.opensuse.org/opensuse-security-announce/2016-09/msg00022.html
   reported: 2016-09-26
   severity: medium
-- affected_versions: ~
+- affected_versions:
+  - '>=0.9.8,<1.0.0'
+  - '>=1.0.1,<1.0.2'
+  - '>=1.0.2,<=1.0.2h'
+  - ==1.1.0
+  comment: |
+    The description's 0.9.8 and 1.0.1 are read as whole branches, and
+    its 1.1.0 as the single release.
   cve: CVE-2016-8610
   description: |
     A denial of service flaw was found in OpenSSL 0.9.8, 1.0.1, 1.0.2 through 1.0.2h, and 1.1.0 in the way the TLS/SSL protocol defined processing of ALERT packets during a connection handshake. A remote attacker could use this flaw to make a TLS/SSL server consume an excessive amount of CPU and fail to accept connections from other clients.
@@ -3829,7 +3956,9 @@ advisories:
   - https://www.oracle.com/security-alerts/cpuoct2020.html
   reported: 2017-11-13
   severity: high
-- affected_versions: ~
+- affected_versions:
+  - <1.0.2m
+  - '>=1.1.0,<1.1.0g'
   cve: CVE-2017-3735
   description: |
     While parsing an IPAddressFamily extension in an X.509 certificate, it is possible to do a one-byte overread. This would result in an incorrect text display of the certificate. This bug has been present since 2006 and is present in all versions of OpenSSL before 1.0.2m and 1.1.0g.
