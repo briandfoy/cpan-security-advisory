@@ -1,6 +1,6 @@
 ---
 advisories:
-- affected_versions: ~
+- affected_versions: '>=1.2.0,<3.5.0'
   cve: CVE-2020-11022
   description: |
     In jQuery versions greater than or equal to 1.2 and before 3.5.0, passing HTML from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code. This problem is patched in jQuery 3.5.0.
@@ -51,7 +51,7 @@ advisories:
   - https://www.oracle.com/security-alerts/cpuapr2022.html
   reported: 2020-04-29
   severity: medium
-- affected_versions: ~
+- affected_versions: '>=1.0.3,<3.5.0'
   cve: CVE-2020-11023
   description: |
     In jQuery versions greater than or equal to 1.0.3 and before 3.5.0, passing HTML containing <option> elements from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code. This problem is patched in jQuery 3.5.0.
@@ -124,7 +124,7 @@ advisories:
   - https://www.oracle.com/security-alerts/cpuapr2022.html
   reported: 2020-04-29
   severity: medium
-- affected_versions: ~
+- affected_versions: <3.4.0
   cve: CVE-2019-11358
   description: |
     jQuery before 3.4.0, as used in Drupal, Backdrop CMS, and other products, mishandles jQuery.extend(true, {}, ...) because of Object.prototype pollution. If an unsanitized source object contained an enumerable __proto__ property, it could extend the native Object.prototype.
@@ -205,7 +205,7 @@ advisories:
   - https://www.oracle.com/security-alerts/cpujan2022.html
   reported: 2019-04-20
   severity: medium
-- affected_versions: ~
+- affected_versions: <3.0.0
   cve: CVE-2015-9251
   description: |
     jQuery before 3.0.0 is vulnerable to Cross-site Scripting (XSS) attacks when a cross-domain Ajax request is performed without the dataType option, causing text/javascript responses to be executed.
@@ -253,7 +253,7 @@ advisories:
   - https://security.netapp.com/advisory/ntap-20210108-0004/
   reported: 2018-01-18
   severity: medium
-- affected_versions: ~
+- affected_versions: <1.6.3
   cve: CVE-2011-4969
   description: |
     Cross-site scripting (XSS) vulnerability in jQuery before 1.6.3, when using location.hash to select elements, allows remote attackers to inject arbitrary web script or HTML via a crafted tag.
@@ -277,7 +277,7 @@ advisories:
   - https://lists.apache.org/thread.html/ff8dcfe29377088ab655fda9d585dccd5b1f07fabd94ae84fd60a7f8@%3Ccommits.pulsar.apache.org%3E
   reported: 2013-03-08
   severity: ~
-- affected_versions: ~
+- affected_versions: <1.9.0
   cve: CVE-2012-6708
   description: |
     jQuery before 1.9.0 is vulnerable to Cross-site Scripting (XSS) attacks. The jQuery(strInput) function does not differentiate selectors from HTML in a reliable fashion. In vulnerable versions, jQuery determined whether the input was HTML by looking for the '<' character anywhere in the string, giving attackers more flexibility when attempting to construct a malicious payload. In fixed versions, jQuery only deems the input to be HTML if it explicitly starts with the '<' character, limiting exploitability only to attackers who can control the beginning of a string, which is far less common.
@@ -298,7 +298,7 @@ advisories:
   - http://packetstormsecurity.com/files/161972/Linksys-EA7500-2.0.8.194281-Cross-Site-Scripting.html
   reported: 2018-01-18
   severity: medium
-- affected_versions: ~
+- affected_versions: <1.9.0
   cve: CVE-2020-7656
   description: |
     jquery prior to 1.9.0 allows Cross-site Scripting attacks via the load method. The load method fails to recognize and remove "<script>" HTML tags that contain a whitespace character, i.e: "</script >", which results in the enclosed script logic to be executed.
@@ -311,7 +311,8 @@ advisories:
   - https://security.netapp.com/advisory/ntap-20200528-0001/
   reported: 2020-05-19
   severity: medium
-- affected_versions: ~
+- affected_versions: '<0'
+  comment: Rejected as a duplicate of CVE-2019-11358
   cve: CVE-2019-5428
   description: |
     Prototype Pollution is a vulnerability affecting JavaScript. Prototype Pollution refers to the ability to inject properties into existing JavaScript language construct prototypes, such as objects. JavaScript allows all Object attributes to be altered, including their magical attributes such as _proto_, constructor and prototype. An attacker manipulates these attributes to overwrite, or pollute, a JavaScript application object prototype of the base object by injecting other values. Properties on the Object.prototype are then inherited by all the JavaScript objects through the prototype chain. When that happens, this leads to either denial of service by triggering JavaScript exceptions, or it tampers with the application source code to force the code path that the attacker injects, thereby leading to remote code execution.
@@ -322,7 +323,7 @@ advisories:
   - https://security.snyk.io/vuln/SNYK-JS-JQUERY-174006
   reported: ~
   severity: ~
-- affected_versions: ~
+- affected_versions: ==1.4.2
   cve: CVE-2014-6071
   description: |
     jQuery 1.4.2 allows remote attackers to conduct cross-site scripting (XSS) attacks via vectors related to use of the text method inside after.
@@ -421,11 +422,12 @@ perl_distributions:
     perl_module_versions: '>=0.1020,<=0.207'
   - distributed_library_version: 2.1.0
     perl_module_versions: '>=0.208,<=0.312'
-  - distributed_library_version: '1.02'
+  - distributed_library_version: ~
+    does_not_distribute: true
     perl_module_versions: ==1.02
   comment: |
     Yote stopped distributing web stuff
-  last_versiolast_checked_versionn_checked: '2.01'
+  last_checked_version: '2.01'
   name: Yote
 - affected:
   - distributed_library_version: 1.11.0
