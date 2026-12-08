@@ -194,12 +194,14 @@ CVE-2018-20911    cPanel before 70.0.23 allows code execution becaus
 CVE-2018-3906     Samsung SmartThings Hub video-core buffer overflow; not in SQLite
 CVE-2019-20327    Insecure permissions in cwrapper_perl
 CVE-2019-25256    VideoFlow Digital Video Protection DVP 2.10 contains an authenticated direc
+CVE-2019-9423     OpenCV out of bounds write in Android 10; not in libpng
 CVE-2020-24045    A sandbox escape issue was discovered in TitanHQ S
 CVE-2020-26574    ** UNSUPPORTED WHEN ASSIGNED ** Leostream Connecti
 CVE-2020-36163    An issue was discovered in Veritas NetBackup and O
 CVE-2021-38587    cPanel before 96.0.13, scripts/fix-cpanel-perl
 CVE-2021-38588    cPanel before 96.0.13, fix_cpanel_perl lacks ve
 CVE-2021-38589    cPanel before 96.0.13, scripts/fix-cpanel-perl
+CVE-2021-39515    thorfdbg/libjpeg (JPEG XT reference code); not IJG libjpeg
 CVE-2021-41550    Leostream Connection Broker 9.0.40.17 allows admin
 CVE-2022-30688    needrestart 0.8 through 3.5 before 3.6 is prone to local privilege escalation.
 CVE-2022-33941    PowerCMS XMLRPC API provided by Alfasado Inc. contains a command injection vulnerability.

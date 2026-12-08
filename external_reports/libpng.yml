@@ -241,24 +241,6 @@ advisories:
   - https://security.netapp.com/advisory/ntap-20220506-0003/
   reported: 2019-07-10
   severity: critical
-- affected_versions: ~
-  comment: |
-    This appears to be an issue with opencv, not libpng
-  cve: CVE-2019-9423
-  description: |
-    In opencv calls that use libpng, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege with no additional execution privileges required. User interaction is not required for exploitation. Product: AndroidVersions: Android-10Android ID: A-110986616
-  fixed_versions: ~
-  github_security_advisory:
-  - GHSA-8849-5h85-98qw
-  ignore: true
-  references:
-  - https://source.android.com/security/bulletin/android-10
-  - http://www.openwall.com/lists/oss-security/2019/10/25/17
-  - http://www.openwall.com/lists/oss-security/2019/10/27/1
-  - http://www.openwall.com/lists/oss-security/2019/11/07/1
-  - http://www.openwall.com/lists/oss-security/2020/12/05/1
-  reported: 2019-09-27
-  severity: high
 - affected_versions: '>=1.6.0,<1.6.37'
   cve: CVE-2019-7317
   description: |

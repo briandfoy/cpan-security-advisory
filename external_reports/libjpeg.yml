@@ -73,17 +73,6 @@ advisories:
   - https://github.com/thorfdbg/libjpeg/issues/36
   reported: 2021-09-20
   severity: medium
-- affected_versions: ~
-  cve: CVE-2021-39515
-  description: |
-    An issue was discovered in libjpeg through 2020021. A NULL pointer dereference exists in the function SampleInterleavedLSScan::ParseMCU() located in sampleinterleavedlsscan.cpp. It allows an attacker to cause Denial of Service.
-  fixed_versions: ~
-  github_security_advisory:
-  - GHSA-rwfg-c7rv-75g7
-  references:
-  - https://github.com/thorfdbg/libjpeg/issues/37
-  reported: 2021-09-20
-  severity: medium
 - affected_versions: <=2020021
   cve: CVE-2021-39516
   description: |
