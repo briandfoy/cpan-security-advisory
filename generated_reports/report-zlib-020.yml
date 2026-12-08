@@ -174,8 +174,8 @@ cpansa_version: 2
 distribution: Compress-Raw-Zlib
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:40:06 2026
+  date: Mon Dec  7 21:33:42 2026
   from: external_reports/zlib.yml
-last_checked: 1796683206
+last_checked: 1796697222
 latest_version: 2.226
 repo: git://github.com/pmqs/Compress-Raw-Zlib.git

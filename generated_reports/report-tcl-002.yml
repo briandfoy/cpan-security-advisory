@@ -227,8 +227,8 @@ cpansa_version: 2
 distribution: Tk
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:40:02 2026
+  date: Mon Dec  7 21:33:38 2026
   from: external_reports/tcl.yml
-last_checked: 1796683202
+last_checked: 1796697218
 latest_version: 804.036
 repo: http://github.com/eserte/perl-tk

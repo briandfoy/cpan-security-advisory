@@ -105,8 +105,8 @@ cpansa_version: 2
 distribution: HarfBuzz-Shaper
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:38:45 2026
+  date: Mon Dec  7 21:32:15 2026
   from: external_reports/harfbuzz.yml
-last_checked: 1796683125
+last_checked: 1796697135
 latest_version: 0.033
 repo: https://github.com/sciurius/perl-HarfBuzz-Shaper.git

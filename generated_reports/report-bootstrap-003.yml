@@ -144,8 +144,8 @@ cpansa_version: 2
 distribution: WWW-UsePerl-Server
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 19:22:46 2026
+  date: Mon Dec  7 21:32:10 2026
   from: external_reports/bootstrap.yml
-last_checked: 1796689366
+last_checked: 1796697130
 latest_version: 0.36
 repo: ~

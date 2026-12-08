@@ -37,8 +37,8 @@ cpansa_version: 2
 distribution: Redis-Fast
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 18:04:09 2026
+  date: Mon Dec  7 21:32:18 2026
   from: external_reports/hiredis.yml
-last_checked: 1796684649
+last_checked: 1796697138
 latest_version: 0.41
 repo: https://github.com/shogo82148/Redis-Fast.git

@@ -198,8 +198,8 @@ cpansa_version: 2
 distribution: Alien-GCrypt
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:39:35 2026
+  date: Mon Dec  7 21:33:14 2026
   from: external_reports/libgcrypt.yml
-last_checked: 1796683175
+last_checked: 1796697194
 latest_version: 1.6.5.0
 repo: git://github.com/ajgb/alien-gcrypt.git

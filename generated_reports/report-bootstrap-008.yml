@@ -144,8 +144,8 @@ cpansa_version: 2
 distribution: Kossy
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 19:22:47 2026
+  date: Mon Dec  7 21:32:10 2026
   from: external_reports/bootstrap.yml
-last_checked: 1796689367
+last_checked: 1796697130
 latest_version: 0.63
 repo: https://github.com/kazeburo/Kossy.git

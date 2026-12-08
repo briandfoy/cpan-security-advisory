@@ -121,8 +121,8 @@ cpansa_version: 2
 distribution: Nginx-Perl
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:39:43 2026
+  date: Mon Dec  7 21:33:21 2026
   from: external_reports/nginx.yml
-last_checked: 1796683183
+last_checked: 1796697201
 latest_version: v1.8.1.10
 repo: ~

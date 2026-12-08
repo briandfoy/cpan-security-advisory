@@ -78,8 +78,8 @@ cpansa_version: 2
 distribution: BSON-XS
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 20:55:21 2026
+  date: Mon Dec  7 21:33:13 2026
   from: external_reports/libbson.yml
-last_checked: 1796694921
+last_checked: 1796697193
 latest_version: v0.8.4
 repo: https://github.com/mongodb-labs/mongo-perl-bson-xs.git

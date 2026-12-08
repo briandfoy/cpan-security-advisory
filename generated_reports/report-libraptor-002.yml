@@ -47,8 +47,8 @@ cpansa_version: 2
 distribution: Redland
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:39:40 2026
+  date: Mon Dec  7 21:33:18 2026
   from: external_reports/libraptor.yml
-last_checked: 1796683180
+last_checked: 1796697198
 latest_version: v1.0.5.4
 repo: ~

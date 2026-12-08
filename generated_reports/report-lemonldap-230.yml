@@ -36,8 +36,8 @@ cpansa_version: 2
 distribution: Lemonldap-NG-Manager
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 17:39:23 2026
+  date: Mon Dec  7 21:33:01 2026
   from: external_reports/lemonldap.yml
-last_checked: 1796683163
+last_checked: 1796697181
 latest_version: v2.23.4
 repo: ~

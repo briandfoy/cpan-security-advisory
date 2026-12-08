@@ -37,8 +37,8 @@ cpansa_version: 2
 distribution: Redis-hiredis
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 18:04:08 2026
+  date: Mon Dec  7 21:32:17 2026
   from: external_reports/hiredis.yml
-last_checked: 1796684648
+last_checked: 1796697137
 latest_version: v0.11.0
 repo: ~
