@@ -1,5 +1,5 @@
-# created by util/generate at Tue Dec  8 02:35:22 2026
-# https://github.com/briandfoy/cpan-security-advisory.git e4501cc87f3ba7767f0233626a582624688e1bb8
+# created by util/generate at Tue Dec  8 02:59:31 2026
+# https://github.com/briandfoy/cpan-security-advisory.git 925701dee406a019d7d77c51d15fb8f421e286f5
 
 =encoding utf8
 
@@ -82,7 +82,7 @@ package CPANSA::DB;
 use strict;
 use warnings;
 
-our $VERSION = '20261207.004';
+our $VERSION = '20261207.005';
 
 sub db {
 	{
@@ -23714,7 +23714,7 @@ sub db {
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038",
+          "perl_release" => "5.038000",
           "version" => "2.204_001"
         }
       ]
@@ -26201,7 +26201,7 @@ sub db {
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038",
+          "perl_release" => "5.038000",
           "version" => "2.204_001"
         }
       ]
@@ -81637,7 +81637,7 @@ sub db {
         {
           "date" => "2007-12-18T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.010000",
+          "perl_release" => "5.01",
           "version" => "2.121_14"
         },
         {
@@ -81769,7 +81769,7 @@ sub db {
         {
           "date" => "2015-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.02101",
+          "perl_release" => "5.021010",
           "version" => "2.158"
         },
         {
@@ -81859,7 +81859,7 @@ sub db {
         {
           "date" => "2021-05-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.034",
+          "perl_release" => "5.034000",
           "version" => "2.179"
         },
         {
@@ -81889,7 +81889,7 @@ sub db {
         {
           "date" => "2023-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.03701",
+          "perl_release" => "5.037010",
           "version" => "2.188"
         },
         {
@@ -84811,7 +84811,7 @@ sub db {
         {
           "date" => "2003-10-27T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.009",
+          "perl_release" => "5.009000",
           "version" => "2.008"
         },
         {
@@ -85716,7 +85716,7 @@ sub db {
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038",
+          "perl_release" => "5.038000",
           "version" => "2.58_01"
         }
       ]
@@ -91355,7 +91355,7 @@ sub db {
         {
           "date" => "2015-06-01T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.022000",
+          "perl_release" => "5.022",
           "version" => "7.04_01"
         },
         {
@@ -91832,7 +91832,7 @@ sub db {
         {
           "date" => "2007-12-18T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.010000",
+          "perl_release" => "5.01",
           "version" => "2.18_02"
         },
         {
@@ -91856,7 +91856,7 @@ sub db {
         {
           "date" => "2011-05-14T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.014000",
+          "perl_release" => "5.014",
           "version" => "2.2210"
         },
         {
@@ -91880,7 +91880,7 @@ sub db {
         {
           "date" => "2012-05-26T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.017",
+          "perl_release" => "5.017000",
           "version" => "3.17"
         },
         {
@@ -91994,7 +91994,7 @@ sub db {
         {
           "date" => "2022-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.035010",
+          "perl_release" => "5.03501",
           "version" => "3.45"
         },
         {
@@ -108603,7 +108603,7 @@ sub db {
         {
           "date" => "2007-12-18T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.010000",
+          "perl_release" => "5.01",
           "version" => "0.40_1"
         },
         {
@@ -170631,7 +170631,7 @@ sub db {
         {
           "date" => "2009-10-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.011000",
+          "perl_release" => "5.011",
           "version" => "3.3002"
         },
         {
@@ -170655,7 +170655,7 @@ sub db {
         {
           "date" => "2011-02-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.013010",
+          "perl_release" => "5.01301",
           "version" => "3.37"
         },
         {
@@ -170733,7 +170733,7 @@ sub db {
         {
           "date" => "2015-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.02101",
+          "perl_release" => "5.021010",
           "version" => "3.55"
         },
         {
@@ -170865,7 +170865,7 @@ sub db {
         {
           "date" => "2022-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.035010",
+          "perl_release" => "5.03501",
           "version" => "3.84"
         },
         {
@@ -170889,7 +170889,7 @@ sub db {
         {
           "date" => "2023-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.03701",
+          "perl_release" => "5.037010",
           "version" => "3.89"
         },
         {
@@ -185420,7 +185420,7 @@ sub db {
         {
           "date" => "2012-05-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.016000",
+          "perl_release" => "5.016",
           "version" => "2.31_01"
         },
         {
@@ -188794,7 +188794,7 @@ sub db {
         {
           "date" => "2007-12-18T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.010000",
+          "perl_release" => "5.01",
           "version" => "1.80"
         },
         {
@@ -188806,7 +188806,7 @@ sub db {
         {
           "date" => "2009-10-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.011000",
+          "perl_release" => "5.011",
           "version" => "1.84"
         },
         {
@@ -188872,7 +188872,7 @@ sub db {
         {
           "date" => "2011-02-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.013010",
+          "perl_release" => "5.01301",
           "version" => "1.94"
         },
         {
@@ -192007,13 +192007,13 @@ sub db {
         {
           "date" => "2023-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.03701",
+          "perl_release" => "5.037010",
           "version" => "3.31"
         },
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038",
+          "perl_release" => "5.038000",
           "version" => "3.32"
         },
         {
@@ -226582,7 +226582,7 @@ sub db {
         {
           "date" => "2007-12-18T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.010000",
+          "perl_release" => "5.01",
           "version" => "2.16"
         },
         {
@@ -226624,7 +226624,7 @@ sub db {
         {
           "date" => "2024-04-27T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.039010",
+          "perl_release" => "5.03901",
           "version" => "5.01_01"
         },
         {
@@ -226663,9 +226663,9 @@ sub db {
     }
   },
   "meta" => {
-    "commit" => "e4501cc87f3ba7767f0233626a582624688e1bb8",
-    "date" => "Tue Dec  8 02:35:20 2026",
-    "epoch" => 1796697320,
+    "commit" => "925701dee406a019d7d77c51d15fb8f421e286f5",
+    "date" => "Tue Dec  8 02:59:30 2026",
+    "epoch" => 1796698770,
     "generator" => "util/generate",
     "repo" => "https://github.com/briandfoy/cpan-security-advisory.git"
   },
