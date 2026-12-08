@@ -106,7 +106,12 @@ advisories:
   - https://github.com/libgit2/libgit2/commit/928429c5c96a701bcbcafacb2421a82602b36915
   reported: 2020-02-12
   severity: critical
-- affected_versions: ~
+- affected_versions:
+  - <0.21.5
+  - '>=0.22.0,<0.22.1'
+  comment: |
+    The announcement names no versions. libgit2 released the fix as
+    0.21.5 and 0.22.1 on the same day.
   cve: X-libgit2-2015-0001
   description: |
     On the heels of CVE 2014-9390, we are announcing another round of security updates to libgit2. Similar to the prior vulnerability, an attacker can construct a git commit that, when checked out, may cause files to be written to your .git directory which may lead to arbitrary code execution.
@@ -115,6 +120,8 @@ advisories:
   - ~
   references:
   - https://www.edwardthomson.com/blog/another-libgit2-security-update.html
+  - https://github.com/libgit2/libgit2/releases/tag/v0.21.5
+  - https://github.com/libgit2/libgit2/releases/tag/v0.22.1
   reported: 2015-01-20
   severity: critical
 - affected_versions:

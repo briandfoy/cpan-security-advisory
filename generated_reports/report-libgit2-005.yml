@@ -243,14 +243,16 @@ advisories:
     id: CPANSA-Git-Raw-X-libgit2-2015-0001-libgit2
     references:
       - https://www.edwardthomson.com/blog/another-libgit2-security-update.html
+      - https://github.com/libgit2/libgit2/releases/tag/v0.21.5
+      - https://github.com/libgit2/libgit2/releases/tag/v0.22.1
     reported: 2015-01-20
     severity: critical
 cpansa_version: 2
 distribution: Git-Raw
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 18:42:04 2026
+  date: Mon Dec  7 20:36:50 2026
   from: external_reports/libgit2.yml
-last_checked: 1796686924
+last_checked: 1796693810
 latest_version: 0.90
 repo: git://github.com/jacquesg/p5-Git-Raw.git

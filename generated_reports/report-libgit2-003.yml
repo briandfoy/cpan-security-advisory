@@ -3,6 +3,21 @@ advisories:
   - affected_versions:
       - '>=0.29,<=0.40'
     cves:
+      - X-libgit2-2015-0001
+    description: "On the heels of CVE 2014-9390, we are announcing another round of security updates to libgit2. Similar to the prior vulnerability, an attacker can construct a git commit that, when checked out, may cause files to be written to your .git directory which may lead to arbitrary code execution.\n"
+    fixed_versions: []
+    github_security_advisory:
+      - ~
+    id: CPANSA-Git-Raw-X-libgit2-2015-0001-libgit2
+    references:
+      - https://www.edwardthomson.com/blog/another-libgit2-security-update.html
+      - https://github.com/libgit2/libgit2/releases/tag/v0.21.5
+      - https://github.com/libgit2/libgit2/releases/tag/v0.22.1
+    reported: 2015-01-20
+    severity: critical
+  - affected_versions:
+      - '>=0.29,<=0.40'
+    cves:
       - CVE-2016-8568
     description: "The git_commit_message function in oid.c in libgit2 before 0.24.3 allows remote attackers to cause a denial of service (out-of-bounds read) via a cat-file command with a crafted object file.\n"
     fixed_versions: []
@@ -253,25 +268,12 @@ advisories:
       - https://github.com/libgit2/libgit2/commit/928429c5c96a701bcbcafacb2421a82602b36915
     reported: 2020-02-12
     severity: critical
-  - affected_versions:
-      - '>=0.29,<=0.40'
-    cves:
-      - X-libgit2-2015-0001
-    description: "On the heels of CVE 2014-9390, we are announcing another round of security updates to libgit2. Similar to the prior vulnerability, an attacker can construct a git commit that, when checked out, may cause files to be written to your .git directory which may lead to arbitrary code execution.\n"
-    fixed_versions: []
-    github_security_advisory:
-      - ~
-    id: CPANSA-Git-Raw-X-libgit2-2015-0001-libgit2
-    references:
-      - https://www.edwardthomson.com/blog/another-libgit2-security-update.html
-    reported: 2015-01-20
-    severity: critical
 cpansa_version: 2
 distribution: Git-Raw
 generated:
   by: util/invert-third-party.pl
-  date: Mon Dec  7 18:42:03 2026
+  date: Mon Dec  7 20:36:50 2026
   from: external_reports/libgit2.yml
-last_checked: 1796686923
+last_checked: 1796693810
 latest_version: 0.90
 repo: git://github.com/jacquesg/p5-Git-Raw.git
