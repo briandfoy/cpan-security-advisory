@@ -159,11 +159,16 @@ To test the YAML files, run the the author tests:
 
 	$ prove -Ilib xt
 
-The tests use `yamllint` if it is available. You can do this yourself
-to ensure it doesn't warn about anything. We accept the default settings
-and fix anything so `yamllint` is content:
+The tests use [ryl](https://github.com/owenlamont/ryl) if it is
+available. You can do this yourself to ensure it doesn't complain
+about anything. Use the project's settings in `xt/yamllint.config`
+and fix anything so `ryl` is content:
 
-	$ yamllint cpansa/*.yml
+	$ ryl check -c xt/yamllint.config cpansa
+
+Any YAML linter is fine, such as `yamllint`, which reads the same
+config. `ryl` is stricter than `yamllint`, though, so a file that
+passes `yamllint` might still fail `ryl` and the tests.
 
 The [yq](https://github.com/mikefarah/yq) program is a command-line
 YAML processor that will complain if there's an error:
