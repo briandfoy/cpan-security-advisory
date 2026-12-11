@@ -63,6 +63,26 @@ jobs:
             - name: 'ryl on cpansa and external_reports'
               run: |
                 ryl check --no-cache -f github -c xt/yamllint.config cpansa external_reports
+            - name: 'yamllint on cpansa'
+              if: always()
+              uses: karancode/yamllint-github-action@master
+              with:
+                  yamllint_file_or_dir: 'cpansa'
+                  yamllint_strict: false
+                  yamllint_comment: true
+                  yamllint_config_filepath: xt/yamllint.config
+              env:
+                  YAMLLINT_CONFIG_FILE: xt/yamllint.config
+            - name: 'yamllint on external_reports'
+              if: always()
+              uses: karancode/yamllint-github-action@master
+              with:
+                  yamllint_file_or_dir: 'external_reports'
+                  yamllint_strict: false
+                  yamllint_comment: true
+                  yamllint_config_filepath: xt/yamllint.config
+              env:
+                  YAMLLINT_CONFIG_FILE: xt/yamllint.config
     lint:
         env:
             GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
