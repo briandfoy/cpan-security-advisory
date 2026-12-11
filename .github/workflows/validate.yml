@@ -31,26 +31,38 @@ permissions: {}
 jobs:
     yaml:
         runs-on: ubuntu-latest
+        env:
+            # https://github.com/owenlamont/ryl/releases
+            # RYL_SHA256 is the asset's line in the release's SHA256SUMS
+            RYL_VERSION: '0.30.0'
+            RYL_SHA256: '37ee3c236005117886949cb413b467a9f4ec06072e2233a1727222b06e54ea3e'
+            RYL_ASSET: 'ryl-x86_64-unknown-linux-gnu.tar.gz'
+            RYL_DIR: '/home/runner/.cache/ryl-bin'
         steps:
             - uses: actions/checkout@v5
-            - name: 'yamllint on cpansa'
-              uses: karancode/yamllint-github-action@master
+            - name: 'Restore ryl from cache'
+              id: ryl-cache
+              uses: actions/cache@v4
               with:
-                  yamllint_file_or_dir: 'cpansa'
-                  yamllint_strict: false
-                  yamllint_comment: true
-                  yamllint_config_filepath: xt/yamllint.config
-              env:
-                  YAMLLINT_CONFIG_FILE: xt/yamllint.config
-            - name: 'yamllint on external_reports'
-              uses: karancode/yamllint-github-action@master
-              with:
-                  yamllint_file_or_dir: 'external_reports'
-                  yamllint_strict: false
-                  yamllint_comment: true
-                  yamllint_config_filepath: xt/yamllint.config
-              env:
-                  YAMLLINT_CONFIG_FILE: xt/yamllint.config
+                  path: ${{ env.RYL_DIR }}
+                  key: ryl-${{ runner.os }}-${{ runner.arch }}-${{ env.RYL_VERSION }}-${{ env.RYL_SHA256 }}
+            - name: 'Download ryl'
+              if: steps.ryl-cache.outputs.cache-hit != 'true'
+              run: |
+                mkdir -p "$RYL_DIR"
+                curl -sSfL -o "$RYL_DIR/$RYL_ASSET" \
+                  "https://github.com/owenlamont/ryl/releases/download/v${RYL_VERSION}/${RYL_ASSET}"
+                echo "${RYL_SHA256}  ${RYL_DIR}/${RYL_ASSET}" | sha256sum -c -
+                tar -xzf "$RYL_DIR/$RYL_ASSET" -C "$RYL_DIR" ryl
+            - name: 'Verify ryl'
+              run: |
+                echo "${RYL_SHA256}  ${RYL_DIR}/${RYL_ASSET}" | sha256sum -c -
+                tar -xzOf "$RYL_DIR/$RYL_ASSET" ryl | cmp - "$RYL_DIR/ryl"
+                "$RYL_DIR/ryl" --version | grep -Fx "ryl ${RYL_VERSION}"
+                echo "$RYL_DIR" >> "$GITHUB_PATH"
+            - name: 'ryl on cpansa and external_reports'
+              run: |
+                ryl check --no-cache -f github -c xt/yamllint.config cpansa external_reports
     lint:
         env:
             GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
