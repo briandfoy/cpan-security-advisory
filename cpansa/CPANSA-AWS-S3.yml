@@ -65,6 +65,27 @@ advisories:
   - https://metacpan.org/release/LEEJO/AWS-S3-3.00/changes
   reported: 2026-12-08
   severity: ''
+- affected_versions:
+  - <3.00
+  cves:
+  - CVE-2026-144517
+  description: |-
+    AWS::S3 versions before 3.00 for Perl send requests and presigned URLs over plain HTTP by default.
+
+    AWS::S3 is a lightweight interface to Amazon S3.
+
+    The secure attribute defaults to false, and every request URL and presigned URL takes its scheme from it. A client constructed as the documentation shows, without secure, uses http for everything.
+
+    An attacker on the network path can read and modify object contents and listings, and capture the session token, signed requests and presigned URLs.
+  fixed_versions:
+  - '>=3.00'
+  github_security_advisory:
+  - GHSA-r65v-x287-3rg5
+  id: CPANSA-AWS-S3-2026-144517
+  references:
+  - https://metacpan.org/release/LEEJO/AWS-S3-3.00/changes
+  reported: 2026-12-08
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: AWS-S3
