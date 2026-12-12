@@ -1,0 +1,29 @@
+---
+advisories:
+- affected_versions:
+  - <3.01
+  cves:
+  - CVE-2026-144514
+  description: |-
+    AWS::S3 versions before 3.01 for Perl loop forever listing a bucket that holds a key of "0", as FileIterator drops a marker that is false in Perl.
+
+    AWS::S3 is a lightweight interface to Amazon S3.
+
+    FileIterator continues a listing from the last key of the previous page, but sends that key as the marker only when it is true in Perl. When a page ends with the key "0", the next request carries no marker and S3 returns the first page again, so the iteration restarts without end and never reaches the keys after "0".
+
+    An attacker who can choose object names in a bucket can make every full listing of it run forever, issuing one ListObjects request per page.
+  fixed_versions:
+  - '>=3.01'
+  github_security_advisory:
+  - GHSA-xpf5-wm38-gffj
+  id: CPANSA-AWS-S3-2026-144514
+  references:
+  - https://metacpan.org/release/LEEJO/AWS-S3-3.01/changes
+  reported: 2026-12-08
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: AWS-S3
+last_checked: 1797098898
+latest_version: '3.01'
+metacpan: https://metacpan.org/pod/AWS::S3
