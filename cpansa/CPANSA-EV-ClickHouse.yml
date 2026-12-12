@@ -1,0 +1,31 @@
+---
+advisories:
+- affected_versions:
+  - <0.09
+  cves:
+  - CVE-2026-123771
+  description: |-
+    EV::ClickHouse versions before 0.09 for Perl allow a ClickHouse server to block the event loop via the timezone of a DateTime column type.
+
+    EV::ClickHouse is an asynchronous ClickHouse client for the EV event loop.
+
+    Over the native protocol, the client copies the timezone named in a server-sent DateTime or DateTime64 column type into the TZ environment variable without validation and calls tzset. glibc treats a TZ value starting with / or : as a file path and opens it, so a value naming a FIFO or a device that never returns data hangs the process inside tzset. SELECT results reach this when decode_datetime is enabled. From 0.07, a native INSERT also reaches it, as the encoders take column types from the server.
+
+    A malicious server, or an attacker on the path of a connection without TLS, can stop every connection and timer in the process.
+  fixed_versions:
+  - '>=0.09'
+  github_security_advisory:
+  - GHSA-7628-jhq5-fwvp
+  id: CPANSA-EV-ClickHouse-2026-123771
+  references:
+  - https://github.com/vividsnow/perl5-ev-clickhouse/commit/7cee9e690ec6ef15ec5857941fa642ead7079440.patch
+  - https://man7.org/linux/man-pages/man3/tzset.3.html
+  - http://www.openwall.com/lists/oss-security/2026/12/08/9
+  reported: 2026-12-08
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: EV-ClickHouse
+last_checked: 1797098807
+latest_version: '0.10'
+metacpan: https://metacpan.org/pod/EV::ClickHouse
