@@ -40,6 +40,25 @@ advisories:
   - https://metacpan.org/release/NERDVANA/CPAN-InGit-0.011/changes
   reported: 2026-12-08
   severity: ''
+- affected_versions:
+  - '>=0.006,<0.011'
+  cves:
+  - CVE-2026-144508
+  description: |-
+    CPAN::InGit::Server versions from 0.006 before 0.011 for Perl allow unauthenticated clients to exhaust memory via letter-case variants of a commit id in the tree cache.
+
+    CPAN::InGit::Server is a Mojolicious controller that serves CPAN trees from a git repository.
+
+    The server caches one tree with its parsed package index per URL. A ~commit URL matches the commit id in any letter case, and the cache is keyed by the URL text, so each casing of one id adds an entry. The cache was meant to be a 20-entry LRU, but the check for Tree::RB::XS always fails, so no entry is ever evicted.
+  fixed_versions:
+  - '>=0.011'
+  github_security_advisory:
+  - GHSA-mfpf-5vr3-hv5r
+  id: CPANSA-CPAN-InGit-2026-144508
+  references:
+  - https://metacpan.org/release/NERDVANA/CPAN-InGit-0.011/changes
+  reported: 2026-12-08
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: CPAN-InGit
