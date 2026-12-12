@@ -1,0 +1,29 @@
+---
+advisories:
+- affected_versions:
+  - <0.002
+  cves:
+  - CVE-2026-145688
+  description: |-
+    Mojo::OAuth2::Tokens versions before 0.002 for Perl send the bearer access token to HTTP proxies in the CONNECT request of the user agent from ua.
+
+    Mojo::OAuth2::Tokens represents an OAuth2 token response.
+
+    The user agent returned by ua adds the Authorization header to every request whose origin matches a configured origin. Mojo::UserAgent builds the CONNECT request for an https:// request through an HTTP proxy from the target URL, so that request matches too, and the token reaches the proxy before TLS is set up.
+
+    A proxy operator, or anyone who can read the connection to the proxy, gets the access token and can call the API as the user until it expires.
+  fixed_versions:
+  - '>=0.002'
+  github_security_advisory:
+  - GHSA-6hfj-73pf-8233
+  id: CPANSA-Mojo-OAuth2-2026-145688
+  references:
+  - https://metacpan.org/release/LEONT/Mojo-OAuth2-0.002/changes
+  reported: 2026-12-09
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: Mojo-OAuth2
+last_checked: 1797098945
+latest_version: '0.003'
+metacpan: https://metacpan.org/pod/Mojo::OAuth2
