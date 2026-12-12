@@ -87,6 +87,28 @@ advisories:
   - https://www.cve.org/CVERecord?id=CVE-2026-138259
   reported: 2026-12-09
   severity: high
+- affected_versions:
+  - <0.2.1
+  cves:
+  - CVE-2026-147788
+  description: |-
+    HTTP::Message::Signature versions before 0.2.1 for Perl include unescaped key ids from the Signature-Input header in error messages.
+
+    HTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).
+
+    When a signature's keyid is not found in the public keys, or does not match the signature algorithm, the error message includes the keyid as sent by the client. The error for a query-param component with multiple values includes the parameter name in the same way.
+
+    A remote client can insert misleading text into logs that record these errors.
+  fixed_versions:
+  - '>=0.2.1'
+  github_security_advisory:
+  - GHSA-g6p3-jg5q-jgff
+  id: CPANSA-HTTP-Message-Signature-2026-147788
+  references:
+  - https://github.com/robrwo/perl-HTTP-Message-Signature/commit/c89b5251ae2675afbb895549e3176529ff8e3e02.patch
+  - https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.1/changes
+  reported: 2026-12-09
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: HTTP-Message-Signature
