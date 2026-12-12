@@ -21,6 +21,29 @@ advisories:
   - https://metacpan.org/release/LEEJO/AWS-S3-3.01/changes
   reported: 2026-12-08
   severity: ''
+- affected_versions:
+  - '>=0.040,<0.17'
+  - '>=0.18,<3.01'
+  cves:
+  - CVE-2026-144515
+  description: |-
+    AWS::S3 versions from 0.040 before 0.17, from 0.18 before 3.01 for Perl upload a key with a leading slash to a different object than the one they read and delete.
+
+    AWS::S3 is a lightweight interface to Amazon S3.
+
+    Requests that read or delete an object drop a leading slash from its key, so "/report.pdf" addresses the object "report.pdf". The upload request builds its URL separately and keeps the slash, so it writes the object "/report.pdf". Since 0.18 the honor_leading_slashes option keeps the slash on every request, but it is off by default.
+
+    In an application that stores uploads under user-chosen names and checks ownership by name, a user who uploads "/report.pdf" can then read or delete another user's "report.pdf".
+  fixed_versions:
+  - '>=0.17,<0.18'
+  - '>=3.01'
+  github_security_advisory:
+  - GHSA-vqrm-vc24-3wgj
+  id: CPANSA-AWS-S3-2026-144515
+  references:
+  - https://metacpan.org/release/LEEJO/AWS-S3-3.01/changes
+  reported: 2026-12-08
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: AWS-S3
