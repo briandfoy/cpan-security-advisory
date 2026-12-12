@@ -1,0 +1,31 @@
+---
+advisories:
+- affected_versions:
+  - <0.021
+  cves:
+  - CVE-2026-148636
+  description: |-
+    CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to load a value containing a long run of whitespace.
+
+    CPAN::Meta::YAML reads and writes a subset of YAML for CPAN Meta files.
+
+    Trailing whitespace is stripped from each scalar value with s/\s*\z//. Because \s* can match the empty string, the match is attempted at every offset, and inside a run of whitespace followed by another character each attempt scans the rest of the run before failing. The time grows with the square of the run's length.
+
+    An attacker who can supply a YAML document can exhaust CPU with a single long line.
+  fixed_versions:
+  - '>=0.021'
+  github_security_advisory:
+  - GHSA-w94x-h36x-8c2p
+  id: CPANSA-CPAN-Meta-YAML-2026-148636
+  references:
+  - https://metacpan.org/release/ETHER/CPAN-Meta-YAML-0.021/changes
+  - https://metacpan.org/release/ETHER/CPAN-Meta-YAML-0.021/diff/ETHER/CPAN-Meta-YAML-0.020#lib/CPAN/Meta/YAML.pm
+  - http://www.openwall.com/lists/oss-security/2026/12/09/15
+  reported: 2026-12-09
+  severity: high
+cpansa_version: 2
+darkpan: ~
+distribution: CPAN-Meta-YAML
+last_checked: 1797098995
+latest_version: '0.022'
+metacpan: https://metacpan.org/pod/CPAN::Meta::YAML
