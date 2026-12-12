@@ -19,6 +19,27 @@ advisories:
   - https://metacpan.org/release/NERDVANA/CPAN-InGit-0.011/changes
   reported: 2026-12-08
   severity: high
+- affected_versions:
+  - <0.011
+  cves:
+  - CVE-2026-144507
+  description: |-
+    CPAN::InGit versions before 0.011 for Perl allow an upstream mirror to overwrite files outside the working tree via a .. path in its package index.
+
+    CPAN::InGit manages custom CPAN trees in git to pin versions for projects.
+
+    When cpangit-add imports a distribution, the path column of the upstream's 02packages.details.txt becomes the file name unchecked. With the target branch checked out, set_path creates each directory and writes the file in the working tree before libgit2 rejects the path, so a path such as ../../.git/config replaces that file with bytes the upstream serves.
+
+    A malicious upstream, or an attacker on the network path to an http:// upstream, can overwrite any file the operator can write, including .git/config, where a planted setting runs commands on the next git command.
+  fixed_versions:
+  - '>=0.011'
+  github_security_advisory:
+  - GHSA-hgcw-qhcc-cqmv
+  id: CPANSA-CPAN-InGit-2026-144507
+  references:
+  - https://metacpan.org/release/NERDVANA/CPAN-InGit-0.011/changes
+  reported: 2026-12-08
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: CPAN-InGit
