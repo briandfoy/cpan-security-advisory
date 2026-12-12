@@ -62,6 +62,31 @@ advisories:
   - https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.0.4/changes
   reported: 2026-11-29
   severity: ''
+- affected_versions:
+  - '>=0.1.1,<0.2.0'
+  cves:
+  - CVE-2026-147787
+  description: |-
+    HTTP::Message::Signature versions from 0.1.1 before 0.2.0 for Perl decompress a downloaded signatures directory without a size limit when verify_public_keys is enabled.
+
+    HTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).
+
+    The directory is fetched from the host named in the request's Signature-Agent header. With the non-default verify_public_keys option, the response body is decoded according to its Content-Encoding and passed to the directory's signature check before the max_public_keys_json_size limit is applied.
+
+    This is an incomplete fix for CVE-2026-138259, which added the limit in version 0.1.1.
+
+    A remote client can name a server that returns a small compressed response which expands to exhaust the verifier's memory.
+  fixed_versions:
+  - '>=0.2.0'
+  github_security_advisory:
+  - GHSA-xcj4-3947-xmgm
+  id: CPANSA-HTTP-Message-Signature-2026-147787
+  references:
+  - https://github.com/robrwo/perl-HTTP-Message-Signature/commit/1b7c6f7ec7b30b1dcc680c89fb7dfa85a3d04e83.patch
+  - https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.0/changes
+  - https://www.cve.org/CVERecord?id=CVE-2026-138259
+  reported: 2026-12-09
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: HTTP-Message-Signature
