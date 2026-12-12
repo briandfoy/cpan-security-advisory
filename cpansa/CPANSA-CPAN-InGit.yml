@@ -1,0 +1,27 @@
+---
+advisories:
+- affected_versions:
+  - '>=0.007,<0.011'
+  cves:
+  - CVE-2026-144506
+  description: |-
+    CPAN::InGit::Server versions from 0.007 before 0.011 for Perl allow unauthenticated clients to exhaust memory by browsing a highly compressed distribution archive.
+
+    CPAN::InGit::Server is a Mojolicious controller that serves CPAN trees from a git repository.
+
+    Browsing a distribution on a mirror branch downloads its archive from the upstream and unpacks every member into memory, with no limit on expanded size, member size or member count. An archive that fails to unpack is not remembered, so each repeated request unpacks it again.
+  fixed_versions:
+  - '>=0.011'
+  github_security_advisory:
+  - GHSA-5273-ghmr-gx3w
+  id: CPANSA-CPAN-InGit-2026-144506
+  references:
+  - https://metacpan.org/release/NERDVANA/CPAN-InGit-0.011/changes
+  reported: 2026-12-08
+  severity: high
+cpansa_version: 2
+darkpan: ~
+distribution: CPAN-InGit
+last_checked: 1797098877
+latest_version: '0.011'
+metacpan: https://metacpan.org/pod/CPAN::InGit
