@@ -1,0 +1,31 @@
+---
+advisories:
+- affected_versions:
+  - <0.18
+  cves:
+  - CVE-2026-147373
+  description: |-
+    Uniform::HTMX versions before 0.18 for Perl allow CPU exhaustion via quadratic whitespace trimming of htmx request headers in is_htmx, is_boosted and is_history_restore.
+
+    Uniform::HTMX is a framework-agnostic base layer for htmx communication.
+
+    The HX-Request, HX-Boosted and HX-History-Restore-Request values are trimmed with s/^\s+|\s+$//g before being compared with "true". When a value holds a long run of whitespace followed by another character, \s+$ is retried at every offset of the run, so the trim takes time quadratic in the length of the run.
+
+    A remote attacker can send such a header in any request to an application that calls one of these methods. Uniform::HTMX places no limit on the length of the value.
+  fixed_versions:
+  - '>=0.18'
+  github_security_advisory:
+  - GHSA-c3gp-w62p-55vh
+  id: CPANSA-Uniform-HTMX-2026-147373
+  references:
+  - https://github.com/haxmeister/perl-Uniform-HTMX/commit/8a6c279bcd068b33879be2934851ae10016617f7.patch
+  - https://metacpan.org/release/HAX/Uniform-HTMX-0.18/changes
+  - http://www.openwall.com/lists/oss-security/2026/12/09/16
+  reported: 2026-12-09
+  severity: high
+cpansa_version: 2
+darkpan: ~
+distribution: Uniform-HTMX
+last_checked: 1797098969
+latest_version: '0.18'
+metacpan: https://metacpan.org/pod/Uniform::HTMX
