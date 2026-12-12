@@ -21,6 +21,27 @@ advisories:
   - https://metacpan.org/release/LEONT/Mojo-OAuth2-0.002/changes
   reported: 2026-12-09
   severity: ''
+- affected_versions:
+  - <0.002
+  cves:
+  - CVE-2026-145689
+  description: |-
+    Mojo::OAuth2::Metadata versions before 0.002 for Perl stop refreshing the JSON Web Key Set after one failed fetch, so signing keys the provider removed stay trusted.
+
+    Mojo::OAuth2::Metadata holds the metadata of an OAuth2 service, including the keys that validate its tokens.
+
+    The refresh timer re-arms itself in a catch handler declared with an empty signature. Mojo::Promise passes the rejection reason to that handler, so it dies before re-arming, and a single connection error, timeout or TLS failure ends refresh for the life of the process. validate_token keeps using the last key set fetched.
+
+    An attacker holding a signing key the provider removed, for example after a compromise, can keep forging tokens that validate.
+  fixed_versions:
+  - '>=0.002'
+  github_security_advisory:
+  - GHSA-hmrr-2f7p-hrc6
+  id: CPANSA-Mojo-OAuth2-2026-145689
+  references:
+  - https://metacpan.org/release/LEONT/Mojo-OAuth2-0.002/changes
+  reported: 2026-12-09
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: Mojo-OAuth2
