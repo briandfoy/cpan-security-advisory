@@ -45,6 +45,31 @@ advisories:
   - http://www.openwall.com/lists/oss-security/2026/03/19/2
   reported: 2026-03-19
   severity: ~
+- affected_versions:
+  - <2.61
+  cves:
+  - CVE-2026-149992
+  description: |-
+    XML::Parser versions before 2.61 for Perl read out of bounds when a document names a crafted encoding map in the current working directory.
+
+    XML::Parser is a Perl module for parsing XML documents.
+
+    When a document's XML declaration names an encoding expat does not support, its map is loaded from a .enc file found through @Encoding_Path. That list ends with the current working directory. convert_to_unicode uses prefix indexes and bytemap offsets from the file without bounds checks.
+
+    An attacker who supplies the document and can write a file into the parser's working directory can crash the process or read heap memory into the parsed character data.
+  fixed_versions:
+  - '>=2.61'
+  github_security_advisory:
+  - GHSA-grm5-xq4c-rw33
+  id: CPANSA-XML-Parser-2026-149992
+  references:
+  - https://github.com/cpan-authors/XML-Parser/pull/271
+  - https://github.com/cpan-authors/XML-Parser/pull/295
+  - https://github.com/cpan-authors/XML-Parser/pull/307
+  - https://metacpan.org/release/TODDR/XML-Parser-2.61/changes
+  - http://www.openwall.com/lists/oss-security/2026/12/12/1
+  reported: 2026-12-12
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: XML-Parser
