@@ -54,6 +54,29 @@ advisories:
   - http://www.openwall.com/lists/oss-security/2026/05/11/2
   reported: 2026-05-10
   severity: ~
+- affected_versions:
+  - <2.0210_11
+  cves:
+  - CVE-2026-8246
+  description: |-
+    XML::LibXML versions before 2.0210_11 for Perl abort on an integer overflow when joining more than 2 GiB of SAX character data.
+
+    With the join-character-data SAX feature enabled, XML::LibXML::SAX buffers each run of character data and joins it in CBufferCharacters. CBufferLength sums the buffered chunk lengths in bytes as a signed int, so a run longer than 2 GiB wraps the total. The output buffer is sized from the wrapped value, and the copy loop detects the mismatch and calls abort().
+
+    The abort cannot be caught with eval, so one untrusted document ends the parsing process.
+  fixed_versions:
+  - '>=2.0210_11'
+  github_security_advisory:
+  - GHSA-cpqr-4jf3-76jf
+  id: CPANSA-XML-LibXML-2026-8246
+  references:
+  - https://github.com/cpan-authors/XML-LibXML/commit/f8afb1a51da2762a31fe2199198bfebf77db4e73.patch
+  - https://github.com/cpan-authors/XML-LibXML/issues/135
+  - https://github.com/cpan-authors/XML-LibXML/pull/142
+  - https://metacpan.org/release/TODDR/XML-LibXML-2.0211/changes
+  - http://www.openwall.com/lists/oss-security/2026/12/12/2
+  reported: 2026-12-12
+  severity: ''
 cpansa_version: 2
 distribution: XML-LibXML
 last_checked: 1793539968
