@@ -1,0 +1,31 @@
+---
+advisories:
+- affected_versions:
+  - <1.77
+  cves:
+  - CVE-2026-147192
+  description: |-
+    YAML::Tiny versions before 1.77 for Perl take quadratic time to load a value containing a long run of whitespace.
+
+    YAML::Tiny reads and writes YAML files with as little code as possible.
+
+    Trailing whitespace is stripped from each scalar value with s/\s*\z//. Because \s* can match the empty string, the match is attempted at every offset, and inside a run of whitespace followed by another character each attempt scans the rest of the run before failing. The time grows with the square of the run's length.
+
+    An attacker who can supply a YAML document can exhaust CPU with a single long line.
+  fixed_versions:
+  - '>=1.77'
+  github_security_advisory:
+  - GHSA-x992-f2gh-vp2g
+  id: CPANSA-YAML-Tiny-2026-147192
+  references:
+  - https://github.com/Perl-Toolchain-Gang/YAML-Tiny/commit/625bd31b27159f9b56eaf4d106ec47f6ea76b128.patch
+  - https://metacpan.org/release/ETHER/YAML-Tiny-1.77/changes
+  - http://www.openwall.com/lists/oss-security/2026/12/09/14
+  reported: 2026-12-09
+  severity: medium
+cpansa_version: 2
+darkpan: ~
+distribution: YAML-Tiny
+last_checked: 1797098955
+latest_version: '1.78'
+metacpan: https://metacpan.org/pod/YAML::Tiny
