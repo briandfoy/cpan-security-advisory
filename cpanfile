@@ -1,3 +1,4 @@
+requires 'CPAN::Audit';
 requires 'Data::Rx';
 requires 'Mojolicious', '9';
 requires 'Term::ANSIColor';
