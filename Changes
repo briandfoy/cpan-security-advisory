@@ -1,5 +1,10 @@
 # Changes for CPANSA::DB
 
+20261214.001 2026-12-14T06:41:16Z
+	* data update for 2026-12-14
+	* several fixes exposed more reports from embedded libraries so
+	the database is much larger now
+
 20261201.001 2026-12-01T07:20:44Z
 	* regenerate database after data cleansing for lemonldap (#453)
 
