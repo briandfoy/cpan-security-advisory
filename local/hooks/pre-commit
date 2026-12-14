@@ -1,0 +1,35 @@
+#!/usr/bin/env perl
+use v5.30;
+use warnings;
+
+my @patterns = (
+	[ 'AWS access key' => qr/\b(?:AKIA|ASIA)[0-9A-Z]{16}\b/ ],
+	[ 'GitHub token'   => qr/\bgh[pousr]_[A-Za-z0-9]{36,}\b/ ],
+	[ 'Slack token'    => qr/\bxox[abprs]-[A-Za-z0-9-]{10,}/ ],
+	[ 'Private key'    => qr/-----BEGIN [A-Z ]*PRIVATE KEY-----/ ],
+	[ 'Assigned secret' =>
+		qr/\b(?:password|passwd|secret|api_?key|token)\b\s*[:=]\s*['"][^'"\s]{8,}['"]/i ],
+);
+
+open my $diff, '-|', qw(git diff --cached -U0 --no-color --diff-filter=ACMR)
+	or die "Can't run git diff: $!\n";
+
+my( $file, $line_no, @hits );
+while( <$diff> ) {
+	if( m{^\+\+\+ b/(.*)} )    { $file = $1;    next }
+	if( /^@@ -\S+ \+(\d+)/ )   { $line_no = $1; next }
+	next unless s/^\+//;        # only added lines
+	next if /\bnosecret\b/;     # inline opt-out marker
+	for my $p ( @patterns ) {
+		push @hits, "$file:$line_no: $p->[0]" if $_ =~ $p->[1];
+	}
+	$line_no++;
+}
+close $diff;
+
+if( @hits ) {
+	say STDERR "Possible secrets in staged changes:";
+	say STDERR "  $_" for @hits;
+	say STDERR "Commit aborted. Fix it, add a 'nosecret' comment, or use --no-verify.";
+	exit 1;
+}
