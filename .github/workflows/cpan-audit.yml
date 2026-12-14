@@ -87,7 +87,7 @@ jobs:
                 git config --get remote.origin.url
             - name: Load cache
               id: perl-modules-cache-restore
-              uses: actions/cache/restore@v4
+              uses: actions/cache/restore@v6
               with:
                 key: cpan-audit-${{ runner.os }}-${{ matrix.perl-version }}-modules
                 path: |
@@ -128,7 +128,7 @@ jobs:
                 cpan -M http://www.cpan.org CPAN::Audit
             - name: Save cache
               id: perl-modules-cache-save
-              uses: actions/cache/save@v4
+              uses: actions/cache/save@v6
               if: always()
               with:
                 key: ${{ steps.perl-modules-cache-restore.outputs.cache-primary-key }}
