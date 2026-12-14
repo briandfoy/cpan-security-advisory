@@ -119,11 +119,11 @@ jobs:
 #  gh attestation verify DISTRO_FILE --owner GITHUB_ACCOUNT
             - name: Generate artifact attestation
               id: attestation
-              uses: actions/attest-build-provenance@v1
+              uses: actions/attest-build-provenance@v4
               with:
                   subject-path: ${{ env.ASSET_NAME }}
             - name: upload
-              uses: softprops/action-gh-release@v1
+              uses: softprops/action-gh-release@v3
               with:
                   body_path: Changes-latest
                   draft: false
