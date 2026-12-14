@@ -51,7 +51,7 @@ jobs:
             GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         runs-on: ubuntu-latest
         steps:
-            - uses: actions/checkout@v3
+            - uses: actions/checkout@v5
             - name: 'setup'
               run: |
                 sudo cpan -T App::cpanminus App::Cpan YAML::XS Mojolicious Data::Rx
