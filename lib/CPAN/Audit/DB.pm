@@ -1,5 +1,5 @@
-# created by util/generate at Tue Dec  8 02:59:31 2026
-# https://github.com/briandfoy/cpan-security-advisory.git 925701dee406a019d7d77c51d15fb8f421e286f5
+# created by util/generate at Mon Dec 14 06:31:20 2026
+# https://github.com/briandfoy/cpan-security-advisory 11543b5f8b47fbe2c3ab2840c416a7e6640639ab
 
 =encoding utf8
 
@@ -82,11 +82,307 @@ package CPAN::Audit::DB;
 use strict;
 use warnings;
 
-our $VERSION = '20261207.005';
+our $VERSION = '20261214.001';
 
 sub db {
 	{
   "dists" => {
+    "AWS-S3" => {
+      "advisories" => [
+        {
+          "affected_versions" => [
+            "<3.01"
+          ],
+          "cves" => [
+            "CVE-2026-144514"
+          ],
+          "description" => "AWS::S3 versions before 3.01 for Perl loop forever listing a bucket that holds a key of \"0\", as FileIterator drops a marker that is false in Perl.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\nFileIterator continues a listing from the last key of the previous page, but sends that key as the marker only when it is true in Perl. When a page ends with the key \"0\", the next request carries no marker and S3 returns the first page again, so the iteration restarts without end and never reaches the keys after \"0\".\n\nAn attacker who can choose object names in a bucket can make every full listing of it run forever, issuing one ListObjects request per page.",
+          "distribution" => "AWS-S3",
+          "fixed_versions" => [
+            ">=3.01"
+          ],
+          "id" => "CPANSA-AWS-S3-2026-144514",
+          "references" => [
+            "https://metacpan.org/release/LEEJO/AWS-S3-3.01/changes"
+          ],
+          "reported" => "2026-12-08",
+          "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            ">=0.040,<0.17",
+            ">=0.18,<3.01"
+          ],
+          "cves" => [
+            "CVE-2026-144515"
+          ],
+          "description" => "AWS::S3 versions from 0.040 before 0.17, from 0.18 before 3.01 for Perl upload a key with a leading slash to a different object than the one they read and delete.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\nRequests that read or delete an object drop a leading slash from its key, so \"/report.pdf\" addresses the object \"report.pdf\". The upload request builds its URL separately and keeps the slash, so it writes the object \"/report.pdf\". Since 0.18 the honor_leading_slashes option keeps the slash on every request, but it is off by default.\n\nIn an application that stores uploads under user-chosen names and checks ownership by name, a user who uploads \"/report.pdf\" can then read or delete another user's \"report.pdf\".",
+          "distribution" => "AWS-S3",
+          "fixed_versions" => [
+            ">=0.17,<0.18",
+            ">=3.01"
+          ],
+          "id" => "CPANSA-AWS-S3-2026-144515",
+          "references" => [
+            "https://metacpan.org/release/LEEJO/AWS-S3-3.01/changes"
+          ],
+          "reported" => "2026-12-08",
+          "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            "<3.00"
+          ],
+          "cves" => [
+            "CVE-2026-144516"
+          ],
+          "description" => "AWS::S3 versions before 3.00 for Perl allow an object key to turn an upload into a bucket policy or ACL change, as the key goes into the request URL unescaped.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\nThe upload request appends the key to its URL as is and signs the request as parsed, so a \"?\" in the key starts a query string that selects another S3 operation. A key of \"?policy\" sends a signed PutBucketPolicy carrying the file contents, and \"name?acl\" writes the contents as the ACL of the object \"name\".\n\nAn attacker who chooses the name of an uploaded file can replace the bucket policy, for example to make every object public, or set the ACL of another object.",
+          "distribution" => "AWS-S3",
+          "fixed_versions" => [
+            ">=3.00"
+          ],
+          "id" => "CPANSA-AWS-S3-2026-144516",
+          "references" => [
+            "https://metacpan.org/release/LEEJO/AWS-S3-3.00/changes"
+          ],
+          "reported" => "2026-12-08",
+          "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            "<3.00"
+          ],
+          "cves" => [
+            "CVE-2026-144517"
+          ],
+          "description" => "AWS::S3 versions before 3.00 for Perl send requests and presigned URLs over plain HTTP by default.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\nThe secure attribute defaults to false, and every request URL and presigned URL takes its scheme from it. A client constructed as the documentation shows, without secure, uses http for everything.\n\nAn attacker on the network path can read and modify object contents and listings, and capture the session token, signed requests and presigned URLs.",
+          "distribution" => "AWS-S3",
+          "fixed_versions" => [
+            ">=3.00"
+          ],
+          "id" => "CPANSA-AWS-S3-2026-144517",
+          "references" => [
+            "https://metacpan.org/release/LEEJO/AWS-S3-3.00/changes"
+          ],
+          "reported" => "2026-12-08",
+          "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            "<3.00"
+          ],
+          "cves" => [
+            "CVE-2026-144518"
+          ],
+          "description" => "AWS::S3 versions before 3.00 for Perl allow an object key to add other objects to a delete_multi request, as keys go into the request XML unescaped.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\ndelete_multi places each key between Key tags in the Multi-Object Delete body without XML escaping. A key containing \"</Key></Object><Object><Key>\" closes its own entry and opens another naming an object of its choosing.\n\nAn attacker who controls part of a key passed to delete_multi can delete any object the application's credentials allow, including objects outside a per-user prefix.",
+          "distribution" => "AWS-S3",
+          "fixed_versions" => [
+            ">=3.00"
+          ],
+          "id" => "CPANSA-AWS-S3-2026-144518",
+          "references" => [
+            "https://metacpan.org/release/LEEJO/AWS-S3-3.00/changes"
+          ],
+          "reported" => "2026-12-08",
+          "severity" => ""
+        }
+      ],
+      "main_module" => "AWS::S3",
+      "versions" => [
+        {
+          "date" => "2011-11-20T05:38:03",
+          "version" => "0.001"
+        },
+        {
+          "date" => "2011-11-20T17:51:16",
+          "version" => "0.002"
+        },
+        {
+          "date" => "2011-11-21T23:26:12",
+          "version" => "0.002"
+        },
+        {
+          "date" => "2011-11-21T23:37:11",
+          "version" => "0.004"
+        },
+        {
+          "date" => "2011-11-22T00:18:15",
+          "version" => "0.005"
+        },
+        {
+          "date" => "2011-11-22T01:17:53",
+          "version" => "0.006"
+        },
+        {
+          "date" => "2011-11-23T01:56:48",
+          "version" => "0.007"
+        },
+        {
+          "date" => "2011-11-23T18:57:45",
+          "version" => "0.008"
+        },
+        {
+          "date" => "2011-11-23T19:46:03",
+          "version" => "0.009"
+        },
+        {
+          "date" => "2011-11-23T20:09:25",
+          "version" => "0.010"
+        },
+        {
+          "date" => "2011-11-23T22:09:29",
+          "version" => "0.011"
+        },
+        {
+          "date" => "2011-11-29T18:05:16",
+          "version" => "0.012"
+        },
+        {
+          "date" => "2011-11-29T23:02:51",
+          "version" => "0.013"
+        },
+        {
+          "date" => "2011-12-09T22:57:05",
+          "version" => "0.014"
+        },
+        {
+          "date" => "2011-12-10T21:31:21",
+          "version" => "0.015"
+        },
+        {
+          "date" => "2011-12-11T01:24:56",
+          "version" => "0.016"
+        },
+        {
+          "date" => "2011-12-11T05:09:10",
+          "version" => "0.017"
+        },
+        {
+          "date" => "2011-12-13T17:42:56",
+          "version" => "0.018"
+        },
+        {
+          "date" => "2011-12-14T17:51:43",
+          "version" => "0.019"
+        },
+        {
+          "date" => "2011-12-22T01:58:17",
+          "version" => "0.020"
+        },
+        {
+          "date" => "2011-12-31T22:06:09",
+          "version" => "0.021"
+        },
+        {
+          "date" => "2012-01-05T07:57:15",
+          "version" => "0.023"
+        },
+        {
+          "date" => "2012-01-05T22:24:51",
+          "version" => "0.024"
+        },
+        {
+          "date" => "2012-01-12T23:12:51",
+          "version" => "0.025"
+        },
+        {
+          "date" => "2012-01-31T02:08:19",
+          "version" => "0.026"
+        },
+        {
+          "date" => "2012-02-24T20:26:28",
+          "version" => "0.027"
+        },
+        {
+          "date" => "2012-03-02T03:10:10",
+          "version" => "0.027"
+        },
+        {
+          "date" => "2012-03-02T23:12:56",
+          "version" => "0.029"
+        },
+        {
+          "date" => "2012-03-11T20:59:25",
+          "version" => "0.030"
+        },
+        {
+          "date" => "2012-03-11T21:55:36",
+          "version" => "0.031"
+        },
+        {
+          "date" => "2014-10-23T08:34:16",
+          "version" => "0.040"
+        },
+        {
+          "date" => "2014-10-23T12:27:59",
+          "version" => "0.040_01"
+        },
+        {
+          "date" => "2014-10-23T12:52:27",
+          "version" => "0.050"
+        },
+        {
+          "date" => "2015-05-12T08:34:41",
+          "version" => "0.051"
+        },
+        {
+          "date" => "2015-06-23T12:33:46",
+          "version" => "0.10"
+        },
+        {
+          "date" => "2015-08-31T11:53:10",
+          "version" => "0.11"
+        },
+        {
+          "date" => "2016-04-08T15:58:47",
+          "version" => "0.12"
+        },
+        {
+          "date" => "2017-02-06T07:30:21",
+          "version" => "0.13"
+        },
+        {
+          "date" => "2018-04-13T08:52:07",
+          "version" => "0.14"
+        },
+        {
+          "date" => "2018-04-20T15:59:47",
+          "version" => "0.15"
+        },
+        {
+          "date" => "2019-01-03T08:08:17",
+          "version" => "0.16"
+        },
+        {
+          "date" => "2019-03-01T14:24:28",
+          "version" => "0.17"
+        },
+        {
+          "date" => "2019-03-01T15:07:40",
+          "version" => "0.18"
+        },
+        {
+          "date" => "2024-01-08T09:09:54",
+          "version" => "0.19"
+        },
+        {
+          "date" => "2025-02-11T15:56:03",
+          "version" => "1.00"
+        },
+        {
+          "date" => "2026-01-21T09:02:03",
+          "version" => "2.00"
+        },
+        {
+          "date" => "2026-12-01T06:32:06",
+          "version" => "3.00"
+        },
+        {
+          "date" => "2026-12-08T03:52:01",
+          "version" => "3.01"
+        }
+      ]
+    },
     "ActivePerl" => {
       "advisories" => [
         {
@@ -18455,6 +18751,10 @@ sub db {
           "version" => "2.42-TRIAL"
         },
         {
+          "date" => "2026-12-13T21:02:30",
+          "version" => "2.43"
+        },
+        {
           "date" => "1997-05-15T00:00:00",
           "dual_lived" => 1,
           "perl_release" => "5.004",
@@ -18523,7 +18823,7 @@ sub db {
         {
           "date" => "2017-02-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.025010",
+          "perl_release" => "5.02501",
           "version" => "2.17"
         },
         {
@@ -18702,6 +19002,238 @@ sub db {
         {
           "date" => "2021-12-04T10:00:42",
           "version" => "2.14"
+        }
+      ]
+    },
+    "CPAN-InGit" => {
+      "advisories" => [
+        {
+          "affected_versions" => [
+            ">=0.007,<0.011"
+          ],
+          "cves" => [
+            "CVE-2026-144506"
+          ],
+          "description" => "CPAN::InGit::Server versions from 0.007 before 0.011 for Perl allow unauthenticated clients to exhaust memory by browsing a highly compressed distribution archive.\n\nCPAN::InGit::Server is a Mojolicious controller that serves CPAN trees from a git repository.\n\nBrowsing a distribution on a mirror branch downloads its archive from the upstream and unpacks every member into memory, with no limit on expanded size, member size or member count. An archive that fails to unpack is not remembered, so each repeated request unpacks it again.",
+          "distribution" => "CPAN-InGit",
+          "fixed_versions" => [
+            ">=0.011"
+          ],
+          "id" => "CPANSA-CPAN-InGit-2026-144506",
+          "references" => [
+            "https://metacpan.org/release/NERDVANA/CPAN-InGit-0.011/changes"
+          ],
+          "reported" => "2026-12-08",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            "<0.011"
+          ],
+          "cves" => [
+            "CVE-2026-144507"
+          ],
+          "description" => "CPAN::InGit versions before 0.011 for Perl allow an upstream mirror to overwrite files outside the working tree via a .. path in its package index.\n\nCPAN::InGit manages custom CPAN trees in git to pin versions for projects.\n\nWhen cpangit-add imports a distribution, the path column of the upstream's 02packages.details.txt becomes the file name unchecked. With the target branch checked out, set_path creates each directory and writes the file in the working tree before libgit2 rejects the path, so a path such as ../../.git/config replaces that file with bytes the upstream serves.\n\nA malicious upstream, or an attacker on the network path to an http:// upstream, can overwrite any file the operator can write, including .git/config, where a planted setting runs commands on the next git command.",
+          "distribution" => "CPAN-InGit",
+          "fixed_versions" => [
+            ">=0.011"
+          ],
+          "id" => "CPANSA-CPAN-InGit-2026-144507",
+          "references" => [
+            "https://metacpan.org/release/NERDVANA/CPAN-InGit-0.011/changes"
+          ],
+          "reported" => "2026-12-08",
+          "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            ">=0.006,<0.011"
+          ],
+          "cves" => [
+            "CVE-2026-144508"
+          ],
+          "description" => "CPAN::InGit::Server versions from 0.006 before 0.011 for Perl allow unauthenticated clients to exhaust memory via letter-case variants of a commit id in the tree cache.\n\nCPAN::InGit::Server is a Mojolicious controller that serves CPAN trees from a git repository.\n\nThe server caches one tree with its parsed package index per URL. A ~commit URL matches the commit id in any letter case, and the cache is keyed by the URL text, so each casing of one id adds an entry. The cache was meant to be a 20-entry LRU, but the check for Tree::RB::XS always fails, so no entry is ever evicted.",
+          "distribution" => "CPAN-InGit",
+          "fixed_versions" => [
+            ">=0.011"
+          ],
+          "id" => "CPANSA-CPAN-InGit-2026-144508",
+          "references" => [
+            "https://metacpan.org/release/NERDVANA/CPAN-InGit-0.011/changes"
+          ],
+          "reported" => "2026-12-08",
+          "severity" => "high"
+        }
+      ],
+      "main_module" => "CPAN::InGit",
+      "versions" => [
+        {
+          "date" => "2025-12-15T20:27:01",
+          "version" => "0.000_001"
+        },
+        {
+          "date" => "2025-12-16T16:14:31",
+          "version" => "0.000_002"
+        },
+        {
+          "date" => "2025-12-16T21:20:16",
+          "version" => "0.001"
+        },
+        {
+          "date" => "2025-12-19T22:06:35",
+          "version" => "0.002"
+        },
+        {
+          "date" => "2026-01-14T20:40:41",
+          "version" => "0.003"
+        },
+        {
+          "date" => "2026-10-28T20:01:15",
+          "version" => "0.004"
+        },
+        {
+          "date" => "2026-10-29T06:19:00",
+          "version" => "0.005"
+        },
+        {
+          "date" => "2026-10-29T22:24:15",
+          "version" => "0.006"
+        },
+        {
+          "date" => "2026-11-28T00:14:27",
+          "version" => "0.007"
+        },
+        {
+          "date" => "2026-11-28T22:48:48",
+          "version" => "0.008"
+        },
+        {
+          "date" => "2026-11-30T19:21:56",
+          "version" => "0.009"
+        },
+        {
+          "date" => "2026-12-02T21:57:24",
+          "version" => "0.010"
+        },
+        {
+          "date" => "2026-12-04T22:51:04",
+          "version" => "0.011"
+        }
+      ]
+    },
+    "CPAN-Meta-YAML" => {
+      "advisories" => [
+        {
+          "affected_versions" => [
+            "<0.021"
+          ],
+          "cves" => [
+            "CVE-2026-148636"
+          ],
+          "description" => "CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to load a value containing a long run of whitespace.\n\nCPAN::Meta::YAML reads and writes a subset of YAML for CPAN Meta files.\n\nTrailing whitespace is stripped from each scalar value with s/\\s*\\z//. Because \\s* can match the empty string, the match is attempted at every offset, and inside a run of whitespace followed by another character each attempt scans the rest of the run before failing. The time grows with the square of the run's length.\n\nAn attacker who can supply a YAML document can exhaust CPU with a single long line.",
+          "distribution" => "CPAN-Meta-YAML",
+          "fixed_versions" => [
+            ">=0.021"
+          ],
+          "id" => "CPANSA-CPAN-Meta-YAML-2026-148636",
+          "references" => [
+            "https://metacpan.org/release/ETHER/CPAN-Meta-YAML-0.021/changes",
+            "https://metacpan.org/release/ETHER/CPAN-Meta-YAML-0.021/diff/ETHER/CPAN-Meta-YAML-0.020#lib/CPAN/Meta/YAML.pm",
+            "http://www.openwall.com/lists/oss-security/2026/12/09/15"
+          ],
+          "reported" => "2026-12-09",
+          "severity" => "high"
+        }
+      ],
+      "main_module" => "CPAN::Meta::YAML",
+      "versions" => [
+        {
+          "date" => "2010-12-17T13:54:11",
+          "version" => "0.001"
+        },
+        {
+          "date" => "2010-12-17T17:31:47",
+          "version" => "0.002"
+        },
+        {
+          "date" => "2011-01-02T22:31:58",
+          "version" => "0.003"
+        },
+        {
+          "date" => "2011-09-06T13:44:07",
+          "version" => "0.004"
+        },
+        {
+          "date" => "2011-12-13T17:58:30",
+          "version" => "0.005"
+        },
+        {
+          "date" => "2012-02-07T01:52:56",
+          "version" => "0.006"
+        },
+        {
+          "date" => "2012-02-08T03:44:03",
+          "version" => "0.007"
+        },
+        {
+          "date" => "2012-03-14T21:14:00",
+          "version" => "0.008"
+        },
+        {
+          "date" => "2013-09-23T14:17:34",
+          "version" => "0.009"
+        },
+        {
+          "date" => "2013-09-23T17:13:19",
+          "version" => "0.010"
+        },
+        {
+          "date" => "2014-02-14T01:31:22",
+          "version" => "0.011"
+        },
+        {
+          "date" => "2014-02-24T18:08:14",
+          "version" => "0.012"
+        },
+        {
+          "date" => "2015-03-16T15:34:20",
+          "version" => "0.013"
+        },
+        {
+          "date" => "2015-03-16T23:23:54",
+          "version" => "0.014"
+        },
+        {
+          "date" => "2015-05-12T02:02:38",
+          "version" => "0.015"
+        },
+        {
+          "date" => "2015-05-19T09:35:31",
+          "version" => "0.016"
+        },
+        {
+          "date" => "2015-08-04T10:03:06",
+          "version" => "0.017"
+        },
+        {
+          "date" => "2015-12-11T16:57:36",
+          "version" => "0.018"
+        },
+        {
+          "date" => "2024-12-15T22:49:02",
+          "version" => "0.019"
+        },
+        {
+          "date" => "2024-12-16T20:01:58",
+          "version" => "0.020"
+        },
+        {
+          "date" => "2026-12-08T19:33:12",
+          "version" => "0.021"
+        },
+        {
+          "date" => "2026-12-11T18:13:49",
+          "version" => "0.022"
         }
       ]
     },
@@ -23714,7 +24246,7 @@ sub db {
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038000",
+          "perl_release" => "5.038",
           "version" => "2.204_001"
         }
       ]
@@ -26201,7 +26733,7 @@ sub db {
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038000",
+          "perl_release" => "5.038",
           "version" => "2.204_001"
         }
       ]
@@ -28256,6 +28788,10 @@ sub db {
         {
           "date" => "2026-11-19T22:31:48",
           "version" => "0.37"
+        },
+        {
+          "date" => "2026-12-09T00:36:35",
+          "version" => "0.38"
         }
       ]
     },
@@ -29399,6 +29935,14 @@ sub db {
         {
           "date" => "2026-11-23T08:49:03",
           "version" => "4.83"
+        },
+        {
+          "date" => "2026-12-12T13:52:12",
+          "version" => "4.84"
+        },
+        {
+          "date" => "2026-12-13T12:04:23",
+          "version" => "4.85"
         }
       ]
     },
@@ -30326,6 +30870,10 @@ sub db {
         {
           "date" => "2026-05-16T09:30:25",
           "version" => "0.038"
+        },
+        {
+          "date" => "2026-12-13T18:47:53",
+          "version" => "0.038_1"
         }
       ]
     },
@@ -30809,6 +31357,10 @@ sub db {
         {
           "date" => "2026-12-05T16:58:18",
           "version" => "1.22"
+        },
+        {
+          "date" => "2026-12-08T23:32:54",
+          "version" => "1.23"
         }
       ]
     },
@@ -31620,6 +32172,10 @@ sub db {
         {
           "date" => "2026-08-10T10:10:14",
           "version" => "2.1.5"
+        },
+        {
+          "date" => "2026-12-10T16:41:52",
+          "version" => "2.1.6"
         }
       ]
     },
@@ -34851,6 +35407,18 @@ sub db {
         {
           "date" => "2026-08-10T15:53:05",
           "version" => "0.091"
+        },
+        {
+          "date" => "2026-12-13T12:32:49",
+          "version" => "0.091_001"
+        },
+        {
+          "date" => "2026-12-13T13:22:17",
+          "version" => "0.091_002"
+        },
+        {
+          "date" => "2026-12-13T17:22:31",
+          "version" => "0.091_003"
         }
       ]
     },
@@ -79062,6 +79630,18 @@ sub db {
         {
           "date" => "2026-12-02T22:41:16",
           "version" => "0.000034"
+        },
+        {
+          "date" => "2026-12-10T00:15:29",
+          "version" => "0.000035"
+        },
+        {
+          "date" => "2026-12-10T18:44:16",
+          "version" => "0.000036"
+        },
+        {
+          "date" => "2026-12-11T03:27:01",
+          "version" => "0.000037"
         }
       ]
     },
@@ -81823,7 +82403,7 @@ sub db {
         {
           "date" => "2019-04-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.029010",
+          "perl_release" => "5.02901",
           "version" => "2.174"
         },
         {
@@ -81889,7 +82469,7 @@ sub db {
         {
           "date" => "2023-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.037010",
+          "perl_release" => "5.03701",
           "version" => "2.188"
         },
         {
@@ -82580,6 +83160,14 @@ sub db {
         {
           "date" => "2026-10-07T14:14:20",
           "version" => "0.23"
+        },
+        {
+          "date" => "2026-12-08T21:06:35",
+          "version" => "0.24"
+        },
+        {
+          "date" => "2026-12-09T21:24:06",
+          "version" => "0.25"
         }
       ]
     },
@@ -84811,7 +85399,7 @@ sub db {
         {
           "date" => "2003-10-27T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.009000",
+          "perl_release" => "5.009",
           "version" => "2.008"
         },
         {
@@ -85716,7 +86304,7 @@ sub db {
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038000",
+          "perl_release" => "5.038",
           "version" => "2.58_01"
         }
       ]
@@ -86699,6 +87287,74 @@ sub db {
         {
           "date" => "2026-09-08T11:12:40",
           "version" => "v1.23.9"
+        }
+      ]
+    },
+    "EV-ClickHouse" => {
+      "advisories" => [
+        {
+          "affected_versions" => [
+            "<0.09"
+          ],
+          "cves" => [
+            "CVE-2026-123771"
+          ],
+          "description" => "EV::ClickHouse versions before 0.09 for Perl allow a ClickHouse server to block the event loop via the timezone of a DateTime column type.\n\nEV::ClickHouse is an asynchronous ClickHouse client for the EV event loop.\n\nOver the native protocol, the client copies the timezone named in a server-sent DateTime or DateTime64 column type into the TZ environment variable without validation and calls tzset. glibc treats a TZ value starting with / or : as a file path and opens it, so a value naming a FIFO or a device that never returns data hangs the process inside tzset. SELECT results reach this when decode_datetime is enabled. From 0.07, a native INSERT also reaches it, as the encoders take column types from the server.\n\nA malicious server, or an attacker on the path of a connection without TLS, can stop every connection and timer in the process.",
+          "distribution" => "EV-ClickHouse",
+          "fixed_versions" => [
+            ">=0.09"
+          ],
+          "id" => "CPANSA-EV-ClickHouse-2026-123771",
+          "references" => [
+            "https://github.com/vividsnow/perl5-ev-clickhouse/commit/7cee9e690ec6ef15ec5857941fa642ead7079440.patch",
+            "https://man7.org/linux/man-pages/man3/tzset.3.html",
+            "http://www.openwall.com/lists/oss-security/2026/12/08/9"
+          ],
+          "reported" => "2026-12-08",
+          "severity" => ""
+        }
+      ],
+      "main_module" => "EV::ClickHouse",
+      "versions" => [
+        {
+          "date" => "2026-03-14T21:46:52",
+          "version" => "0.01"
+        },
+        {
+          "date" => "2026-05-01T17:40:50",
+          "version" => "0.02"
+        },
+        {
+          "date" => "2026-05-21T20:42:36",
+          "version" => "0.03"
+        },
+        {
+          "date" => "2026-06-01T15:56:33",
+          "version" => "0.04"
+        },
+        {
+          "date" => "2026-06-03T04:46:56",
+          "version" => "0.05"
+        },
+        {
+          "date" => "2026-07-23T22:55:09",
+          "version" => "0.06"
+        },
+        {
+          "date" => "2026-10-22T15:06:04",
+          "version" => "0.07"
+        },
+        {
+          "date" => "2026-11-18T13:09:04",
+          "version" => "0.08"
+        },
+        {
+          "date" => "2026-11-18T18:24:26",
+          "version" => "0.09"
+        },
+        {
+          "date" => "2026-11-25T12:15:49",
+          "version" => "0.10"
         }
       ]
     },
@@ -91856,7 +92512,7 @@ sub db {
         {
           "date" => "2011-05-14T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.014",
+          "perl_release" => "5.014000",
           "version" => "2.2210"
         },
         {
@@ -91880,7 +92536,7 @@ sub db {
         {
           "date" => "2012-05-26T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.017000",
+          "perl_release" => "5.017",
           "version" => "3.17"
         },
         {
@@ -91964,7 +92620,7 @@ sub db {
         {
           "date" => "2018-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.02701",
+          "perl_release" => "5.027010",
           "version" => "3.39"
         },
         {
@@ -91994,7 +92650,7 @@ sub db {
         {
           "date" => "2022-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.03501",
+          "perl_release" => "5.035010",
           "version" => "3.45"
         },
         {
@@ -93691,6 +94347,22 @@ sub db {
           "version" => "2.20"
         },
         {
+          "date" => "2026-12-11T12:20:33",
+          "version" => "2.21"
+        },
+        {
+          "date" => "2026-12-11T21:18:02",
+          "version" => "2.21_001"
+        },
+        {
+          "date" => "2026-12-12T11:45:00",
+          "version" => "2.22"
+        },
+        {
+          "date" => "2026-12-12T12:43:50",
+          "version" => "2.23"
+        },
+        {
           "date" => "1995-03-14T00:00:00",
           "dual_lived" => 1,
           "perl_release" => "5.001",
@@ -93771,7 +94443,7 @@ sub db {
         {
           "date" => "2016-05-09T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.024",
+          "perl_release" => "5.024000",
           "version" => "2.12_01"
         }
       ]
@@ -105126,6 +105798,47 @@ sub db {
           ],
           "reported" => "2026-11-29",
           "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            ">=0.1.1,<0.2.0"
+          ],
+          "cves" => [
+            "CVE-2026-147787"
+          ],
+          "description" => "HTTP::Message::Signature versions from 0.1.1 before 0.2.0 for Perl decompress a downloaded signatures directory without a size limit when verify_public_keys is enabled.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\nThe directory is fetched from the host named in the request's Signature-Agent header. With the non-default verify_public_keys option, the response body is decoded according to its Content-Encoding and passed to the directory's signature check before the max_public_keys_json_size limit is applied.\n\nThis is an incomplete fix for CVE-2026-138259, which added the limit in version 0.1.1.\n\nA remote client can name a server that returns a small compressed response which expands to exhaust the verifier's memory.",
+          "distribution" => "HTTP-Message-Signature",
+          "fixed_versions" => [
+            ">=0.2.0"
+          ],
+          "id" => "CPANSA-HTTP-Message-Signature-2026-147787",
+          "references" => [
+            "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/1b7c6f7ec7b30b1dcc680c89fb7dfa85a3d04e83.patch",
+            "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.0/changes",
+            "https://www.cve.org/CVERecord?id=CVE-2026-138259"
+          ],
+          "reported" => "2026-12-09",
+          "severity" => "high"
+        },
+        {
+          "affected_versions" => [
+            "<0.2.1"
+          ],
+          "cves" => [
+            "CVE-2026-147788"
+          ],
+          "description" => "HTTP::Message::Signature versions before 0.2.1 for Perl include unescaped key ids from the Signature-Input header in error messages.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\nWhen a signature's keyid is not found in the public keys, or does not match the signature algorithm, the error message includes the keyid as sent by the client. The error for a query-param component with multiple values includes the parameter name in the same way.\n\nA remote client can insert misleading text into logs that record these errors.",
+          "distribution" => "HTTP-Message-Signature",
+          "fixed_versions" => [
+            ">=0.2.1"
+          ],
+          "id" => "CPANSA-HTTP-Message-Signature-2026-147788",
+          "references" => [
+            "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/c89b5251ae2675afbb895549e3176529ff8e3e02.patch",
+            "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.1/changes"
+          ],
+          "reported" => "2026-12-09",
+          "severity" => ""
         }
       ],
       "main_module" => "HTTP::Message::Signature",
@@ -105161,6 +105874,14 @@ sub db {
         {
           "date" => "2026-11-30T23:35:11",
           "version" => "v0.2.0"
+        },
+        {
+          "date" => "2026-12-09T12:55:26",
+          "version" => "v0.2.1"
+        },
+        {
+          "date" => "2026-12-10T18:56:28",
+          "version" => "v0.2.2"
         }
       ]
     },
@@ -109586,6 +110307,10 @@ sub db {
         {
           "date" => "2026-12-06T16:42:26",
           "version" => "13.66"
+        },
+        {
+          "date" => "2026-12-10T21:41:13",
+          "version" => "13.68"
         }
       ]
     },
@@ -146039,6 +146764,10 @@ sub db {
         {
           "date" => "2026-11-22T16:02:56",
           "version" => "5.523"
+        },
+        {
+          "date" => "2026-12-10T14:46:38",
+          "version" => "5.524"
         }
       ]
     },
@@ -148673,6 +149402,10 @@ sub db {
         {
           "date" => "2020-09-29T10:58:42",
           "version" => "0.36"
+        },
+        {
+          "date" => "2026-12-13T21:47:56",
+          "version" => "0.38"
         }
       ]
     },
@@ -150435,6 +151168,63 @@ sub db {
         {
           "date" => "2026-06-03T16:39:35",
           "version" => "1.02"
+        }
+      ]
+    },
+    "Mojo-OAuth2" => {
+      "advisories" => [
+        {
+          "affected_versions" => [
+            "<0.002"
+          ],
+          "cves" => [
+            "CVE-2026-145688"
+          ],
+          "description" => "Mojo::OAuth2::Tokens versions before 0.002 for Perl send the bearer access token to HTTP proxies in the CONNECT request of the user agent from ua.\n\nMojo::OAuth2::Tokens represents an OAuth2 token response.\n\nThe user agent returned by ua adds the Authorization header to every request whose origin matches a configured origin. Mojo::UserAgent builds the CONNECT request for an https:// request through an HTTP proxy from the target URL, so that request matches too, and the token reaches the proxy before TLS is set up.\n\nA proxy operator, or anyone who can read the connection to the proxy, gets the access token and can call the API as the user until it expires.",
+          "distribution" => "Mojo-OAuth2",
+          "fixed_versions" => [
+            ">=0.002"
+          ],
+          "id" => "CPANSA-Mojo-OAuth2-2026-145688",
+          "references" => [
+            "https://metacpan.org/release/LEONT/Mojo-OAuth2-0.002/changes"
+          ],
+          "reported" => "2026-12-09",
+          "severity" => ""
+        },
+        {
+          "affected_versions" => [
+            "<0.002"
+          ],
+          "cves" => [
+            "CVE-2026-145689"
+          ],
+          "description" => "Mojo::OAuth2::Metadata versions before 0.002 for Perl stop refreshing the JSON Web Key Set after one failed fetch, so signing keys the provider removed stay trusted.\n\nMojo::OAuth2::Metadata holds the metadata of an OAuth2 service, including the keys that validate its tokens.\n\nThe refresh timer re-arms itself in a catch handler declared with an empty signature. Mojo::Promise passes the rejection reason to that handler, so it dies before re-arming, and a single connection error, timeout or TLS failure ends refresh for the life of the process. validate_token keeps using the last key set fetched.\n\nAn attacker holding a signing key the provider removed, for example after a compromise, can keep forging tokens that validate.",
+          "distribution" => "Mojo-OAuth2",
+          "fixed_versions" => [
+            ">=0.002"
+          ],
+          "id" => "CPANSA-Mojo-OAuth2-2026-145689",
+          "references" => [
+            "https://metacpan.org/release/LEONT/Mojo-OAuth2-0.002/changes"
+          ],
+          "reported" => "2026-12-09",
+          "severity" => ""
+        }
+      ],
+      "main_module" => "Mojo::OAuth2",
+      "versions" => [
+        {
+          "date" => "2026-12-03T15:19:55",
+          "version" => "0.001"
+        },
+        {
+          "date" => "2026-12-04T23:06:24",
+          "version" => "0.002"
+        },
+        {
+          "date" => "2026-12-07T19:10:15",
+          "version" => "0.003"
         }
       ]
     },
@@ -170829,7 +171619,7 @@ sub db {
         {
           "date" => "2019-04-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.029010",
+          "perl_release" => "5.02901",
           "version" => "3.78"
         },
         {
@@ -170865,7 +171655,7 @@ sub db {
         {
           "date" => "2022-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.03501",
+          "perl_release" => "5.035010",
           "version" => "3.84"
         },
         {
@@ -170889,7 +171679,7 @@ sub db {
         {
           "date" => "2023-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.037010",
+          "perl_release" => "5.03701",
           "version" => "3.89"
         },
         {
@@ -170915,6 +171705,12 @@ sub db {
           "dual_lived" => 1,
           "perl_release" => "5.041011",
           "version" => "3.94"
+        },
+        {
+          "date" => "2026-03-20T00:00:00",
+          "dual_lived" => 1,
+          "perl_release" => "5.043009",
+          "version" => "3.95"
         }
       ]
     },
@@ -183859,6 +184655,10 @@ sub db {
         {
           "date" => "2026-12-03T21:10:15",
           "version" => "v0.5.2"
+        },
+        {
+          "date" => "2026-12-10T16:49:40",
+          "version" => "v0.5.3"
         }
       ]
     },
@@ -185420,7 +186220,7 @@ sub db {
         {
           "date" => "2012-05-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.016",
+          "perl_release" => "5.016000",
           "version" => "2.31_01"
         },
         {
@@ -186501,6 +187301,18 @@ sub db {
         {
           "date" => "2026-11-28T16:28:18",
           "version" => "7.009"
+        },
+        {
+          "date" => "2026-12-09T13:17:23",
+          "version" => "7.011"
+        },
+        {
+          "date" => "2026-12-09T20:58:51",
+          "version" => "7.012"
+        },
+        {
+          "date" => "2026-12-10T23:11:43",
+          "version" => "7.013"
         }
       ]
     },
@@ -187322,6 +188134,18 @@ sub db {
         {
           "date" => "2026-11-28T16:28:30",
           "version" => "7.009"
+        },
+        {
+          "date" => "2026-12-09T13:17:34",
+          "version" => "7.011"
+        },
+        {
+          "date" => "2026-12-09T20:59:02",
+          "version" => "7.012"
+        },
+        {
+          "date" => "2026-12-10T23:11:54",
+          "version" => "7.013"
         }
       ]
     },
@@ -191881,7 +192705,7 @@ sub db {
         {
           "date" => "2017-02-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.025010",
+          "perl_release" => "5.02501",
           "version" => "2.62"
         },
         {
@@ -191959,7 +192783,7 @@ sub db {
         {
           "date" => "2020-06-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.032000",
+          "perl_release" => "5.032",
           "version" => "3.21"
         },
         {
@@ -192007,13 +192831,13 @@ sub db {
         {
           "date" => "2023-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.037010",
+          "perl_release" => "5.03701",
           "version" => "3.31"
         },
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038000",
+          "perl_release" => "5.038",
           "version" => "3.32"
         },
         {
@@ -192057,6 +192881,12 @@ sub db {
           "dual_lived" => 1,
           "perl_release" => "5.043003",
           "version" => "3.39"
+        },
+        {
+          "date" => "2026-03-20T00:00:00",
+          "dual_lived" => 1,
+          "perl_release" => "5.043009",
+          "version" => "3.40"
         }
       ]
     },
@@ -192720,7 +193550,7 @@ sub db {
         {
           "date" => "2002-07-19T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.008",
+          "perl_release" => "5.008000",
           "version" => "0.03"
         },
         {
@@ -195050,6 +195880,169 @@ sub db {
         {
           "date" => "2026-08-21T12:43:20",
           "version" => "v2.0.0"
+        }
+      ]
+    },
+    "TimeDate" => {
+      "advisories" => [
+        {
+          "affected_versions" => [
+            ">=2.34_02,<2.36"
+          ],
+          "cves" => [
+            "CVE-2026-123098"
+          ],
+          "description" => "Time::Zone versions from 2.34_02 before 2.36 for Perl pass any zone name containing a slash to the C library as TZ, so a zone naming a FIFO or device blocks the process in tz_offset.\n\nTime::Zone provides miscellaneous time zone manipulation routines.\n\ntz_offset and tz2zone take such a name as an IANA time zone name, set the TZ environment variable to it and call tzset. The C library opens a TZ value that starts with \"/\" as a zone file, so a FIFO or blocking device hangs the process inside tzset. The zone argument of Date::Parse str2time and strptime reaches tz_offset too.",
+          "distribution" => "TimeDate",
+          "fixed_versions" => [
+            ">=2.36"
+          ],
+          "id" => "CPANSA-TimeDate-2026-123098",
+          "references" => [
+            "https://github.com/cpan-authors/TimeDate/commit/82a93a7f36e63afb34417b9a2ca24bd18f734795.patch",
+            "https://github.com/cpan-authors/TimeDate/commit/9da4290167f334d391ac6b01ed7d0a58505e793f.patch",
+            "https://github.com/cpan-authors/TimeDate/security/advisories/GHSA-978p-9q5g-2633",
+            "https://metacpan.org/release/ATOOMIC/TimeDate-2.35/source/lib/Time/Zone.pm",
+            "https://metacpan.org/release/ATOOMIC/TimeDate-2.36/changes",
+            "http://www.openwall.com/lists/oss-security/2026/12/09/13"
+          ],
+          "reported" => "2026-12-09",
+          "severity" => ""
+        }
+      ],
+      "main_module" => "TimeDate",
+      "versions" => [
+        {
+          "date" => "1996-05-22T16:03:54",
+          "version" => "1.02"
+        },
+        {
+          "date" => "1996-06-25T11:43:37",
+          "version" => "1.03"
+        },
+        {
+          "date" => "1996-07-02T07:42:41",
+          "version" => "1.04"
+        },
+        {
+          "date" => "1996-07-31T06:46:43",
+          "version" => "1.05"
+        },
+        {
+          "date" => "1997-01-02T13:48:30",
+          "version" => "1.06"
+        },
+        {
+          "date" => "1997-01-07T14:09:00",
+          "version" => "1.07"
+        },
+        {
+          "date" => "1998-01-03T02:54:45",
+          "version" => "1.08"
+        },
+        {
+          "date" => "2000-03-29T10:12:56",
+          "version" => "1.09"
+        },
+        {
+          "date" => "2000-09-04T13:45:46",
+          "version" => "1.10"
+        },
+        {
+          "date" => "2002-02-28T14:26:41",
+          "version" => "1.11"
+        },
+        {
+          "date" => "2002-06-03T15:20:22",
+          "version" => "1.12"
+        },
+        {
+          "date" => "2002-06-06T18:18:22",
+          "version" => "1.13"
+        },
+        {
+          "date" => "2002-06-13T15:22:34",
+          "version" => "1.1301"
+        },
+        {
+          "date" => "2002-11-03T10:44:21",
+          "version" => "1.14"
+        },
+        {
+          "date" => "2003-06-02T18:10:22",
+          "version" => "1.15"
+        },
+        {
+          "date" => "2003-06-03T09:04:13",
+          "version" => "1.16"
+        },
+        {
+          "date" => "2009-09-19T16:07:36",
+          "version" => "1.17"
+        },
+        {
+          "date" => "2009-09-24T22:48:12",
+          "version" => "1.18"
+        },
+        {
+          "date" => "2009-09-25T19:03:02",
+          "version" => "1.19"
+        },
+        {
+          "date" => "2009-12-12T12:42:26",
+          "version" => "1.20"
+        },
+        {
+          "date" => "2013-02-18T19:37:08",
+          "version" => "2.30"
+        },
+        {
+          "date" => "2015-09-14T20:31:27",
+          "version" => "0.01"
+        },
+        {
+          "date" => "2020-01-16T22:46:44",
+          "version" => "2.31"
+        },
+        {
+          "date" => "2020-03-04T21:45:41",
+          "version" => "2.32"
+        },
+        {
+          "date" => "2020-05-19T18:00:18",
+          "version" => "2.33"
+        },
+        {
+          "date" => "2026-02-27T21:58:10",
+          "version" => "2.34_01"
+        },
+        {
+          "date" => "2026-02-28T00:02:04",
+          "version" => "2.34"
+        },
+        {
+          "date" => "2026-03-18T03:13:38",
+          "version" => "2.34_02"
+        },
+        {
+          "date" => "2026-03-19T04:14:09",
+          "version" => "2.34_03"
+        },
+        {
+          "date" => "2026-03-21T03:46:47",
+          "version" => "2.35"
+        },
+        {
+          "date" => "2026-12-08T23:38:21",
+          "version" => "2.36"
+        },
+        {
+          "date" => "2026-12-13T17:28:22",
+          "version" => "2.37"
+        },
+        {
+          "date" => "2026-12-14T04:11:36",
+          "version" => "2.38"
         }
       ]
     },
@@ -203066,6 +204059,66 @@ sub db {
         }
       ]
     },
+    "Uniform-HTMX" => {
+      "advisories" => [
+        {
+          "affected_versions" => [
+            "<0.18"
+          ],
+          "cves" => [
+            "CVE-2026-147373"
+          ],
+          "description" => "Uniform::HTMX versions before 0.18 for Perl allow CPU exhaustion via quadratic whitespace trimming of htmx request headers in is_htmx, is_boosted and is_history_restore.\n\nUniform::HTMX is a framework-agnostic base layer for htmx communication.\n\nThe HX-Request, HX-Boosted and HX-History-Restore-Request values are trimmed with s/^\\s+|\\s+\$//g before being compared with \"true\". When a value holds a long run of whitespace followed by another character, \\s+\$ is retried at every offset of the run, so the trim takes time quadratic in the length of the run.\n\nA remote attacker can send such a header in any request to an application that calls one of these methods. Uniform::HTMX places no limit on the length of the value.",
+          "distribution" => "Uniform-HTMX",
+          "fixed_versions" => [
+            ">=0.18"
+          ],
+          "id" => "CPANSA-Uniform-HTMX-2026-147373",
+          "references" => [
+            "https://github.com/haxmeister/perl-Uniform-HTMX/commit/8a6c279bcd068b33879be2934851ae10016617f7.patch",
+            "https://metacpan.org/release/HAX/Uniform-HTMX-0.18/changes",
+            "http://www.openwall.com/lists/oss-security/2026/12/09/16"
+          ],
+          "reported" => "2026-12-09",
+          "severity" => "high"
+        }
+      ],
+      "main_module" => "Uniform::HTMX",
+      "versions" => [
+        {
+          "date" => "2026-08-22T23:08:21",
+          "version" => "0.10"
+        },
+        {
+          "date" => "2026-08-22T23:14:52",
+          "version" => "0.11"
+        },
+        {
+          "date" => "2026-08-23T01:01:41",
+          "version" => "0.13"
+        },
+        {
+          "date" => "2026-08-23T01:22:00",
+          "version" => "0.14"
+        },
+        {
+          "date" => "2026-08-23T02:20:59",
+          "version" => "0.15"
+        },
+        {
+          "date" => "2026-08-23T14:14:28",
+          "version" => "0.16"
+        },
+        {
+          "date" => "2026-12-06T18:28:54",
+          "version" => "0.17"
+        },
+        {
+          "date" => "2026-12-09T02:05:55",
+          "version" => "0.18"
+        }
+      ]
+    },
     "Valiant" => {
       "advisories" => [
         {
@@ -207650,6 +208703,29 @@ sub db {
           ],
           "reported" => "2026-05-10",
           "severity" => undef
+        },
+        {
+          "affected_versions" => [
+            "<2.0210_11"
+          ],
+          "cves" => [
+            "CVE-2026-8246"
+          ],
+          "description" => "XML::LibXML versions before 2.0210_11 for Perl abort on an integer overflow when joining more than 2 GiB of SAX character data.\n\nWith the join-character-data SAX feature enabled, XML::LibXML::SAX buffers each run of character data and joins it in CBufferCharacters. CBufferLength sums the buffered chunk lengths in bytes as a signed int, so a run longer than 2 GiB wraps the total. The output buffer is sized from the wrapped value, and the copy loop detects the mismatch and calls abort().\n\nThe abort cannot be caught with eval, so one untrusted document ends the parsing process.",
+          "distribution" => "XML-LibXML",
+          "fixed_versions" => [
+            ">=2.0210_11"
+          ],
+          "id" => "CPANSA-XML-LibXML-2026-8246",
+          "references" => [
+            "https://github.com/cpan-authors/XML-LibXML/commit/f8afb1a51da2762a31fe2199198bfebf77db4e73.patch",
+            "https://github.com/cpan-authors/XML-LibXML/issues/135",
+            "https://github.com/cpan-authors/XML-LibXML/pull/142",
+            "https://metacpan.org/release/TODDR/XML-LibXML-2.0211/changes",
+            "http://www.openwall.com/lists/oss-security/2026/12/12/2"
+          ],
+          "reported" => "2026-12-12",
+          "severity" => ""
         }
       ],
       "main_module" => "XML::LibXML",
@@ -208279,6 +209355,29 @@ sub db {
           ],
           "reported" => "2026-03-19",
           "severity" => undef
+        },
+        {
+          "affected_versions" => [
+            "<2.61"
+          ],
+          "cves" => [
+            "CVE-2026-149992"
+          ],
+          "description" => "XML::Parser versions before 2.61 for Perl read out of bounds when a document names a crafted encoding map in the current working directory.\n\nXML::Parser is a Perl module for parsing XML documents.\n\nWhen a document's XML declaration names an encoding expat does not support, its map is loaded from a .enc file found through \@Encoding_Path. That list ends with the current working directory. convert_to_unicode uses prefix indexes and bytemap offsets from the file without bounds checks.\n\nAn attacker who supplies the document and can write a file into the parser's working directory can crash the process or read heap memory into the parsed character data.",
+          "distribution" => "XML-Parser",
+          "fixed_versions" => [
+            ">=2.61"
+          ],
+          "id" => "CPANSA-XML-Parser-2026-149992",
+          "references" => [
+            "https://github.com/cpan-authors/XML-Parser/pull/271",
+            "https://github.com/cpan-authors/XML-Parser/pull/295",
+            "https://github.com/cpan-authors/XML-Parser/pull/307",
+            "https://metacpan.org/release/TODDR/XML-Parser-2.61/changes",
+            "http://www.openwall.com/lists/oss-security/2026/12/12/1"
+          ],
+          "reported" => "2026-12-12",
+          "severity" => ""
         }
       ],
       "main_module" => "XML::Parser",
@@ -209507,6 +210606,10 @@ sub db {
         {
           "date" => "2026-09-24T14:01:48",
           "version" => "0.51"
+        },
+        {
+          "date" => "2026-12-13T18:11:03",
+          "version" => "0.52"
         }
       ]
     },
@@ -211591,6 +212694,366 @@ sub db {
         {
           "date" => "2026-07-13T16:45:15",
           "version" => "1.47"
+        }
+      ]
+    },
+    "YAML-Tiny" => {
+      "advisories" => [
+        {
+          "affected_versions" => [
+            "<1.77"
+          ],
+          "cves" => [
+            "CVE-2026-147192"
+          ],
+          "description" => "YAML::Tiny versions before 1.77 for Perl take quadratic time to load a value containing a long run of whitespace.\n\nYAML::Tiny reads and writes YAML files with as little code as possible.\n\nTrailing whitespace is stripped from each scalar value with s/\\s*\\z//. Because \\s* can match the empty string, the match is attempted at every offset, and inside a run of whitespace followed by another character each attempt scans the rest of the run before failing. The time grows with the square of the run's length.\n\nAn attacker who can supply a YAML document can exhaust CPU with a single long line.",
+          "distribution" => "YAML-Tiny",
+          "fixed_versions" => [
+            ">=1.77"
+          ],
+          "id" => "CPANSA-YAML-Tiny-2026-147192",
+          "references" => [
+            "https://github.com/Perl-Toolchain-Gang/YAML-Tiny/commit/625bd31b27159f9b56eaf4d106ec47f6ea76b128.patch",
+            "https://metacpan.org/release/ETHER/YAML-Tiny-1.77/changes",
+            "http://www.openwall.com/lists/oss-security/2026/12/09/14"
+          ],
+          "reported" => "2026-12-09",
+          "severity" => "medium"
+        }
+      ],
+      "main_module" => "YAML::Tiny",
+      "versions" => [
+        {
+          "date" => "2006-04-23T22:52:53",
+          "version" => "0.01"
+        },
+        {
+          "date" => "2006-04-25T18:47:38",
+          "version" => "0.02"
+        },
+        {
+          "date" => "2006-07-08T07:04:05",
+          "version" => "0.03"
+        },
+        {
+          "date" => "2006-07-08T12:13:46",
+          "version" => "0.04"
+        },
+        {
+          "date" => "2006-07-08T14:21:09",
+          "version" => "0.05"
+        },
+        {
+          "date" => "2006-08-23T18:09:03",
+          "version" => "0.10"
+        },
+        {
+          "date" => "2006-09-26T03:03:27",
+          "version" => "0.11"
+        },
+        {
+          "date" => "2007-01-13T12:59:34",
+          "version" => "0.90"
+        },
+        {
+          "date" => "2007-01-13T13:45:05",
+          "version" => "1.00"
+        },
+        {
+          "date" => "2007-01-13T17:11:47",
+          "version" => "1.01"
+        },
+        {
+          "date" => "2007-01-14T03:22:03",
+          "version" => "1.02"
+        },
+        {
+          "date" => "2007-01-14T03:33:35",
+          "version" => "1.03"
+        },
+        {
+          "date" => "2007-02-21T12:13:06",
+          "version" => "1.04"
+        },
+        {
+          "date" => "2007-05-09T08:49:50",
+          "version" => "1.05"
+        },
+        {
+          "date" => "2007-05-15T02:34:39",
+          "version" => "1.06"
+        },
+        {
+          "date" => "2007-05-15T09:21:02",
+          "version" => "1.07"
+        },
+        {
+          "date" => "2007-05-16T04:53:46",
+          "version" => "1.08"
+        },
+        {
+          "date" => "2007-05-21T07:40:25",
+          "version" => "1.09"
+        },
+        {
+          "date" => "2007-06-05T00:50:28",
+          "version" => "1.10"
+        },
+        {
+          "date" => "2007-06-05T04:29:10",
+          "version" => "1.11"
+        },
+        {
+          "date" => "2007-06-05T05:43:17",
+          "version" => "1.12"
+        },
+        {
+          "date" => "2007-07-09T11:54:23",
+          "version" => "1.13"
+        },
+        {
+          "date" => "2007-08-15T15:23:19",
+          "version" => "1.14"
+        },
+        {
+          "date" => "2007-10-22T05:24:36",
+          "version" => "1.16"
+        },
+        {
+          "date" => "2007-11-01T06:38:36",
+          "version" => "1.17"
+        },
+        {
+          "date" => "2007-11-17T01:40:12",
+          "version" => "1.19"
+        },
+        {
+          "date" => "2007-11-19T14:06:03",
+          "version" => "1.20"
+        },
+        {
+          "date" => "2007-12-06T02:39:42",
+          "version" => "1.21"
+        },
+        {
+          "date" => "2008-01-09T12:49:54",
+          "version" => "1.22_01"
+        },
+        {
+          "date" => "2008-01-10T12:29:26",
+          "version" => "1.23"
+        },
+        {
+          "date" => "2008-01-11T18:13:16",
+          "version" => "1.24_01"
+        },
+        {
+          "date" => "2008-01-13T19:02:11",
+          "version" => "1.25"
+        },
+        {
+          "date" => "2008-03-20T10:21:17",
+          "version" => "1.26"
+        },
+        {
+          "date" => "2008-03-30T16:26:05",
+          "version" => "1.27"
+        },
+        {
+          "date" => "2008-04-07T12:09:25",
+          "version" => "1.28_01"
+        },
+        {
+          "date" => "2008-04-11T21:56:56",
+          "version" => "1.29"
+        },
+        {
+          "date" => "2008-05-05T06:35:21",
+          "version" => "1.30"
+        },
+        {
+          "date" => "2008-05-08T04:21:38",
+          "version" => "1.31"
+        },
+        {
+          "date" => "2008-05-14T10:13:01",
+          "version" => "1.32"
+        },
+        {
+          "date" => "2008-11-19T11:08:55",
+          "version" => "1.34_01"
+        },
+        {
+          "date" => "2008-12-17T05:16:40",
+          "version" => "1.35"
+        },
+        {
+          "date" => "2009-01-06T14:11:16",
+          "version" => "1.36"
+        },
+        {
+          "date" => "2009-05-16T11:28:38",
+          "version" => "1.37"
+        },
+        {
+          "date" => "2009-05-16T17:04:12",
+          "version" => "1.38"
+        },
+        {
+          "date" => "2009-05-20T16:01:31",
+          "version" => "1.39"
+        },
+        {
+          "date" => "2009-07-31T11:41:07",
+          "version" => "1.40"
+        },
+        {
+          "date" => "2009-12-11T04:44:12",
+          "version" => "1.41"
+        },
+        {
+          "date" => "2010-06-25T06:09:00",
+          "version" => "1.42"
+        },
+        {
+          "date" => "2010-07-10T05:55:04",
+          "version" => "1.43"
+        },
+        {
+          "date" => "2010-08-08T14:03:58",
+          "version" => "1.44"
+        },
+        {
+          "date" => "2010-12-07T05:02:51",
+          "version" => "1.45_02"
+        },
+        {
+          "date" => "2010-12-16T03:08:32",
+          "version" => "1.46"
+        },
+        {
+          "date" => "2011-01-31T10:59:27",
+          "version" => "1.47"
+        },
+        {
+          "date" => "2011-02-01T00:01:48",
+          "version" => "1.48"
+        },
+        {
+          "date" => "2011-06-23T08:22:19",
+          "version" => "1.50"
+        },
+        {
+          "date" => "2012-03-11T00:40:41",
+          "version" => "1.51"
+        },
+        {
+          "date" => "2013-08-21T05:00:08",
+          "version" => "1.52"
+        },
+        {
+          "date" => "2013-08-21T05:24:51",
+          "version" => "1.53"
+        },
+        {
+          "date" => "2013-08-22T03:57:10",
+          "version" => "1.54"
+        },
+        {
+          "date" => "2013-09-19T04:10:05",
+          "version" => "1.55"
+        },
+        {
+          "date" => "2013-09-25T02:40:31",
+          "version" => "1.56"
+        },
+        {
+          "date" => "2014-01-30T22:14:43",
+          "version" => "1.57"
+        },
+        {
+          "date" => "2014-02-04T18:06:53",
+          "version" => "1.58"
+        },
+        {
+          "date" => "2014-02-06T03:12:55",
+          "version" => "1.59"
+        },
+        {
+          "date" => "2014-02-13T20:33:33",
+          "version" => "1.60"
+        },
+        {
+          "date" => "2014-02-24T17:01:00",
+          "version" => "1.61"
+        },
+        {
+          "date" => "2014-03-16T13:10:58",
+          "version" => "1.62"
+        },
+        {
+          "date" => "2014-06-11T22:01:18",
+          "version" => "1.63"
+        },
+        {
+          "date" => "2014-10-08T02:59:23",
+          "version" => "1.64"
+        },
+        {
+          "date" => "2015-03-13T23:03:52",
+          "version" => "1.65"
+        },
+        {
+          "date" => "2015-03-16T22:31:41",
+          "version" => "1.66"
+        },
+        {
+          "date" => "2015-05-12T00:12:12",
+          "version" => "1.67"
+        },
+        {
+          "date" => "2015-07-09T23:40:57",
+          "version" => "1.68"
+        },
+        {
+          "date" => "2015-07-26T00:53:21",
+          "version" => "1.69"
+        },
+        {
+          "date" => "2017-01-22T09:01:32",
+          "version" => "1.70"
+        },
+        {
+          "date" => "2017-02-04T05:44:40",
+          "version" => "1.71"
+        },
+        {
+          "date" => "2017-02-12T23:19:09",
+          "version" => "1.72"
+        },
+        {
+          "date" => "2018-02-21T21:10:56",
+          "version" => "1.73"
+        },
+        {
+          "date" => "2023-03-23T03:20:43",
+          "version" => "1.74"
+        },
+        {
+          "date" => "2024-12-15T21:25:17",
+          "version" => "1.75"
+        },
+        {
+          "date" => "2024-12-16T19:01:14",
+          "version" => "1.76"
+        },
+        {
+          "date" => "2026-12-08T19:13:34",
+          "version" => "1.77"
+        },
+        {
+          "date" => "2026-12-10T21:16:05",
+          "version" => "1.78"
         }
       ]
     },
@@ -220451,6 +221914,10 @@ sub db {
           "version" => "3.17"
         },
         {
+          "date" => "2026-12-12T12:35:32",
+          "version" => "3.18"
+        },
+        {
           "date" => "2002-03-05T00:00:00",
           "dual_lived" => 1,
           "perl_release" => "5.007003",
@@ -220459,7 +221926,7 @@ sub db {
         {
           "date" => "2002-07-19T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.008",
+          "perl_release" => "5.008000",
           "version" => "2.65"
         },
         {
@@ -226552,7 +228019,7 @@ sub db {
         {
           "date" => "2002-07-19T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.008",
+          "perl_release" => "5.008000",
           "version" => "1.33"
         },
         {
@@ -226624,13 +228091,13 @@ sub db {
         {
           "date" => "2024-04-27T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.03901",
+          "perl_release" => "5.039010",
           "version" => "5.01_01"
         },
         {
           "date" => "2024-06-09T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.04",
+          "perl_release" => "5.040000",
           "version" => "5.01_02"
         }
       ]
@@ -226663,11 +228130,11 @@ sub db {
     }
   },
   "meta" => {
-    "commit" => "925701dee406a019d7d77c51d15fb8f421e286f5",
-    "date" => "Tue Dec  8 02:59:30 2026",
-    "epoch" => 1796698770,
+    "commit" => "11543b5f8b47fbe2c3ab2840c416a7e6640639ab",
+    "date" => "Mon Dec 14 06:30:42 2026",
+    "epoch" => 1797229842,
     "generator" => "util/generate",
-    "repo" => "https://github.com/briandfoy/cpan-security-advisory.git"
+    "repo" => "https://github.com/briandfoy/cpan-security-advisory"
   },
   "module2dist" => {
     "APR" => "mod_perl",
@@ -226702,6 +228169,38 @@ sub db {
     "APR::UUID" => "mod_perl",
     "APR::Util" => "mod_perl",
     "APR::XSLoader" => "mod_perl",
+    "AWS::S3" => "AWS-S3",
+    "AWS::S3::Bucket" => "AWS-S3",
+    "AWS::S3::File" => "AWS-S3",
+    "AWS::S3::FileIterator" => "AWS-S3",
+    "AWS::S3::HTTPRequest" => "AWS-S3",
+    "AWS::S3::Owner" => "AWS-S3",
+    "AWS::S3::Request" => "AWS-S3",
+    "AWS::S3::Request::CreateBucket" => "AWS-S3",
+    "AWS::S3::Request::DeleteBucket" => "AWS-S3",
+    "AWS::S3::Request::DeleteFile" => "AWS-S3",
+    "AWS::S3::Request::DeleteMulti" => "AWS-S3",
+    "AWS::S3::Request::GetBucketAccessControl" => "AWS-S3",
+    "AWS::S3::Request::GetBucketLocationConstraint" => "AWS-S3",
+    "AWS::S3::Request::GetBucketPolicy" => "AWS-S3",
+    "AWS::S3::Request::GetFileContents" => "AWS-S3",
+    "AWS::S3::Request::GetFileInfo" => "AWS-S3",
+    "AWS::S3::Request::GetObjectAccessControl" => "AWS-S3",
+    "AWS::S3::Request::GetPreSignedUrl" => "AWS-S3",
+    "AWS::S3::Request::ListAllMyBuckets" => "AWS-S3",
+    "AWS::S3::Request::ListBucket" => "AWS-S3",
+    "AWS::S3::Request::SetBucketAccessControl" => "AWS-S3",
+    "AWS::S3::Request::SetBucketLocationConstraint" => "AWS-S3",
+    "AWS::S3::Request::SetBucketPolicy" => "AWS-S3",
+    "AWS::S3::Request::SetFileContents" => "AWS-S3",
+    "AWS::S3::Response" => "AWS-S3",
+    "AWS::S3::ResponseParser" => "AWS-S3",
+    "AWS::S3::Roles::Bucket" => "AWS-S3",
+    "AWS::S3::Roles::BucketAction" => "AWS-S3",
+    "AWS::S3::Roles::Request" => "AWS-S3",
+    "AWS::S3::Signer" => "AWS-S3",
+    "AWS::S3::Signer::V4" => "AWS-S3",
+    "AWS::S3::Types" => "AWS-S3",
     "Agni" => "PApp",
     "Agni::Callback" => "PApp",
     "Algorithm::AhoCorasick::XS" => "Algorithm-AhoCorasick-XS",
@@ -227910,10 +229409,22 @@ sub db {
     "CPAN::HTTP::Client" => "CPAN",
     "CPAN::HTTP::Credentials" => "CPAN",
     "CPAN::HandleConfig" => "CPAN",
+    "CPAN::InGit" => "CPAN-InGit",
+    "CPAN::InGit::Advisories" => "CPAN-InGit",
+    "CPAN::InGit::ArchiveLimit" => "CPAN-InGit",
+    "CPAN::InGit::ArchiveTree" => "CPAN-InGit",
+    "CPAN::InGit::DistTree" => "CPAN-InGit",
+    "CPAN::InGit::DownloadLimit" => "CPAN-InGit",
+    "CPAN::InGit::MirrorTree" => "CPAN-InGit",
+    "CPAN::InGit::MutableTree" => "CPAN-InGit",
+    "CPAN::InGit::MutableTree::_LimitedReader" => "CPAN-InGit",
+    "CPAN::InGit::Server" => "CPAN-InGit",
+    "CPAN::InGit::TerminalEscape" => "CPAN-InGit",
     "CPAN::Index" => "CPAN",
     "CPAN::InfoObj" => "CPAN",
     "CPAN::Kwalify" => "CPAN",
     "CPAN::LWP::UserAgent" => "CPAN",
+    "CPAN::Meta::YAML" => "CPAN-Meta-YAML",
     "CPAN::Mirrored::By" => "CPAN",
     "CPAN::Mirrors" => "CPAN",
     "CPAN::Module" => "CPAN",
@@ -229185,6 +230696,45 @@ sub db {
     "Data::Validate::IP" => "Data-Validate-IP",
     "DataDog::DogStatsd" => "DataDog-DogStatsd",
     "DataDog::DogStatsd::Helper" => "DataDog-DogStatsd",
+    "Date::Format" => "TimeDate",
+    "Date::Format::Generic" => "TimeDate",
+    "Date::Language" => "TimeDate",
+    "Date::Language::Afar" => "TimeDate",
+    "Date::Language::Amharic" => "TimeDate",
+    "Date::Language::Arabic" => "TimeDate",
+    "Date::Language::Austrian" => "TimeDate",
+    "Date::Language::Brazilian" => "TimeDate",
+    "Date::Language::Bulgarian" => "TimeDate",
+    "Date::Language::Chinese" => "TimeDate",
+    "Date::Language::Chinese_GB" => "TimeDate",
+    "Date::Language::Czech" => "TimeDate",
+    "Date::Language::Danish" => "TimeDate",
+    "Date::Language::Dutch" => "TimeDate",
+    "Date::Language::English" => "TimeDate",
+    "Date::Language::Finnish" => "TimeDate",
+    "Date::Language::French" => "TimeDate",
+    "Date::Language::Gedeo" => "TimeDate",
+    "Date::Language::German" => "TimeDate",
+    "Date::Language::Greek" => "TimeDate",
+    "Date::Language::Hungarian" => "TimeDate",
+    "Date::Language::Icelandic" => "TimeDate",
+    "Date::Language::Italian" => "TimeDate",
+    "Date::Language::Norwegian" => "TimeDate",
+    "Date::Language::Occitan" => "TimeDate",
+    "Date::Language::Oromo" => "TimeDate",
+    "Date::Language::Portuguese" => "TimeDate",
+    "Date::Language::Romanian" => "TimeDate",
+    "Date::Language::Russian" => "TimeDate",
+    "Date::Language::Russian_cp1251" => "TimeDate",
+    "Date::Language::Russian_koi8r" => "TimeDate",
+    "Date::Language::Sidama" => "TimeDate",
+    "Date::Language::Somali" => "TimeDate",
+    "Date::Language::Spanish" => "TimeDate",
+    "Date::Language::Swedish" => "TimeDate",
+    "Date::Language::Tigrinya" => "TimeDate",
+    "Date::Language::TigrinyaEritrean" => "TimeDate",
+    "Date::Language::TigrinyaEthiopian" => "TimeDate",
+    "Date::Language::Turkish" => "TimeDate",
     "Date::Manip" => "Date-Manip",
     "Date::Manip::Base" => "Date-Manip",
     "Date::Manip::DM5" => "Date-Manip",
@@ -229989,6 +231539,7 @@ sub db {
     "Date::Manip::TZ_Base" => "Date-Manip",
     "Date::Manip::TZdata" => "Date-Manip",
     "Date::Manip::Zones" => "Date-Manip",
+    "Date::Parse" => "TimeDate",
     "DateTime::Lite" => "DateTime-Lite",
     "DateTime::Lite::Duration" => "DateTime-Lite",
     "DateTime::Lite::Exception" => "DateTime-Lite",
@@ -230115,6 +231666,12 @@ sub db {
     "Dpkg::Vendor::Ubuntu" => "Dpkg",
     "Dpkg::Version" => "Dpkg",
     "Dwarf" => "Cmd-Dwarf",
+    "EV::ClickHouse" => "EV-ClickHouse",
+    "EV::ClickHouse::Error" => "EV-ClickHouse",
+    "EV::ClickHouse::Iterator" => "EV-ClickHouse",
+    "EV::ClickHouse::Pool" => "EV-ClickHouse",
+    "EV::ClickHouse::Streamer" => "EV-ClickHouse",
+    "EV::ClickHouse::_DurGuard" => "EV-ClickHouse",
     "EV::Hiredis" => "EV-Hiredis",
     "Elive" => "Elive",
     "Elive::Connection" => "Elive",
@@ -232630,6 +234187,14 @@ sub db {
     "Mojo::Message" => "Mojolicious",
     "Mojo::Message::Request" => "Mojolicious",
     "Mojo::Message::Response" => "Mojolicious",
+    "Mojo::OAuth2" => "Mojo-OAuth2",
+    "Mojo::OAuth2::Authorization" => "Mojo-OAuth2",
+    "Mojo::OAuth2::Error" => "Mojo-OAuth2",
+    "Mojo::OAuth2::Metadata" => "Mojo-OAuth2",
+    "Mojo::OAuth2::Tokens" => "Mojo-OAuth2",
+    "Mojo::OIDC" => "Mojo-OAuth2",
+    "Mojo::OIDC::Metadata" => "Mojo-OAuth2",
+    "Mojo::OIDC::Tokens" => "Mojo-OAuth2",
     "Mojo::Parameters" => "Mojolicious",
     "Mojo::Path" => "Mojolicious",
     "Mojo::Promise" => "Mojolicious",
@@ -235210,9 +236775,11 @@ sub db {
     "Tie::SubstrHash" => "perl",
     "Tie::Watch" => "Tk",
     "TiffFile" => "PDF-API2",
+    "Time::Zone" => "TimeDate",
     "Time::gmtime" => "perl",
     "Time::localtime" => "perl",
     "Time::tm" => "perl",
+    "TimeDate" => "TimeDate",
     "Tk" => "Tk",
     "Tk::Adjuster" => "Tk",
     "Tk::Adjuster::Item" => "Tk",
@@ -235751,6 +237318,7 @@ sub db {
     "Unicode::LineBreak" => "Unicode-LineBreak",
     "Unicode::UCD" => "perl",
     "UnicodeCD" => "perl",
+    "Uniform::HTMX" => "Uniform-HTMX",
     "User::grent" => "perl",
     "User::pwent" => "perl",
     "VMS::DCLsym" => "perl",
@@ -236105,6 +237673,7 @@ sub db {
     "YAML::Node" => "YAML",
     "YAML::Syck" => "YAML-Syck",
     "YAML::Tag" => "YAML",
+    "YAML::Tiny" => "YAML-Tiny",
     "YAML::Type::blessed" => "YAML",
     "YAML::Type::code" => "YAML",
     "YAML::Type::glob" => "YAML",
