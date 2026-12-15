@@ -77,7 +77,7 @@ jobs:
                     - windows-2025
         steps:
             - run: git config --global core.autocrlf false
-            - uses: actions/checkout@v5
+            - uses: actions/checkout@v6
             - name: git corrections
               run: |
                 git config --global --add safe.directory "%cd%"

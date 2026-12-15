@@ -89,7 +89,7 @@ jobs:
         container:
             image: ghcr.io/perlreview/5.${{ matrix.perl-version }}-modules-amd64
         steps:
-            - uses: actions/checkout@v5
+            - uses: actions/checkout@v6
             - name: git corrections
               run: |
                 git config --global --add safe.directory "$(pwd)"

@@ -39,7 +39,7 @@ jobs:
             RYL_ASSET: 'ryl-x86_64-unknown-linux-gnu.tar.gz'
             RYL_DIR: '/home/runner/.cache/ryl-bin'
         steps:
-            - uses: actions/checkout@v5
+            - uses: actions/checkout@v6
             - name: 'Restore ryl from cache'
               id: ryl-cache
               uses: actions/cache@v6
@@ -95,7 +95,7 @@ jobs:
         container:
             image: ghcr.io/perlreview/5.${{ matrix.perl-version }}-modules-amd64
         steps:
-            - uses: actions/checkout@v5
+            - uses: actions/checkout@v6
             - name: Load cache
               id: perl-modules-cache-restore
               uses: actions/cache/restore@v6

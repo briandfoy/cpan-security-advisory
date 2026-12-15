@@ -76,7 +76,7 @@ jobs:
         environment: automated_testing
         runs-on: macOS-latest
         steps:
-            - uses: actions/checkout@v5
+            - uses: actions/checkout@v6
             - name: git corrections
               run: |
                 git config --global --add safe.directory "$(pwd)"

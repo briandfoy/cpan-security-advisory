@@ -60,7 +60,7 @@ jobs:
         container:
             image: perl:${{ matrix.perl-version }}
         steps:
-            - uses: actions/checkout@v5
+            - uses: actions/checkout@v6
             - name: setup platform
               run: |
                 apt-get -y update
