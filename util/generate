@@ -641,7 +641,7 @@ sub stringify_data ( $db, $package ) {
 		which allow you to verify that the archive file you have was made from
 		the official repo.
 
-		You need a GitHub account and the L<gh tool|https://github.com/larsks/ghcli>.
+		You need a GitHub account and the L<gh tool|https://github.com/cli/cli>.
 
 			# download the distro file from GitHub, MetaCPAN, or a CPAN mirror
 			\$ gh auth login
