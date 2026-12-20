@@ -21,6 +21,27 @@ advisories:
   - https://metacpan.org/release/BRONG/Mail-DKIM2-0.35/changes
   reported: 2026-12-14
   severity: medium
+- affected_versions:
+  - '>=0.20,<0.35'
+  cves:
+  - CVE-2026-129848
+  description: |-
+    Mail::DKIM2 versions from 0.20 before 0.35 for Perl allow CPU exhaustion via long runs of white space inside DKIM2 tag values in split_tag_list.
+
+    Mail::DKIM2 signs and verifies email with DKIM2.
+
+    The tag-list parser trims a value's trailing white space with a regular expression that takes quadratic time in a run of white space inside the value. The run can be built from folded lines, so no single line is long. The verifier parses DKIM2-Signature and Message-Instance fields while it reads the header section, before any signature or key check.
+
+    Any sender can make verification of one message take minutes of CPU time.
+  fixed_versions:
+  - '>=0.35'
+  github_security_advisory:
+  - GHSA-7w8c-vw58-fpwv
+  id: CPANSA-Mail-DKIM2-2026-129848
+  references:
+  - https://metacpan.org/release/BRONG/Mail-DKIM2-0.35/changes
+  reported: 2026-12-14
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: Mail-DKIM2
