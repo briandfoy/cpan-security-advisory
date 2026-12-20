@@ -1,0 +1,30 @@
+---
+advisories:
+- affected_versions:
+  - <2026.12.13
+  cves:
+  - CVE-2026-149265
+  description: |-
+    ClearPress versions before 2026.12.13 for Perl generate a standalone server that allows path traversal by removing "../" from the request path in a single pass.
+
+    ClearPress is a web application framework.
+
+    The clearpress script writes a standalone development server into each application it creates. The server maps the request path under htdocs and removes "../" with one substitution, so "....//" becomes "../", and serves the result if it is a regular file. It listens on all interfaces. The GrandKids example in the distribution has the same code.
+
+    A remote attacker can read files outside htdocs that the server user can read, such as the application's data/config.ini with its database credentials.
+  fixed_versions:
+  - '>=2026.12.13'
+  github_security_advisory:
+  - GHSA-3q99-q445-wh87
+  id: CPANSA-ClearPress-2026-149265
+  references:
+  - https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch
+  - https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes
+  reported: 2026-12-14
+  severity: high
+cpansa_version: 2
+darkpan: ~
+distribution: ClearPress
+last_checked: 1797733099
+latest_version: v2026.12.13
+metacpan: https://metacpan.org/pod/ClearPress
