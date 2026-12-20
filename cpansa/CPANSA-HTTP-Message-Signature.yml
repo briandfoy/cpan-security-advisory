@@ -109,6 +109,28 @@ advisories:
   - https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.1/changes
   reported: 2026-12-09
   severity: ''
+- affected_versions:
+  - '>=0.1.0,<0.2.4'
+  cves:
+  - CVE-2026-154239
+  description: |-
+    HTTP::Message::Signature versions from 0.1.0 before 0.2.4 for Perl let one request choose the signature label verified for later requests that share an options hash.
+
+    HTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).
+
+    When the options hash passed to verify or check_signature has no label, the first label in the request's Signature-Input header is written into it. An application that reuses one hash across requests checks every later request against the stored label.
+
+    A remote client without a valid signature can set the stored label so that validly signed requests from other clients are refused.
+  fixed_versions:
+  - '>=0.2.4'
+  github_security_advisory:
+  - GHSA-4v67-9gx4-5v4r
+  id: CPANSA-HTTP-Message-Signature-2026-154239
+  references:
+  - https://github.com/robrwo/perl-HTTP-Message-Signature/commit/3a267d3b600806010f2f55eced9c3456afd412e3.patch
+  - https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.4/changes
+  reported: 2026-12-16
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: HTTP-Message-Signature
