@@ -42,6 +42,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
   reported: 2026-12-15
   severity: medium
+- affected_versions:
+  - <0.5.0
+  cves:
+  - CVE-2026-149854
+  description: |-
+    Cookie versions before 0.5.0 for Perl send a cookie value unencrypted when both sign and encrypt are enabled.
+
+    Cookie represents an HTTP cookie, with optional signing or encryption of its value.
+
+    as_string checks the sign option first and the encrypt option only otherwise. With both set, the value is emitted in cleartext with a signature appended, and no warning is given.
+
+    A value the application meant to encrypt is readable by the client and by anything that records the Set-Cookie header.
+  fixed_versions:
+  - '>=0.5.0'
+  github_security_advisory:
+  - GHSA-cwxv-g9r3-q985
+  id: CPANSA-Cookie-2026-149854
+  references:
+  - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
+  reported: 2026-12-15
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: Cookie
