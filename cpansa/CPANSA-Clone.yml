@@ -112,6 +112,27 @@ advisories:
   - https://metacpan.org/release/ATOOMIC/Clone-0.53/changes
   reported: 2026-12-16
   severity: critical
+- affected_versions:
+  - '>=0.48_07,<0.52'
+  cves:
+  - CVE-2026-151076
+  description: |-
+    Clone versions from 0.48_07 before 0.52 for Perl corrupt hash keys containing non-ASCII bytes when cloning a threads::shared hash.
+
+    Clone recursively copies Perl data structures.
+
+    clone copies a threads::shared hash by iterating it through its tie, where each entry holds its key as a scalar. It tests the entry with HeKUTF8, which reads a byte of the key length in place of the key's flags. On little-endian platforms the test is always true, so every key is stored as UTF-8 without converting its bytes. From version 0.50 the same applies to a tied hash nested past the recursion limit.
+
+    In the copy, a byte-string key with non-ASCII bytes becomes a different key if those bytes are valid UTF-8, and malformed UTF-8 if not. Lookups by the original keys miss, distinct keys can merge, and a malformed key may be read past its end.
+  fixed_versions:
+  - '>=0.52'
+  github_security_advisory: []
+  id: CPANSA-Clone-2026-151076
+  references:
+  - https://github.com/cpan-authors/Clone/commit/fab64f887154d9798632cf29161db171368dd120.patch
+  - https://metacpan.org/release/ATOOMIC/Clone-0.52/changes
+  reported: 2026-12-15
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: Clone
