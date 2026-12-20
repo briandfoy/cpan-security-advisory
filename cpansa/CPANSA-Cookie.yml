@@ -84,6 +84,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
   reported: 2026-12-15
   severity: high
+- affected_versions:
+  - <0.5.0
+  cves:
+  - CVE-2026-149865
+  description: |-
+    Cookie::Jar versions before 0.5.0 for Perl accept a Domain attribute for another registrable domain because its dots are matched as regex wildcards.
+
+    Cookie::Jar is a cookie jar for HTTP servers and clients.
+
+    extract accepts a Domain attribute when the request host ends with it, but interpolates the attribute into the regular expression unescaped, so each dot matches any character. A response from www.bank-co.uk with Domain=bank.co.uk passes the check.
+
+    A site whose host name differs from another domain only at a dot position can set cookies that the jar sends to that domain.
+  fixed_versions:
+  - '>=0.5.0'
+  github_security_advisory:
+  - GHSA-mqww-vhgv-3c66
+  id: CPANSA-Cookie-2026-149865
+  references:
+  - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
+  reported: 2026-12-15
+  severity: critical
 cpansa_version: 2
 darkpan: ~
 distribution: Cookie
