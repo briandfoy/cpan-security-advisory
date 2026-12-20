@@ -20,6 +20,27 @@ advisories:
   - https://metacpan.org/release/ATOOMIC/Clone-0.53/changes
   reported: 2026-12-16
   severity: low
+- affected_versions:
+  - '>=0.48_02,<0.53'
+  cves:
+  - CVE-2026-151082
+  description: |-
+    Clone versions from 0.48_02 before 0.53 for Perl leak memory when cloning data with weak reference cycles dies part way.
+
+    Clone recursively copies Perl data structures.
+
+    clone makes each weak reference in the copy strong and weakens them all once the copy is complete. If the clone dies part way, for example in a tied FETCH, that step never runs, so a cycle that is weak in the source is strong in the partial copy and is never freed.
+
+    Each failed clone leaks its partial copy, so repeated failures can grow memory without bound.
+  fixed_versions:
+  - '>=0.53'
+  github_security_advisory: []
+  id: CPANSA-Clone-2026-151082
+  references:
+  - https://github.com/cpan-authors/Clone/commit/60221640fcd0379ec1fbf79b6bdd4134324b2713.patch
+  - https://metacpan.org/release/ATOOMIC/Clone-0.53/changes
+  reported: 2026-12-16
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: Clone
