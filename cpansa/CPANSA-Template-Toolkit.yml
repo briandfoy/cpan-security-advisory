@@ -74,6 +74,28 @@ advisories:
   - https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes
   reported: 2026-12-18
   severity: ''
+- affected_versions:
+  - <3.107
+  cves:
+  - CVE-2026-155036
+  description: |-
+    Template::Plugin::String versions before 3.107 for Perl allow request data passed to String() to select output filters that run code.
+
+    Template::Plugin::String provides an object interface for string manipulation in templates.
+
+    When the value passed to String() is a hash reference, the plugin reads it as its configuration, including the filter option that sets output filters. Request data shaped as a hash, such as a decoded JSON field, can select the evaltt, perl or redirect filter, which is applied when the string is rendered.
+
+    An attacker can run template code with access to the application's template variables, write files through redirect where OUTPUT_PATH is set, or run Perl where EVAL_PERL is enabled.
+  fixed_versions:
+  - '>=3.107'
+  github_security_advisory:
+  - GHSA-qqrx-h6jx-7v26
+  id: CPANSA-Template-Toolkit-2026-155036
+  references:
+  - https://github.com/abw/Template2/commit/f0cecab6e6e92ff1074ca6b930fcb0357d252962.patch
+  - https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes
+  reported: 2026-12-18
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: Template-Toolkit
