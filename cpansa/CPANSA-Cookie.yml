@@ -21,6 +21,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
   reported: 2026-12-15
   severity: critical
+- affected_versions:
+  - <0.5.0
+  cves:
+  - CVE-2026-149851
+  description: |-
+    Cookie versions before 0.5.0 for Perl strip the __Host- and __Secure- prefixes from cookie names, removing the protection they provide.
+
+    Cookie represents an HTTP cookie, with optional signing or encryption of its value.
+
+    The name setter removes a leading __Secure- or __Host- from the name and sets the Secure attribute, plus a default Path of / for __Host-. A cookie created as __Host-sid is sent to the browser as sid, so the browser does not apply the prefix rules. A received __Host-sid cookie is stored as sid.
+
+    A cookie the application meant to protect with a prefix can be overwritten from a sibling subdomain, and the application cannot tell a prefixed cookie from an unprefixed one of the same name.
+  fixed_versions:
+  - '>=0.5.0'
+  github_security_advisory:
+  - GHSA-v7rq-p353-x63v
+  id: CPANSA-Cookie-2026-149851
+  references:
+  - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
+  reported: 2026-12-15
+  severity: medium
 cpansa_version: 2
 darkpan: ~
 distribution: Cookie
