@@ -156,6 +156,28 @@ advisories:
   - https://www.cve.org/CVERecord?id=CVE-2026-147788
   reported: 2026-12-16
   severity: medium
+- affected_versions:
+  - '>=0.2.1,<0.2.4'
+  cves:
+  - CVE-2026-154241
+  description: |-
+    HTTP::Message::Signature versions from 0.2.1 before 0.2.4 for Perl accept an expired signature when its label is not the first in the Signature-Input header.
+
+    HTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).
+
+    check_signature reads the expires parameter from the first Signature-Input member, not from the member for the label being verified. A client can place a member without an expires parameter in front of an expired signature, and the expiry test passes.
+
+    An attacker holding a captured signed request can replay it after its signature has expired.
+  fixed_versions:
+  - '>=0.2.4'
+  github_security_advisory:
+  - GHSA-jf3p-hw5j-jw9p
+  id: CPANSA-HTTP-Message-Signature-2026-154241
+  references:
+  - https://github.com/robrwo/perl-HTTP-Message-Signature/commit/7724cc1d4c250224cd8083b0afa8ad2d2ca1a277.patch
+  - https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.4/changes
+  reported: 2026-12-16
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: HTTP-Message-Signature
