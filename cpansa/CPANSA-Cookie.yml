@@ -1,0 +1,29 @@
+---
+advisories:
+- affected_versions:
+  - <0.5.0
+  cves:
+  - CVE-2026-149853
+  description: |-
+    Cookie versions before 0.5.0 for Perl encrypt cookie values without authentication, allowing a client to alter the decrypted value.
+
+    Cookie represents an HTTP cookie, with optional signing or encryption of its value.
+
+    With encrypt enabled, as_string emits the CBC ciphertext with no integrity check, and decrypt returns whatever the ciphertext decrypts to. Only a padding error is detected. Flipping bits in one ciphertext block changes the same bits in the next plaintext block.
+
+    A client who knows the layout of its own cookie value can change part of it without the key, for example a role or a user ID.
+  fixed_versions:
+  - '>=0.5.0'
+  github_security_advisory:
+  - GHSA-9v77-9c24-5gwv
+  id: CPANSA-Cookie-2026-149853
+  references:
+  - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
+  reported: 2026-12-15
+  severity: critical
+cpansa_version: 2
+darkpan: ~
+distribution: Cookie
+last_checked: 1797733076
+latest_version: '0.005001'
+metacpan: https://metacpan.org/pod/Cookie
