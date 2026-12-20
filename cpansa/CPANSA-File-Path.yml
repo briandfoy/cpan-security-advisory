@@ -190,6 +190,28 @@ advisories:
   - https://metacpan.org/release/JKEENAN/File-Path-2.21/changes
   reported: 2026-12-14
   severity: medium
+- affected_versions:
+  - <2.21
+  cves:
+  - CVE-2026-139842
+  description: |-
+    File::Path versions before 2.21 for Perl allow CPU and memory exhaustion via a long path of many components in make_path.
+
+    File::Path creates and removes directory trees.
+
+    For a missing directory, make_path and mkpath recurse on the parent before calling mkdir, and every level holds its own copy of the path. A path longer than the system allows fails every lookup, so the recursion runs once per component before the first mkdir fails. CPU time and memory grow with the square of the path length.
+
+    An attacker who can supply a path to make_path can exhaust CPU and memory with a single long path.
+  fixed_versions:
+  - '>=2.21'
+  github_security_advisory:
+  - GHSA-wqr5-phwc-c3cr
+  id: CPANSA-File-Path-2026-139842
+  references:
+  - https://github.com/jkeenan/File-Path/commit/a9e666e9cd563a8442622f6642f6900ffbecf000.patch
+  - https://metacpan.org/release/JKEENAN/File-Path-2.21/changes
+  reported: 2026-12-14
+  severity: medium
 cpansa_version: 2
 distribution: File-Path
 last_checked: 1749751661
