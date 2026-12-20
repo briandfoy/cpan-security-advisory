@@ -189,6 +189,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
   reported: 2026-12-15
   severity: high
+- affected_versions:
+  - <0.5.0
+  cves:
+  - CVE-2026-149860
+  description: |-
+    Cookie::Domain versions before 0.5.0 for Perl load the public suffix list from a cache file in the shared temporary directory without checking its owner.
+
+    Cookie::Domain looks up domain names in the Public Suffix List.
+
+    The public suffix list is cached in public_suffix.json in the system temporary directory. load uses that file whenever it exists, without checking its owner or permissions, and judges its age from a timestamp inside the file. Cookie::Jar consults the list to decide which Domain attributes to accept.
+
+    A local user who creates the file first controls the list for every other user. Removing a suffix such as co.uk makes their jars accept a cookie for that whole suffix and send it to unrelated sites.
+  fixed_versions:
+  - '>=0.5.0'
+  github_security_advisory:
+  - GHSA-2qfq-9qrh-m5mf
+  id: CPANSA-Cookie-2026-149860
+  references:
+  - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
+  reported: 2026-12-15
+  severity: medium
 cpansa_version: 2
 darkpan: ~
 distribution: Cookie
