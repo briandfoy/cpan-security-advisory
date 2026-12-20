@@ -67,6 +67,31 @@ advisories:
   - http://seclists.org/fulldisclosure/2018/Dec/44
   reported: 2019-01-02
   severity: ~
+- affected_versions:
+  - '>=13.20,<13.68'
+  cves:
+  - CVE-2026-151084
+  description: |-
+    Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags.
+
+    Image::ExifTool reads and writes meta information.
+
+    GetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF tag 0x9999 (XiaomiSettings).
+
+    SetNewValuesFromFile, which serves exiftool -tagsFromFile and tag redirections, enables Struct by default.
+
+    An attacker who supplies an image or JSON file can run arbitrary Perl code as the user who copies its tags or reads it with the Struct option.
+  fixed_versions:
+  - '>=13.68'
+  github_security_advisory:
+  - GHSA-5w7m-q5vw-rhm2
+  id: CPANSA-Image-ExifTool-2026-151084
+  references:
+  - https://metacpan.org/release/EXIFTOOL/Image-ExifTool-13.68/changes
+  - https://metacpan.org/release/EXIFTOOL/Image-ExifTool-13.68/diff/EXIFTOOL/Image-ExifTool-13.66#lib/Image/ExifTool.pm
+  - http://www.openwall.com/lists/oss-security/2026/12/13/3
+  reported: 2026-12-13
+  severity: critical
 cpansa_version: 2
 distribution: Image-ExifTool
 last_checked: 1793539851
