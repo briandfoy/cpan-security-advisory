@@ -19,6 +19,28 @@ advisories:
   - https://metacpan.org/release/BINGOS/Module-Load-0.22/diff/BINGOS/Module-Load-0.20/lib/Module/Load.pm
   reported: 2026-07-07
   severity: ~
+- affected_versions:
+  - <0.40
+  cves:
+  - CVE-2026-151128
+  description: |-
+    Module::Load versions before 0.40 for Perl allow code injection through the package, module and import names passed to load_remote and autoload_remote.
+
+    Module::Load loads modules and files at runtime.
+
+    Both functions build a Perl statement from these values and run it with a string eval. Nothing checks them, so a semicolon in the package name, a single quote in the module name or a slash in an import name ends the surrounding syntax, and the rest of the value runs as code.
+
+    An attacker who can choose any of these values can run arbitrary Perl code in the process.
+  fixed_versions:
+  - '>=0.40'
+  github_security_advisory:
+  - GHSA-j9g7-9ww9-g67w
+  id: CPANSA-Module-Load-2026-151128
+  references:
+  - https://github.com/jib/module-load/commit/bbffd45e84e217201414ddf382af1766fdff2684.patch
+  - https://metacpan.org/release/BINGOS/Module-Load-0.40/changes
+  reported: 2026-12-14
+  severity: critical
 cpansa_version: 2
 darkpan: ~
 distribution: Module-Load
