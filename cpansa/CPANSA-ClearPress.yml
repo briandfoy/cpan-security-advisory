@@ -88,6 +88,28 @@ advisories:
   - https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes
   reported: 2026-12-14
   severity: high
+- affected_versions:
+  - <2026.12.13
+  cves:
+  - CVE-2026-149263
+  description: |-
+    ClearPress::authenticator::session versions before 2026.12.13 for Perl do not authenticate session tokens, allowing a user to change the username in their own token.
+
+    ClearPress is a web application framework.
+
+    A session token is the CBC-mode encryption of a YAML dump of the user's details, and decode_token decrypts and parses it with no integrity check. The login script shipped with ClearPress puts the username and password in the token, so a user knows the plaintext of their own token. Appending ciphertext blocks that decrypt to a second username line makes the parser return that username instead. Only the last appended block decrypts to chosen text, which limits the new username to a few characters, such as root.
+
+    An authenticated user can become another user without knowing the session key, even when the application sets its own.
+  fixed_versions:
+  - '>=2026.12.13'
+  github_security_advisory:
+  - GHSA-f55v-6c4g-vwj2
+  id: CPANSA-ClearPress-2026-149263
+  references:
+  - https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch
+  - https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes
+  reported: 2026-12-14
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: ClearPress
