@@ -147,6 +147,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
   reported: 2026-12-15
   severity: high
+- affected_versions:
+  - <0.5.0
+  cves:
+  - CVE-2026-149863
+  description: |-
+    Cookie::Jar versions before 0.5.0 for Perl leave a readable copy of the browser cookie database in the temporary directory when load_as_mozilla uses the sqlite3 binary.
+
+    Cookie::Jar is a cookie jar for HTTP servers and clients.
+
+    load_as_mozilla first copies the browser's cookie database to a new file in the system temporary directory, created with default permissions. The copy is removed only after a successful read through DBI. It is left in place when the sqlite3 command-line program is used or the DBI read fails.
+
+    Other local users can read the importing user's browser cookies from the copy, even when the original database is private.
+  fixed_versions:
+  - '>=0.5.0'
+  github_security_advisory:
+  - GHSA-px7p-57vp-4jfw
+  id: CPANSA-Cookie-2026-149863
+  references:
+  - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
+  reported: 2026-12-15
+  severity: medium
 cpansa_version: 2
 darkpan: ~
 distribution: Cookie
