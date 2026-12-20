@@ -1,0 +1,56 @@
+---
+advisories:
+- affected_versions:
+  - <3.107
+  cves:
+  - CVE-2026-155046
+  description: |-
+    Template::Stash::XS versions before 3.107 for Perl write below the Perl argument stack when method calls fail during a dotted variable lookup.
+
+    Template::Stash::XS is the default XS implementation of the Template Toolkit variable store.
+
+    When a method call made during a lookup dies and the stash treats the error as a missing method, it pops a value the failed call never left on the stack. Each such failure lowers the stack pointer by one slot. A long dotted variable over objects whose methods fail this way moves it below the start of the stack, and later pushes write there.
+
+    For long method names the error text the stash compares against is truncated before the package name, so Perl's own missing-method error from an AUTOLOAD that delegates to another object also matches.
+
+    A template that looks up such a variable corrupts memory in the rendering process, which can crash it.
+  fixed_versions:
+  - '>=3.107'
+  github_security_advisory:
+  - GHSA-x29g-9px5-f73r
+  id: CPANSA-Template-Toolkit-2026-155046
+  references:
+  - https://github.com/abw/Template2/commit/e209a2635c2ebc079736d64aaea02a5fca569947.patch
+  - https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes
+  reported: 2026-12-18
+  severity: ''
+- affected_versions:
+  - <3.107
+  cves:
+  - CVE-2026-155034
+  description: |-
+    Template::Stash::XS versions before 3.107 for Perl read freed memory when code run during a variable lookup frees the value being read.
+
+    Template::Stash::XS is the default XS implementation of the Template Toolkit variable store.
+
+    A lookup can run Perl code, such as an overloaded key object or a code reference in the stash, and that code can free the value being read. The XS stash takes a key's string before its overload code runs, and uses a hash slice's hash, the intermediate values of a dotted variable and the list join separator without holding a reference to them.
+
+    Reading freed or out-of-bounds memory can crash the rendering process.
+  fixed_versions:
+  - '>=3.107'
+  github_security_advisory:
+  - GHSA-w2xr-7x93-9634
+  id: CPANSA-Template-Toolkit-2026-155034
+  references:
+  - https://github.com/abw/Template2/commit/7ffb53cba3c5de55d875d79331be37d4bbab6bcb.patch
+  - https://github.com/abw/Template2/commit/aa3d8ecc1368a8ad27b96538769198739ceee4d4.patch
+  - https://github.com/abw/Template2/commit/d3770d605bfedad7aa912af516d81c6e1b476259.patch
+  - https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes
+  reported: 2026-12-18
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: Template-Toolkit
+last_checked: 1797733786
+latest_version: '3.107'
+metacpan: https://metacpan.org/pod/Template::Toolkit
