@@ -105,6 +105,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
   reported: 2026-12-15
   severity: critical
+- affected_versions:
+  - <0.5.0
+  cves:
+  - CVE-2026-149858
+  description: |-
+    Cookie::Jar versions before 0.5.0 for Perl allow a site to plant cookies for other domains via line breaks in cookie values written by save_as_lwp.
+
+    Cookie::Jar is a cookie jar for HTTP servers and clients.
+
+    extract URI-decodes cookie values, so %0A becomes a line break. save_as_lwp writes the value without escaping it, and load_as_lwp reads every line starting with Set-Cookie3 as a cookie record. A value containing a line break followed by a Set-Cookie3 line adds a record with any domain.
+
+    After the jar is saved in LWP format and reloaded, it sends the attacker's cookie to the other site.
+  fixed_versions:
+  - '>=0.5.0'
+  github_security_advisory:
+  - GHSA-fwqv-6mw4-5fx8
+  id: CPANSA-Cookie-2026-149858
+  references:
+  - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
+  reported: 2026-12-15
+  severity: critical
 cpansa_version: 2
 darkpan: ~
 distribution: Cookie
