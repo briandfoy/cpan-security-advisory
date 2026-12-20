@@ -254,6 +254,28 @@ advisories:
   - https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes
   reported: 2026-12-18
   severity: ''
+- affected_versions:
+  - <3.107
+  cves:
+  - CVE-2026-155045
+  description: |-
+    Template::Context versions before 3.107 for Perl let a filter alias defined by one template replace the html filter in later requests.
+
+    Template::Context is the runtime context in which templates are processed.
+
+    A FILTER directive with an alias, such as FILTER html = trim, stores the alias in the context's filter cache. The cache lives as long as the Template object and is not reset between process() calls, so every later template rendered by that object gets trim wherever it uses the html filter.
+
+    A template author can turn off HTML escaping in pages later rendered by the same Template object, including other users' pages, causing cross-site scripting.
+  fixed_versions:
+  - '>=3.107'
+  github_security_advisory:
+  - GHSA-hhcx-9g37-v397
+  id: CPANSA-Template-Toolkit-2026-155045
+  references:
+  - https://github.com/abw/Template2/commit/081b1d42476ef5dc6d6465b7eacbf545475a7517.patch
+  - https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes
+  reported: 2026-12-18
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: Template-Toolkit
