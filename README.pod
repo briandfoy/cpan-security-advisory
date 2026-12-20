@@ -82,7 +82,7 @@ module and only want to run the tests without installing anything.
 
 =head2 Source location
 
-The meta data, such as the source repository and bug tracker, is in
+The metadata, such as the source repository and bug tracker, are in
 I<Makefile.PL> or the I<META.*> files it creates. You can find that on
 those CPAN web interfaces, but you can also look at files directly in
 the source repository: L<https://github.com/briandfoy/cpan-security-advisory>
