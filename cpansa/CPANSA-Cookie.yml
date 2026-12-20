@@ -295,6 +295,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
   reported: 2026-12-15
   severity: medium
+- affected_versions:
+  - <0.5.0
+  cves:
+  - CVE-2026-149852
+  description: |-
+    Cookie versions before 0.5.0 for Perl encrypt cookie values with a key and IV reduced to 16 possible values each.
+
+    Cookie represents an HTTP cookie, with optional signing or encryption of its value.
+
+    The encryption key and IV are built with pack('H' x N, ...), which takes one list item per H. Only four bits derived from the first byte of the key are used and the remaining bytes are zero, and likewise for the IV, so every key becomes one of 16 and every IV one of 16. The same construction keys encrypted jar files in Cookie::Jar.
+
+    An attacker who sees one encrypted cookie can recover its value in at most 256 trial decryptions, and can encrypt chosen values that decrypt returns.
+  fixed_versions:
+  - '>=0.5.0'
+  github_security_advisory:
+  - GHSA-95mm-v2rh-9mwj
+  id: CPANSA-Cookie-2026-149852
+  references:
+  - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
+  reported: 2026-12-15
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: Cookie
