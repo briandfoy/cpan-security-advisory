@@ -1,0 +1,31 @@
+---
+advisories:
+- affected_versions:
+  - <0.17032
+  cves:
+  - CVE-2026-119252
+  description: |-
+    Error versions before 0.17032 for Perl allow CPU exhaustion via quadratic regex backtracking on the exception message in Error::Simple new.
+
+    Error provides object-oriented exception handling with try and catch blocks.
+
+    The constructor removes a trailing "at FILE line N" from the message with a regular expression that also accepts a filehandle name after the line number. A message that repeats the start of such a suffix, up to the "<" of the filehandle name, is rescanned to its end from each repeat, which takes time quadratic in the message length. The constructor runs for each Error::Simple thrown and for each plain string die inside a try block.
+
+    An attacker who can place text in an exception message can make each exception take seconds of CPU time.
+  fixed_versions:
+  - '>=0.17032'
+  github_security_advisory:
+  - GHSA-2hx6-696g-xg37
+  id: CPANSA-Error-2026-119252
+  references:
+  - https://github.com/shlomif/perl-error.pm/commit/07bb5ecf3bdfbe260e2ca3a7d1c504b41f705dd7.patch
+  - https://metacpan.org/release/SHLOMIF/Error-0.17032/changes
+  - http://www.openwall.com/lists/oss-security/2026/12/15/5
+  reported: 2026-12-15
+  severity: high
+cpansa_version: 2
+darkpan: ~
+distribution: Error
+last_checked: 1797733130
+latest_version: '0.17032'
+metacpan: https://metacpan.org/pod/Error
