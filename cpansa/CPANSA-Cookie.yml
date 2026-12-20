@@ -210,6 +210,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
   reported: 2026-12-15
   severity: medium
+- affected_versions:
+  - <0.5.0
+  cves:
+  - CVE-2026-149859
+  description: |-
+    Cookie::Jar versions before 0.5.0 for Perl import a cookie under another domain when load_as_mozilla uses the sqlite3 binary and a value contains a "|".
+
+    Cookie::Jar is a cookie jar for HTTP servers and clients.
+
+    When load_as_mozilla reads the browser database through the sqlite3 command-line program, it asks for "|" as the column separator and splits each output line on it. A "|" inside a cookie value shifts the columns that follow, so the rest of the value is read as the host, path and other fields. This path is used when the sqlite option is given or the DBI path fails.
+
+    A site whose cookie is in the imported database can add a cookie for another domain to the jar, which then sends it there.
+  fixed_versions:
+  - '>=0.5.0'
+  github_security_advisory:
+  - GHSA-h8jq-gj6j-6g35
+  id: CPANSA-Cookie-2026-149859
+  references:
+  - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
+  reported: 2026-12-15
+  severity: medium
 cpansa_version: 2
 darkpan: ~
 distribution: Cookie
