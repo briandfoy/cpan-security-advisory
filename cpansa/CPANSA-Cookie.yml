@@ -63,6 +63,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
   reported: 2026-12-15
   severity: high
+- affected_versions:
+  - <0.5.0
+  cves:
+  - CVE-2026-149861
+  description: |-
+    Cookie versions before 0.5.0 for Perl allow cookie attribute injection via path and domain, and HTTP header injection via same_site.
+
+    Cookie represents an HTTP cookie, with optional signing or encryption of its value.
+
+    as_string writes the domain and path into the Set-Cookie value without validation, so a ";" in either adds attributes. It accepts a same_site value that only starts with lax, strict or none, so the rest of the value, line breaks included, is written too. The uri method copies a URL's path into path unchanged.
+
+    An attacker who can influence these fields can retarget the cookie, for example by adding a Domain attribute, or add response headers through same_site.
+  fixed_versions:
+  - '>=0.5.0'
+  github_security_advisory:
+  - GHSA-gh9r-5w5v-8x46
+  id: CPANSA-Cookie-2026-149861
+  references:
+  - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
+  reported: 2026-12-15
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: Cookie
