@@ -154,6 +154,26 @@ advisories:
   - https://metacpan.org/release/ATOOMIC/Clone-0.53/changes
   reported: 2026-12-16
   severity: critical
+- affected_versions:
+  - '>=0.48_02,<0.53'
+  cves:
+  - CVE-2026-151081
+  description: |-
+    Clone versions from 0.48_02 before 0.53 for Perl loop until memory is exhausted when cloning a threads::shared hash that refers to itself.
+
+    Clone recursively copies Perl data structures.
+
+    clone reads threads::shared data through its tie, and each read of a shared reference returns a new proxy. Copied data is recorded by address, so a shared hash met again is never recognised and a cycle through shared data is followed without end.
+  fixed_versions:
+  - '>=0.53'
+  github_security_advisory: []
+  id: CPANSA-Clone-2026-151081
+  references:
+  - https://github.com/cpan-authors/Clone/commit/4098992e7899418318bc654b0f1ba618f54b3784.patch
+  - https://github.com/cpan-authors/Clone/commit/8eb659c4a14d43fdf2bb8242c85e01094f9b255f.patch
+  - https://metacpan.org/release/ATOOMIC/Clone-0.53/changes
+  reported: 2026-12-16
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: Clone
