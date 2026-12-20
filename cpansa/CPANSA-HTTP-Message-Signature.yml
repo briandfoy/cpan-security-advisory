@@ -131,6 +131,31 @@ advisories:
   - https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.4/changes
   reported: 2026-12-16
   severity: high
+- affected_versions:
+  - '>=0.0.3,<0.2.4'
+  cves:
+  - CVE-2026-154240
+  description: |-
+    HTTP::Message::Signature versions from 0.0.3 before 0.2.4 for Perl include unescaped component names from the Signature-Input header in error messages.
+
+    HTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).
+
+    Covered component names are not required to be strings or tokens, so a client can send one as a byte sequence containing newlines or other control characters. The name appears unescaped in error messages, such as the one for an unsupported component, which are raised before the signature is checked.
+
+    This is an incomplete fix for CVE-2026-147788, which escaped key ids and query parameter names in version 0.2.1.
+
+    A remote client without a valid signature can insert misleading text into logs that record these errors.
+  fixed_versions:
+  - '>=0.2.4'
+  github_security_advisory:
+  - GHSA-v437-392c-cq4v
+  id: CPANSA-HTTP-Message-Signature-2026-154240
+  references:
+  - https://github.com/robrwo/perl-HTTP-Message-Signature/commit/a74e5a55be81c7854648ba9eebbd3812ba7668af.patch
+  - https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.4/changes
+  - https://www.cve.org/CVERecord?id=CVE-2026-147788
+  reported: 2026-12-16
+  severity: medium
 cpansa_version: 2
 darkpan: ~
 distribution: HTTP-Message-Signature
