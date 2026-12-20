@@ -142,6 +142,28 @@ advisories:
   - https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes
   reported: 2026-12-18
   severity: ''
+- affected_versions:
+  - <3.107
+  cves:
+  - CVE-2026-155040
+  description: |-
+    Template::Directive versions before 3.107 for Perl allow request data to run Perl through a list value in an interpolated variable name.
+
+    Template::Directive generates the Perl code for template directives.
+
+    The interpolated form ${name} looks up the value of name and uses it as a variable name. When that value is an array reference, the stash walks it as a variable path of names and arguments instead, so the value chooses which methods are called and with what arguments. A path through the template variable reaches the Template::Document constructor, which compiles Perl from its argument.
+
+    An attacker who can make that value a list, for example through a decoded JSON body, can call methods on template variables with chosen arguments and run Perl with EVAL_PERL disabled.
+  fixed_versions:
+  - '>=3.107'
+  github_security_advisory:
+  - GHSA-9r5w-82w5-w42j
+  id: CPANSA-Template-Toolkit-2026-155040
+  references:
+  - https://github.com/abw/Template2/commit/1d1a5857bc89c167d3f97554690922d67da89b8f.patch
+  - https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes
+  reported: 2026-12-18
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: Template-Toolkit
