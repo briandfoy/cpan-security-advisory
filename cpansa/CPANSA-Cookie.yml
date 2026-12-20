@@ -168,6 +168,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
   reported: 2026-12-15
   severity: medium
+- affected_versions:
+  - <0.5.0
+  cves:
+  - CVE-2026-149862
+  description: |-
+    Cookie::Jar versions before 0.5.0 for Perl discard every cookie in a request when the Cookie header contains a cookie named 0.
+
+    Cookie::Jar is a cookie jar for HTTP servers and clients.
+
+    fetch creates a cookie for each pair in the Cookie header and returns an error if one cannot be made. A name is rejected when it is false in Perl, so a cookie named 0 fails and fetch returns no cookies.
+
+    A site that can set a cookie for the parent domain, such as a sibling subdomain, can make the application see none of a user's cookies until that cookie expires.
+  fixed_versions:
+  - '>=0.5.0'
+  github_security_advisory:
+  - GHSA-rp5q-j9wx-qr9f
+  id: CPANSA-Cookie-2026-149862
+  references:
+  - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
+  reported: 2026-12-15
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: Cookie
