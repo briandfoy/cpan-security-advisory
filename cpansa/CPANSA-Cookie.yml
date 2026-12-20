@@ -231,6 +231,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
   reported: 2026-12-15
   severity: medium
+- affected_versions:
+  - <0.5.0
+  cves:
+  - CVE-2026-149857
+  description: |-
+    Cookie::Jar versions before 0.5.0 for Perl allow SQL and command injection via cookie values when save_as_mozilla uses the sqlite3 binary.
+
+    Cookie::Jar is a cookie jar for HTTP servers and clients.
+
+    When save_as_mozilla writes through the sqlite3 command-line program, it formats each cookie's name, value, host and path into an SQL script without quoting. Cookie values are URI-decoded when received, so a value can close the INSERT statement and add a line with a sqlite3 dot-command such as .shell. This path is used when the sqlite option is given or the DBI path fails. The DBI path binds parameters and is not affected.
+
+    A site that sets a cookie in the jar can run arbitrary commands as the user saving it.
+  fixed_versions:
+  - '>=0.5.0'
+  github_security_advisory:
+  - GHSA-686r-3ghr-j2vv
+  id: CPANSA-Cookie-2026-149857
+  references:
+  - https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes
+  reported: 2026-12-15
+  severity: critical
 cpansa_version: 2
 darkpan: ~
 distribution: Cookie
