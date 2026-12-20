@@ -132,6 +132,28 @@ advisories:
   - https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes
   reported: 2026-12-14
   severity: critical
+- affected_versions:
+  - <2026.12.13
+  cves:
+  - CVE-2026-149260
+  description: |-
+    ClearPress::authenticator::db versions before 2026.12.13 for Perl store passwords as unsalted single-iteration digests, SHA-1 by default.
+
+    ClearPress is a web application framework.
+
+    Every password scheme supported by ClearPress::authenticator::db is one call to a fast digest (MD5, SHA-1, SHA-2 or the MySQL PASSWORD functions) over the password alone. None takes a salt or an iteration count, and no adaptive scheme is available to select instead.
+
+    An attacker who obtains the password table can recover passwords with precomputed tables or fast brute force, and users who share a password have the same stored hash.
+  fixed_versions:
+  - '>=2026.12.13'
+  github_security_advisory:
+  - GHSA-rpp9-xgmh-224c
+  id: CPANSA-ClearPress-2026-149260
+  references:
+  - https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch
+  - https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes
+  reported: 2026-12-14
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: ClearPress
