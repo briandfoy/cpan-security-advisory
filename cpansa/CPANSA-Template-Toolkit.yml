@@ -120,6 +120,28 @@ advisories:
   - https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes
   reported: 2026-12-18
   severity: ''
+- affected_versions:
+  - <3.107
+  cves:
+  - CVE-2026-155039
+  description: |-
+    Template::Plugin::Image versions before 3.107 for Perl allow cross-site scripting via an unescaped image name in tag().
+
+    Template::Plugin::Image gives templates access to image sizes and builds img tags.
+
+    tag() writes the image name into the src attribute without HTML escaping, while other attributes are escaped. A name containing a double quote closes the attribute and can add event handlers.
+
+    An attacker who controls an image name, such as an uploaded file name, can inject script into pages that render the image with tag().
+  fixed_versions:
+  - '>=3.107'
+  github_security_advisory:
+  - GHSA-r959-375j-8pmp
+  id: CPANSA-Template-Toolkit-2026-155039
+  references:
+  - https://github.com/abw/Template2/commit/e8819bd57f26f4379275a1617cfe09864b3c8455.patch
+  - https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes
+  reported: 2026-12-18
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: Template-Toolkit
