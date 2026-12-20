@@ -1,5 +1,5 @@
-# created by util/generate at Mon Dec 14 06:31:20 2026
-# https://github.com/briandfoy/cpan-security-advisory 11543b5f8b47fbe2c3ab2840c416a7e6640639ab
+# created by util/generate at Sun Dec 20 09:43:09 2026
+# https://github.com/briandfoy/cpan-security-advisory 195a58f06d1b8234127722a5fa8abbc32cb28837
 
 =encoding utf8
 
@@ -49,7 +49,7 @@ L<GitHub Attestations|https://github.blog/2024-05-02-introducing-artifact-attest
 which allow you to verify that the archive file you have was made from
 the official repo.
 
-You need a GitHub account and the L<gh tool|https://github.com/larsks/ghcli>.
+You need a GitHub account and the L<gh tool|https://github.com/cli/cli>.
 
 	# download the distro file from GitHub, MetaCPAN, or a CPAN mirror
 	$ gh auth login
