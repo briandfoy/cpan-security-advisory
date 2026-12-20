@@ -42,6 +42,27 @@ advisories:
   - https://metacpan.org/release/BRONG/Mail-DKIM2-0.35/changes
   reported: 2026-12-14
   severity: high
+- affected_versions:
+  - '>=0.18,<0.35'
+  cves:
+  - CVE-2026-129849
+  description: |-
+    Mail::DKIM2::Validate versions from 0.18 before 0.35 for Perl allow CPU exhaustion via many DKIM2-Signature fields in report.
+
+    Mail::DKIM2::Validate builds a per-level report of a message's DKIM2 signature chain for display in a validator.
+
+    report walks the chain one level for each i= value it finds on a DKIM2-Signature field, and parses the whole message again at every level. It does not apply the 32-level chain limit, so it walks messages the verifier has already rejected for exceeding it.
+
+    A remote attacker who can submit a message to report can consume minutes of CPU time with one request.
+  fixed_versions:
+  - '>=0.35'
+  github_security_advisory:
+  - GHSA-mg46-4mf6-2jmg
+  id: CPANSA-Mail-DKIM2-2026-129849
+  references:
+  - https://metacpan.org/release/BRONG/Mail-DKIM2-0.35/changes
+  reported: 2026-12-14
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: Mail-DKIM2
