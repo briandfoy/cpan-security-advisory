@@ -69,6 +69,27 @@ advisories:
   - https://metacpan.org/release/ATOOMIC/Clone-0.52/changes
   reported: 2026-12-15
   severity: high
+- affected_versions:
+  - '>=0.50_01,<0.53'
+  cves:
+  - CVE-2026-151080
+  description: |-
+    Clone versions from 0.50_01 before 0.53 for Perl allow memory exhaustion by copying a scalar held in many slots once per slot past the recursion limit.
+
+    Clone recursively copies Perl data structures.
+
+    Past the recursion limit, clone copies each plain scalar without checking whether it has already copied it. A scalar held in N slots becomes N separate scalars, and the clone no longer shares it the way the source does.
+
+    A structure holding one large string in many slots makes a clone many times its size, which can exhaust memory.
+  fixed_versions:
+  - '>=0.53'
+  github_security_advisory: []
+  id: CPANSA-Clone-2026-151080
+  references:
+  - https://github.com/cpan-authors/Clone/commit/aec34eb53035bb530cde1878ffca38cc913c3f03.patch
+  - https://metacpan.org/release/ATOOMIC/Clone-0.53/changes
+  reported: 2026-12-16
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: Clone
