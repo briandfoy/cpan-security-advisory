@@ -234,6 +234,28 @@ advisories:
   - https://metacpan.org/release/JKEENAN/File-Path-2.21/changes
   reported: 2026-12-14
   severity: medium
+- affected_versions:
+  - '>=2.12_008,<2.21'
+  cves:
+  - CVE-2026-139845
+  description: |-
+    File::Path versions from 2.12_008 before 2.21 for Perl block indefinitely in remove_tree when a directory is replaced with a symlink to a FIFO.
+
+    File::Path creates and removes directory trees.
+
+    When remove_tree or rmtree cannot chdir into an entry that lstat reported as a directory, they open it by name to change its permissions, and compare the handle with the lstat result only afterwards. The open follows symlinks and blocks. If the entry was replaced with a symlink to a FIFO after the lstat, the chdir fails and the open waits for a writer.
+
+    A local user who can rename entries in a tree that another process removes can hang that process.
+  fixed_versions:
+  - '>=2.21'
+  github_security_advisory:
+  - GHSA-5h6x-fgfh-pr6x
+  id: CPANSA-File-Path-2026-139845
+  references:
+  - https://github.com/jkeenan/File-Path/commit/1cd7cbf8123054d6d360e2a7846a2b5d7a75b5f5.patch
+  - https://metacpan.org/release/JKEENAN/File-Path-2.21/changes
+  reported: 2026-12-14
+  severity: medium
 cpansa_version: 2
 distribution: File-Path
 last_checked: 1749751661
