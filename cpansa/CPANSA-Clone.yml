@@ -1,0 +1,28 @@
+---
+advisories:
+- affected_versions:
+  - <0.53
+  cves:
+  - CVE-2026-154483
+  description: |-
+    Clone versions before 0.53 for Perl read freed memory when a tied FETCH run during the clone unties the variable being cloned.
+
+    Clone recursively copies Perl data structures.
+
+    To copy a tied variable, clone clones its tie object and then goes on reading the variable's tie magic. Cloning the tie object can run perl code, such as the FETCH of a tied scalar it refers to. If that code unties the variable, perl frees the magic and clone reads freed memory, which can crash the process.
+  fixed_versions:
+  - '>=0.53'
+  github_security_advisory:
+  - GHSA-gq9j-7jp2-c33c
+  id: CPANSA-Clone-2026-154483
+  references:
+  - https://github.com/cpan-authors/Clone/commit/0909f37bdc27891dee80a72cd0d0ddd66892d338.patch
+  - https://metacpan.org/release/ATOOMIC/Clone-0.53/changes
+  reported: 2026-12-16
+  severity: low
+cpansa_version: 2
+darkpan: ~
+distribution: Clone
+last_checked: 1797732952
+latest_version: '0.53'
+metacpan: https://metacpan.org/pod/Clone
