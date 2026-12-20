@@ -44,6 +44,28 @@ advisories:
   - https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes
   reported: 2026-12-14
   severity: medium
+- affected_versions:
+  - <2026.12.13
+  cves:
+  - CVE-2026-149266
+  description: |-
+    ClearPress::controller versions before 2026.12.13 for Perl interpolate the first URL path segment into a regular expression unescaped, allowing denial of service in process_request.
+
+    ClearPress is a web application framework.
+
+    process_request takes the entity name from the first segment of the request path and matches the path against a regular expression built from that name without \Q. The client therefore supplies the pattern: one with catastrophic backtracking holds the match, and an invalid one makes it die. This happens for every request, before view lookup or authentication.
+
+    A remote attacker can occupy every worker for as long as they choose with a few short requests.
+  fixed_versions:
+  - '>=2026.12.13'
+  github_security_advisory:
+  - GHSA-89pg-pr38-9m25
+  id: CPANSA-ClearPress-2026-149266
+  references:
+  - https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch
+  - https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes
+  reported: 2026-12-14
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: ClearPress
