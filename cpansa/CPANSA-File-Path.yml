@@ -1,7 +1,7 @@
 ---
 advisories:
 - affected_versions:
-  - '<2.13'
+  - <2.13
   cves:
   - CVE-2017-6512
   description: |
@@ -16,7 +16,7 @@ advisories:
   - https://github.com/jkeenan/File-Path/commit/e5ef95276ee8ad471c66ee574a5d42552b3a6af2
   reported: 2017-05-02
 - affected_versions:
-  - '<=1.08'
+  - <=1.08
   cves:
   - CVE-2008-5303
   description: |
@@ -50,8 +50,8 @@ advisories:
   reported: 2008-12-01
   severity: ~
 - affected_versions:
-  - "==1.08"
-  - "==2.07"
+  - ==1.08
+  - ==2.07
   cves:
   - CVE-2008-5302
   description: |
@@ -111,7 +111,7 @@ advisories:
   reported: 2008-06-23
   severity: ~
 - affected_versions:
-  - '<1.07'
+  - <1.07
   cves:
   - CVE-2005-0448
   description: |
@@ -168,6 +168,28 @@ advisories:
   - https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9938
   reported: 2004-12-21
   severity: ~
+- affected_versions:
+  - <2.21
+  cves:
+  - CVE-2026-139841
+  description: |-
+    File::Path versions before 2.21 for Perl change the mode or owner of arbitrary files when a directory just created by make_path is replaced with a symlink.
+
+    File::Path creates and removes directory trees.
+
+    When given the chmod, owner or group options, make_path and mkpath create each directory and then apply chown and chmod to its pathname, with no check that it still names that directory.
+
+    A local user who can write to the parent directory can swap in a symlink between the two steps, so a privileged caller changes the mode or owner of the symlink's target.
+  fixed_versions:
+  - '>=2.21'
+  github_security_advisory:
+  - GHSA-pwh5-pj3r-3mvq
+  id: CPANSA-File-Path-2026-139841
+  references:
+  - https://github.com/jkeenan/File-Path/commit/8c962f3b6c8f977c5909c5a27081723192f016ad.patch
+  - https://metacpan.org/release/JKEENAN/File-Path-2.21/changes
+  reported: 2026-12-14
+  severity: medium
 cpansa_version: 2
 distribution: File-Path
 last_checked: 1749751661
