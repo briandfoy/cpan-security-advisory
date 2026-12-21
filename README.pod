@@ -8,8 +8,6 @@
 
 =for HTML <a href="https://www.github.com/briandfoy/cpan-security-advisory/actions?query=workflow%3Awindows"><img src="https://www.github.com/briandfoy/cpan-security-advisory/workflows/windows/badge.svg"></a>
 
-=for HTML <a href='https://ci.appveyor.com/project/briandfoy/cpan-security-advisory'><img src='https://ci.appveyor.com/api/projects/status/bmve9x6oe8npv9q6?svg=true'></a>
-
 =for HTML <a href='https://coveralls.io/github/briandfoy/cpan-security-advisory?branch=master'><img src='https://coveralls.io/repos/github/briandfoy/cpan-security-advisory/badge.svg?branch=master' alt='Coverage Status' /></a>
 
 =for HTML <a href="https://github.com/briandfoy/cpan-security-advisory/blob/master/LICENSE"><img src="https://img.shields.io/cpan/l/CPANSA-DB.svg" /></a>
