@@ -90,7 +90,7 @@ my %WriteMakefile = (
 			},
 		},
 
-	'clean' => { FILES => "$dist-* t/.last_run perl-cve-atom.xml" },
+	'clean' => { FILES => "$dist-[0-9]* $dist-v[0-9]* t/.last_run perl-cve-atom.xml" },
 	);
 
 sub arguments { \%WriteMakefile }
