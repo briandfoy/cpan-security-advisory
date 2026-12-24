@@ -54,7 +54,7 @@ brian d foy C<< <bdfoy@cpan.org> >>
 
 =head1 COPYRIGHT
 
-Copyright 2022-2026, brian d foy C<< <bdfoy@cpan.org> >>
+Copyright 2022-2027, brian d foy C<< <bdfoy@cpan.org> >>
 
 =cut
 
