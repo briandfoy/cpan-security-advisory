@@ -53,8 +53,7 @@ my %WriteMakefile = (
 	'AUTHOR'        => 'brian d foy <briandfoy@pobox.com>',
 
 	'PM'            => {
-		'lib/CPAN/Audit/DB.pm' => '$(INST_LIB)/CPAN/Audit/DB.pm',
-		'lib/CPANSA/DB.pm'     => '$(INST_LIB)/CPANSA/DB.pm',
+		'lib/CPANSA/DB.pm' => '$(INST_LIB)/CPANSA/DB.pm',
 		},
 
 	'CONFIGURE_REQUIRES' => {

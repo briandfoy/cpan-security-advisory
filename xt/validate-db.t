@@ -17,7 +17,7 @@ BEGIN {
 
 use YAML::XS;
 
-my @modules  = qw( CPANSA::DB CPAN::Audit::DB );
+my @modules  = qw( CPANSA::DB );
 my $class    = $modules[0];
 my $rx_class = 'Local::Rx';
 

@@ -7,7 +7,7 @@ on:
       - '**'
     paths:
       - '.github/workflows/gpg_signatures.yml'
-      - 'lib/CPAN/Audit/DB.pm'
+      - 'lib/CPANSA/DB.pm'
       - 'briandfoy-gpg-key-selfie.jpeg'
       - '**.gpg'
   pull_request:

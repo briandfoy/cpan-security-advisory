@@ -538,7 +538,7 @@ sub run ( @args ) {
 
 	add_corelist_versions( $db );
 
-	my @packages = qw(CPAN::Audit::DB CPANSA::DB);
+	my @packages = qw(CPANSA::DB);
 
 	PERL_MODULE: foreach my $package  ( @packages ) {
 		say "Creating Perl module $package ...";

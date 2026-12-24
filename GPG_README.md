@@ -16,11 +16,11 @@ sign them:
 
 ## Verify the database
 
-I've started to sign lib/CPAN/Audit/DB.pm with [a GPG key I made for
+I've started to sign lib/CPANSA/DB.pm with [a GPG key I made for
 this module](https://keys.openpgp.org/vks/v1/by-fingerprint/75AAB42CBA0D7F37F0D6886DF83F8D5E878B6041).
-The file *lib/CPAN/Audit/DB.pm.gpg* is the detached signature for *lib/CPAN/Audit/DB.pm*.
+The file *lib/CPANSA/DB.pm.gpg* is the detached signature for *lib/CPANSA/DB.pm*.
 
-	% gpg --verify lib/CPAN/Audit/DB.pm.gpg lib/CPAN/Audit/DB.pm
+	% gpg --verify lib/CPANSA/DB.pm.gpg lib/CPANSA/DB.pm
 
 You may get a warning like:
 
@@ -31,7 +31,7 @@ you that you don't trust them even if it can still verify the signatures.
 
 ## Help others trust CPAN::Audit
 
-We can enhance this trust for *lib/CPAN/Audit/DB.pm* by including more
+We can enhance this trust for *lib/CPANSA/DB.pm* by including more
 trust in the key that signs that data. You can do this by signing the
 key to say that you trust it.
 

@@ -1,5 +1,10 @@
 # Changes for CPANSA::DB
 
+20270101.001 Not Released
+	* This distribution no longer includes CPAN::Audit::DB. Use
+	CPANSA::DB instead, which is the same thing with a different
+	package name (briandfoy/cpan-audit#74)
+
 20261214.001 2026-12-14T06:41:16Z
 	* data update for 2026-12-14
 	* several fixes exposed more reports from embedded libraries so
