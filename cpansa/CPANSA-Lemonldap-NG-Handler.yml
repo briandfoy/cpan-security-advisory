@@ -29,6 +29,33 @@ advisories:
   - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/work_items/3723
   reported: 2026-09-25
   severity: medium
+- affected_versions:
+  - '>=2.0.4,<2.16.11'
+  - '>=2.17.0,<2.21.7'
+  - '>=2.22.0,<2.24.0'
+  cves:
+  - CVE-2026-156979
+  description: |-
+    Lemonldap::NG::Handler versions from 2.0.4 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl accept OpenID Connect authorization codes and refresh tokens as access tokens on OAuth2-protected virtual hosts.
+
+    Authorization codes, refresh tokens and access tokens are stored in the same session database. The OAuth2 handler looks up the Bearer value there without checking the type of the session it finds.
+
+    An attacker who intercepts an authorization code that has not been exchanged yet can access these virtual hosts without the client secret or the PKCE verifier.
+  fixed_versions:
+  - '>=2.16.11,<2.17.0'
+  - '>=2.21.7,<2.22.0'
+  - '>=2.24.0'
+  github_security_advisory:
+  - GHSA-v9w7-5ggj-rcjv
+  id: CPANSA-Lemonldap-NG-Handler-2026-156979
+  references:
+  - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/3886
+  - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/merge_requests/1220
+  - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.16.11
+  - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.21.7
+  - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.24.0
+  reported: 2026-12-23
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: Lemonldap-NG-Handler
