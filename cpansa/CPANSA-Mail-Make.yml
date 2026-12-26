@@ -101,6 +101,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/Mail-Make-v0.24.0/changes
   reported: 2026-12-23
   severity: high
+- affected_versions:
+  - <0.24.0
+  cves:
+  - CVE-2026-149789
+  description: |-
+    Mail::Make::Entity versions before 0.24.0 for Perl leave an encoded copy of every file attachment in the shared temporary directory.
+
+    Mail::Make is a strict, fluent MIME email builder.
+
+    encode_body writes the base64 or quoted-printable encoding of each attachment read from a file to a new temporary file. The file is created with mode 0666 less the umask, which is world-readable under the common umask 022, and is never removed.
+
+    Local users can read the attachments an application sends, after the message has been sent.
+  fixed_versions:
+  - '>=0.24.0'
+  github_security_advisory:
+  - GHSA-7856-rq9j-4467
+  id: CPANSA-Mail-Make-2026-149789
+  references:
+  - https://metacpan.org/release/JDEGUEST/Mail-Make-v0.24.0/changes
+  reported: 2026-12-23
+  severity: medium
 cpansa_version: 2
 darkpan: ~
 distribution: Mail-Make
