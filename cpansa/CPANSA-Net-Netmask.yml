@@ -167,6 +167,27 @@ advisories:
   - https://metacpan.org/release/JMASLAK/Net-Netmask-3.000/changes
   reported: 2026-12-24
   severity: ''
+- affected_versions:
+  - <3.000
+  cves:
+  - CVE-2026-158687
+  description: |-
+    Net::Netmask versions before 3.000 for Perl allow memory exhaustion because checkNetblock adds a table entry for each block it does not find.
+
+    Net::Netmask parses, manipulates and looks up IP network blocks.
+
+    Looking up a block with a base address that is not in the table creates an empty entry for that address. Nothing removes these entries.
+
+    An attacker who can cause lookups of many distinct blocks grows the table until memory runs out.
+  fixed_versions:
+  - '>=3.000'
+  github_security_advisory:
+  - GHSA-v79v-4jgm-v5wp
+  id: CPANSA-Net-Netmask-2026-158687
+  references:
+  - https://metacpan.org/release/JMASLAK/Net-Netmask-3.000/changes
+  reported: 2026-12-24
+  severity: ''
 cpansa_version: 2
 distribution: Net-Netmask
 last_checked: 1793539894
