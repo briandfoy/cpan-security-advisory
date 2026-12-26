@@ -1,0 +1,31 @@
+---
+advisories:
+- affected_versions:
+  - <0.2.3
+  cves:
+  - CVE-2026-158426
+  description: |-
+    Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json.
+
+    Dist::AutomationPolicy generates and parses distribution automation policies.
+
+    The whole validated document is passed to the constructor, and the schema allows keys that are not part of the policy format. A filename key therefore sets the filename attribute, the path relative to the project root where the policy is saved. That path can lead outside the project root.
+
+    A program that reads a policy from an untrusted source and saves it to the path in the filename attribute creates or overwrites a file at a location the policy's author chose.
+  fixed_versions:
+  - '>=0.2.3'
+  github_security_advisory:
+  - GHSA-qw6v-ccv8-44vx
+  id: CPANSA-Dist-AutomationPolicy-2026-158426
+  references:
+  - https://github.com/robrwo/perl-Dist-AutomationPolicy/commit/5edcadd342777495013d7e6b2408c25b04a85d80.patch
+  - https://metacpan.org/release/RRWO/Dist-AutomationPolicy-v0.2.3/changes
+  - http://www.openwall.com/lists/oss-security/2026/12/24/3
+  reported: 2026-12-23
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: Dist-AutomationPolicy
+last_checked: 1798307107
+latest_version: v0.2.4
+metacpan: https://metacpan.org/pod/Dist::AutomationPolicy
