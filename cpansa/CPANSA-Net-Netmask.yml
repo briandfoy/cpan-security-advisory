@@ -125,6 +125,27 @@ advisories:
   - https://metacpan.org/release/JMASLAK/Net-Netmask-3.000/changes
   reported: 2026-12-24
   severity: ''
+- affected_versions:
+  - '>=1.9104,<3.000'
+  cves:
+  - CVE-2026-158685
+  description: |-
+    Net::Netmask versions from 1.9104 before 3.000 for Perl accept malformed IPv6 addresses in range2cidrlist and return blocks that cover unintended addresses.
+
+    Net::Netmask parses, manipulates and looks up IP network blocks.
+
+    The endpoints are not validated. An IPv6 endpoint with fewer than eight groups and no "::" is padded with zero groups, so range2cidrlist('1:2:3', '1:2:4') returns 1:2:3::/48 and 1:2:4::/128.
+
+    An access list built from untrusted range endpoints matches addresses the endpoints did not name.
+  fixed_versions:
+  - '>=3.000'
+  github_security_advisory:
+  - GHSA-7r6q-qqgm-qcrx
+  id: CPANSA-Net-Netmask-2026-158685
+  references:
+  - https://metacpan.org/release/JMASLAK/Net-Netmask-3.000/changes
+  reported: 2026-12-24
+  severity: ''
 cpansa_version: 2
 distribution: Net-Netmask
 last_checked: 1793539894
