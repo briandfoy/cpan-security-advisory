@@ -1,0 +1,30 @@
+---
+advisories:
+- affected_versions:
+  - <0.07
+  cves:
+  - CVE-2026-130487
+  description: |-
+    JSON::YY versions before 0.07 for Perl allow stack exhaustion via unbounded recursion when decoding deeply nested JSON.
+
+    JSON::YY is a JSON encoder and decoder with a document manipulation API, backed by yyjson.
+
+    decode_json, decode_json_ro, the decode method and jgetp convert parsed JSON to Perl data by recursing once per level of array or object nesting, and nothing limits the depth. max_depth applies only to encoding.
+
+    Deeply nested JSON from an attacker exhausts the C stack and triggers an uncatchable segmentation fault.
+  fixed_versions:
+  - '>=0.07'
+  github_security_advisory:
+  - GHSA-7p7r-w9hq-6pm6
+  id: CPANSA-JSON-YY-2026-130487
+  references:
+  - https://metacpan.org/release/EGOR/JSON-YY-0.07/changes
+  - http://www.openwall.com/lists/oss-security/2026/12/24/8
+  reported: 2026-12-24
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: JSON-YY
+last_checked: 1798307340
+latest_version: '0.09'
+metacpan: https://metacpan.org/pod/JSON::YY
