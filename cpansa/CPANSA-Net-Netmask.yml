@@ -83,6 +83,27 @@ advisories:
   - https://metacpan.org/release/JMASLAK/Net-Netmask-3.000/changes
   reported: 2026-12-24
   severity: ''
+- affected_versions:
+  - '>=2.0001,<3.000'
+  cves:
+  - CVE-2026-158683
+  description: |-
+    Net::Netmask versions from 2.0001 before 3.000 for Perl remove the 0.0.0.0/0 entry from a block table when deleteNetblock is called on an invalid block.
+
+    Net::Netmask parses, manipulates and looks up IP network blocks.
+
+    new returns an object for input it cannot parse and records the error in it. That object has the base address and prefix length of 0.0.0.0/0, and deleteNetblock does not check for the error. safe_new and new2 return undef for the same input.
+
+    Untrusted text passed through new to deleteNetblock deletes a stored 0.0.0.0/0 block. Lookups that matched only that block then find nothing.
+  fixed_versions:
+  - '>=3.000'
+  github_security_advisory:
+  - GHSA-j3q4-6hm8-8qjr
+  id: CPANSA-Net-Netmask-2026-158683
+  references:
+  - https://metacpan.org/release/JMASLAK/Net-Netmask-3.000/changes
+  reported: 2026-12-24
+  severity: ''
 cpansa_version: 2
 distribution: Net-Netmask
 last_checked: 1793539894
