@@ -122,6 +122,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/Mail-Make-v0.24.0/changes
   reported: 2026-12-23
   severity: medium
+- affected_versions:
+  - <0.24.0
+  cves:
+  - CVE-2026-149790
+  description: |-
+    Mail::Make::Entity versions before 0.24.0 for Perl allow an attachment filename to add Content-Type parameters.
+
+    Mail::Make is a strict, fluent MIME email builder.
+
+    build copies the filename into the Content-Type name parameter, and a value already wrapped in double quotes is written unescaped. The filename "invoice.pdf"; name="invoice.exe" produces a second name parameter.
+
+    An attacker who chooses an attachment filename can add a name or name* parameter with a different extension, or a charset parameter.
+  fixed_versions:
+  - '>=0.24.0'
+  github_security_advisory:
+  - GHSA-fm5p-6rx4-h45f
+  id: CPANSA-Mail-Make-2026-149790
+  references:
+  - https://metacpan.org/release/JDEGUEST/Mail-Make-v0.24.0/changes
+  reported: 2026-12-23
+  severity: medium
 cpansa_version: 2
 darkpan: ~
 distribution: Mail-Make
