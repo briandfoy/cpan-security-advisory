@@ -1,0 +1,30 @@
+---
+advisories:
+- affected_versions:
+  - <2.00
+  cves:
+  - CVE-2026-151779
+  description: |-
+    Cache::FileCache versions before 2.00 for Perl allow local users to run shell commands as the cache's user via file names planted in the cache directory.
+
+    Cache::FileCache implements the Cache::Cache interface with entries stored as files.
+
+    get_keys() lists every file in the namespace directory tree and reads each one with a two-argument open(), so a file name ending in | runs as a shell command. purge() and size() call get_keys(), as does every set() on a Cache::SizeAwareFileCache with a max_size. By default the cache is kept in the system temporary directory, and every directory in it is created world-writable.
+
+    Any local user who can create a file in the cache tree can run commands as the account that uses the cache.
+  fixed_versions:
+  - '>=2.00'
+  github_security_advisory:
+  - GHSA-gq8x-37xv-8f42
+  id: CPANSA-Cache-Cache-2026-151779
+  references:
+  - https://metacpan.org/release/RJBS/Cache-Cache-2.00/changes
+  - http://www.openwall.com/lists/oss-security/2026/12/20/3
+  reported: 2026-12-21
+  severity: high
+cpansa_version: 2
+darkpan: ~
+distribution: Cache-Cache
+last_checked: 1798307025
+latest_version: '2.00'
+metacpan: https://metacpan.org/pod/Cache::Cache
