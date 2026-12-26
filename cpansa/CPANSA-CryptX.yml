@@ -184,6 +184,31 @@ advisories:
   - https://github.com/DCIT/perl-CryptX/security/advisories/GHSA-9cj3-4h27-hvjx
   reported: 2026-12-23
   severity: high
+- affected_versions:
+  - <0.092_001
+  cves:
+  - CVE-2026-151777
+  description: |-
+    CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an RSA public key modulus with all-ones low digits in Crypt::PK::RSA verify_message.
+
+    Crypt::PK::RSA provides RSA public key cryptography.
+
+    The bundled libtommath picks a reduction method for modular exponentiation from the form of the modulus. The method meant for a modulus just below a power of two is picked whenever at least half of the modulus digits are all ones, wherever they sit. When they are the low digits, each pass of that reduction removes about one bit, so a reduction takes about as many multiplications as the modulus has bits. Nothing checks the form of an imported modulus.
+
+    An attacker who can supply an RSA public key, even one with a 4096-bit modulus, can make each signature verification with it take seconds of CPU time.
+  fixed_versions:
+  - '>=0.092_001'
+  github_security_advisory:
+  - GHSA-wccm-xcwq-7qqj
+  id: CPANSA-CryptX-2026-151777
+  references:
+  - https://github.com/DCIT/perl-CryptX/commit/2e10f81c31e9286847ed868c63925102f1a0a133.patch
+  - https://github.com/DCIT/perl-CryptX/security/advisories/GHSA-6m3v-rfwh-943h
+  - https://github.com/libtom/libtommath/pull/628
+  - https://metacpan.org/release/MIK/CryptX-0.093/changes
+  - https://github.com/DCIT/perl-CryptX/security/advisories/GHSA-6m3v-rfwh-943h
+  reported: 2026-12-23
+  severity: high
 cpansa_version: 2
 distribution: CryptX
 last_checked: 1793539785
