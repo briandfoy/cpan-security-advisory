@@ -1,0 +1,28 @@
+---
+advisories:
+- affected_versions:
+  - '>=1.001,<1.100'
+  cves:
+  - CVE-2026-160301
+  description: |-
+    Catalyst::Plugin::CSRFToken versions from 1.001 before 1.100 for Perl expose a stable CSRF token to a BREACH compression oracle.
+
+    Catalyst::Plugin::CSRFToken provides CSRF protection for Catalyst applications.
+
+    csrf_token generates one token per session and form ID and returns the same value on every call for that token's lifetime. When a response carrying the token also echoes attacker-controlled input and is compressed, the chosen values and the resulting compressed lengths form a BREACH oracle.
+
+    An attacker able to query it can recover the token and pass the CSRF check.
+  fixed_versions:
+  - '>=1.100'
+  github_security_advisory: []
+  id: CPANSA-Catalyst-Plugin-CSRFToken-2026-160301
+  references:
+  - https://metacpan.org/release/JJNAPIORK/Catalyst-Plugin-CSRFToken-1.100/changes
+  reported: 2026-12-26
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: Catalyst-Plugin-CSRFToken
+last_checked: 1798307040
+latest_version: '1.100'
+metacpan: https://metacpan.org/pod/Catalyst::Plugin::CSRFToken
