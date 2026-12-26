@@ -21,6 +21,27 @@ advisories:
   - https://metacpan.org/release/RJBS/MIME-Lite-3.039/changes
   reported: 2026-12-26
   severity: ''
+- affected_versions:
+  - <3.039
+  cves:
+  - CVE-2026-118506
+  description: |-
+    MIME::Lite versions before 3.039 for Perl allow text in a message part to add MIME parts via a predictable multipart boundary.
+
+    MIME::Lite is a low-calorie MIME generator.
+
+    gen_boundary builds the boundary from the time in seconds, the process id and a counter, so each message from a process that sends several reveals the boundaries of the next ones. A text/plain part with no Encoding is written unencoded, and nothing checks its content for the boundary.
+
+    An attacker who supplies the text of a part, such as through a contact form, and has seen an earlier message from the application can end that part and add parts of their own, such as an HTML body or an attachment.
+  fixed_versions:
+  - '>=3.039'
+  github_security_advisory: []
+  id: CPANSA-MIME-Lite-2026-118506
+  references:
+  - https://github.com/rjbs/MIME-Lite/commit/5c23371b29ce20e33f0d7abd3711ed5dcc7da352.patch
+  - https://metacpan.org/release/RJBS/MIME-Lite-3.039/changes
+  reported: 2026-12-26
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: MIME-Lite
