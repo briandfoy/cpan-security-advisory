@@ -1,0 +1,32 @@
+---
+advisories:
+- affected_versions:
+  - '>=0.14_01,<0.25'
+  cves:
+  - CVE-2026-158693
+  description: |-
+    URI::Template versions from 0.14_01 before 0.25 for Perl allow checks on template values to be bypassed via NFKC normalization before percent-encoding.
+
+    URI::Template expands URI templates (RFC 6570).
+
+    Variable values and list elements are NFKC-normalized before they are percent-encoded. A character with an ASCII compatibility form is emitted as that ASCII text, not as its percent-encoded UTF-8 octets. U+2025 expands to "..", and fullwidth letters expand to ASCII letters. RFC 6570 has no such step.
+
+    An application that checks a value and then expands it sends a different value from the one it checked. An attacker can get "..", a reserved name or another user's identifier past a check that rejects them.
+  fixed_versions:
+  - '>=0.25'
+  github_security_advisory:
+  - GHSA-q62h-qxx3-52jq
+  id: CPANSA-URI-Template-2026-158693
+  references:
+  - https://datatracker.ietf.org/doc/html/rfc6570#section-1.6
+  - https://github.com/bricas/uri-template/commit/41fd88cb2631e738c7aeaa56fd9be520bedf0cc7.patch
+  - https://metacpan.org/release/BRICAS/URI-Template-0.25/changes
+  - http://www.openwall.com/lists/oss-security/2026/12/24/9
+  reported: 2026-12-24
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: URI-Template
+last_checked: 1798307047
+latest_version: '0.25'
+metacpan: https://metacpan.org/pod/URI::Template
