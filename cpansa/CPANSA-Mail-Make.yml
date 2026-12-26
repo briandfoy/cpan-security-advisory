@@ -21,6 +21,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/Mail-Make-v0.24.0/changes
   reported: 2026-12-23
   severity: medium
+- affected_versions:
+  - <0.24.0
+  cves:
+  - CVE-2026-149785
+  description: |-
+    Mail::Make versions before 0.24.0 for Perl send mail to addresses hidden in a display name in smtpsend.
+
+    Mail::Make is a strict, fluent MIME email builder.
+
+    smtpsend takes the envelope recipients from every <...> in the To, Cc and Bcc headers, and the envelope sender from the first <...> in From, without parsing the addresses. A header such as "Alice <attacker@example.com>" <alice@example.org> names one mailbox, but smtpsend sends the message to both addresses.
+
+    An attacker who chooses the display name of an address, such as in a sign-up or contact form, can receive copies of mail sent to someone else and set the envelope sender that receives bounces. Mail clients show only the intended recipient.
+  fixed_versions:
+  - '>=0.24.0'
+  github_security_advisory:
+  - GHSA-wwgc-rjg8-42jh
+  id: CPANSA-Mail-Make-2026-149785
+  references:
+  - https://metacpan.org/release/JDEGUEST/Mail-Make-v0.24.0/changes
+  reported: 2026-12-23
+  severity: high
 cpansa_version: 2
 darkpan: ~
 distribution: Mail-Make
