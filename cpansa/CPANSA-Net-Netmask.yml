@@ -272,6 +272,27 @@ advisories:
   - https://metacpan.org/release/JMASLAK/Net-Netmask-3.000/changes
   reported: 2026-12-24
   severity: ''
+- affected_versions:
+  - '>=1.9104,<3.000'
+  cves:
+  - CVE-2026-157853
+  description: |-
+    Net::Netmask versions from 1.9104 before 3.000 for Perl accept malformed IPv6 addresses and match them against network blocks.
+
+    Net::Netmask parses, manipulates and looks up IP network blocks.
+
+    The constructors accept any run of hexadecimal digits and colons that contains two colons. An address with fewer than eight groups and no "::" is padded with zero groups, so safe_new returns 2001:db8:1::/128 for "2001:db8:1". match and findNetblock do not validate the address and read each group up to its first character that is not a hexadecimal digit, so "2001:db8:1::1 any text" matches as 2001:db8:1::1.
+
+    An application that validates or range-checks an address from an untrusted source with the module accepts text that is not an IPv6 address.
+  fixed_versions:
+  - '>=3.000'
+  github_security_advisory:
+  - GHSA-89p8-4mxr-7h8w
+  id: CPANSA-Net-Netmask-2026-157853
+  references:
+  - https://metacpan.org/release/JMASLAK/Net-Netmask-3.000/changes
+  reported: 2026-12-24
+  severity: ''
 cpansa_version: 2
 distribution: Net-Netmask
 last_checked: 1793539894
