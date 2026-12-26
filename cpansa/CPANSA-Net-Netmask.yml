@@ -19,6 +19,28 @@ advisories:
   - https://blog.urth.org/2021/03/29/security-issues-in-perl-ip-address-distros/
   - https://metacpan.org/changes/distribution/Net-Netmask#L11-22
   reported: 2021-03-29
+- affected_versions:
+  - <2.0000
+  cves:
+  - CVE-2021-4483
+  description: |-
+    Net::Netmask versions before 2.0000 for Perl accept IPv4 octets that are not decimal numbers in match, findNetblock and range2cidrlist.
+
+    Net::Netmask parses, manipulates and looks up IP network blocks.
+
+    Each dot-separated field only has to end in a digit and is converted as a Perl number, so "1e1", " 10" and "+10" all become octet 10, and 10.0.0.0/8 matches "1e1.0.0.1". The constructors reject the same text. CVE-2021-29424 covers leading zeros in the same fields.
+
+    An application that range-checks a string with these functions and then uses that string accepts text that is not an IPv4 address.
+  fixed_versions:
+  - '>=2.0000'
+  github_security_advisory:
+  - GHSA-v2g8-7g7g-49wh
+  id: CPANSA-Net-Netmask-2021-4483
+  references:
+  - https://metacpan.org/release/JMASLAK/Net-Netmask-2.0000/changes
+  - https://www.cve.org/CVERecord?id=CVE-2021-29424
+  reported: 2026-12-24
+  severity: ''
 cpansa_version: 2
 distribution: Net-Netmask
 last_checked: 1793539894
