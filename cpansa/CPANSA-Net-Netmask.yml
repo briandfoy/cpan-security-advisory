@@ -41,6 +41,27 @@ advisories:
   - https://www.cve.org/CVERecord?id=CVE-2021-29424
   reported: 2026-12-24
   severity: ''
+- affected_versions:
+  - <3.000
+  cves:
+  - CVE-2026-158691
+  description: |-
+    Net::Netmask versions before 3.000 for Perl accept IPv4 addresses with trailing dots in match, findNetblock and range2cidrlist.
+
+    Net::Netmask parses, manipulates and looks up IP network blocks.
+
+    The address is split on dots and trailing empty fields are dropped, so "10.0.0.1." and "10.0.0.1...." are read as 10.0.0.1. The constructors reject the same text.
+
+    An application that range-checks a string with these functions and then uses that string accepts text that is not an IPv4 address.
+  fixed_versions:
+  - '>=3.000'
+  github_security_advisory:
+  - GHSA-955c-qg46-qh25
+  id: CPANSA-Net-Netmask-2026-158691
+  references:
+  - https://metacpan.org/release/JMASLAK/Net-Netmask-3.000/changes
+  reported: 2026-12-24
+  severity: ''
 cpansa_version: 2
 distribution: Net-Netmask
 last_checked: 1793539894
