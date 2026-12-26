@@ -188,6 +188,27 @@ advisories:
   - https://metacpan.org/release/JMASLAK/Net-Netmask-3.000/changes
   reported: 2026-12-24
   severity: ''
+- affected_versions:
+  - <3.000
+  cves:
+  - CVE-2026-158689
+  description: |-
+    Net::Netmask versions before 3.000 for Perl accept addresses and network blocks with a trailing newline.
+
+    Net::Netmask parses, manipulates and looks up IP network blocks.
+
+    The patterns that validate input end in "$", which also matches before a newline at the end of the string. safe_new("10.0.0.0/8\n") returns 10.0.0.0/8 and match("10.0.0.1\n") is true. Text on a further line is rejected.
+
+    An application that validates a string with the module and then uses that string keeps the newline.
+  fixed_versions:
+  - '>=3.000'
+  github_security_advisory:
+  - GHSA-q54r-2q79-h7h4
+  id: CPANSA-Net-Netmask-2026-158689
+  references:
+  - https://metacpan.org/release/JMASLAK/Net-Netmask-3.000/changes
+  reported: 2026-12-24
+  severity: ''
 cpansa_version: 2
 distribution: Net-Netmask
 last_checked: 1793539894
