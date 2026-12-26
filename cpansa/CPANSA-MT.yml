@@ -743,6 +743,22 @@ advisories:
   - https://www.sixapart.jp/movabletype/news/2026/10/07-1100.html
   reported: 2026-10-07
   severity: ''
+- affected_versions:
+  - '>0'
+  cves:
+  - CVE-2026-139968
+  description: Movable Type contains a code injection vulnerability, which may allow
+    a remote unauthenticated attacker to execute arbitrary Perl code.
+  fixed_versions: []
+  github_security_advisory:
+  - GHSA-m759-hc5f-gxw9
+  id: CPANSA-MT-2026-139968
+  references:
+  - https://jvn.jp/en/jp/JVN87281170/
+  - https://movabletype.org/news/2026/12/mt-933-released.html
+  - https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html
+  reported: 2026-12-23
+  severity: ''
 cpansa_version: 2
 darkpan: true
 distribution: MT
