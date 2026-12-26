@@ -21,6 +21,28 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/JSON-Schema-Validate-v0.9.3/changes
   reported: 2026-12-24
   severity: ''
+- affected_versions:
+  - <0.9.3
+  cves:
+  - CVE-2026-149379
+  description: |-
+    JSON::Schema::Validate versions before 0.9.3 for Perl accept line breaks, comments and display names in values that pass the email format.
+
+    JSON::Schema::Validate is a JSON Schema validator.
+
+    JSON Schema defines the email format as an RFC 5321 mailbox, but the email format installed by register_builtin_formats matches the RFC 2822 address grammar. It allows CR, LF and other whitespace around the address and inside comments, quoted local parts and domain literals, as well as a display name with the address in angle brackets.
+
+    An application that relies on the email format before writing the value into a mail header or SMTP command can be made to add recipients or other headers.
+  fixed_versions:
+  - '>=0.9.3'
+  github_security_advisory:
+  - GHSA-6v7g-gvgh-vg9m
+  id: CPANSA-JSON-Schema-Validate-2026-149379
+  references:
+  - https://json-schema.org/draft/2020-12/json-schema-validation#section-7.3.2
+  - https://metacpan.org/release/JDEGUEST/JSON-Schema-Validate-v0.9.3/changes
+  reported: 2026-12-24
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: JSON-Schema-Validate
