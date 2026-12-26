@@ -1,0 +1,30 @@
+---
+advisories:
+- affected_versions:
+  - <0.8.0
+  cves:
+  - CVE-2026-149924
+  description: |-
+    HTTP::Promise versions before 0.8.0 for Perl free the headers of a request still in use when cloning it to follow a redirect.
+
+    HTTP::Promise is an asynchronous HTTP client that returns promises.
+
+    HTTP::Promise::Headers keeps its header list in C memory held by HTTP::XSHeaders extension magic. clone deep-copies the whole message, then replaces the copy's headers with a fresh copy. With Module::Generic before v1.9.0 and Clone 0.48_03 to 0.51, the deep copy shares the original's C list, so replacing it frees the list the original still uses.
+
+    send clones the request for each redirect, and follows redirects by default. A server answering with a redirect leaves the caller's request on freed memory, which is freed again when the request is destroyed. On a threaded perl the redirect crashes the process.
+  fixed_versions:
+  - '>=0.8.0'
+  github_security_advisory:
+  - GHSA-79f8-4x29-w9x2
+  id: CPANSA-HTTP-Promise-2026-149924
+  references:
+  - https://metacpan.org/release/JDEGUEST/HTTP-Promise-v0.8.0/changes
+  - http://www.openwall.com/lists/oss-security/2026/12/24/7
+  reported: 2026-12-24
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: HTTP-Promise
+last_checked: 1798307200
+latest_version: '0.008000'
+metacpan: https://metacpan.org/pod/HTTP::Promise
