@@ -359,6 +359,33 @@ advisories:
   - https://www.cve.org/CVERecord?id=CVE-2023-44469
   reported: 2026-12-23
   severity: ''
+- affected_versions:
+  - '>=2.0.0,<2.16.11'
+  - '>=2.17.0,<2.21.7'
+  - '>=2.22.0,<2.24.0'
+  cves:
+  - CVE-2026-135680
+  description: |-
+    Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow a CAS service ticket to be exchanged for a ticket valid for any other CAS service via /cas/proxy.
+
+    Service tickets, proxy-granting tickets and proxy tickets are stored in the same kind of session and told apart only by the prefix of the ticket string. /cas/proxy accepts a service ticket as a proxy-granting ticket, because its error responses are built but not returned, and issues a proxy ticket for any targetService. The validation endpoints accept that proxy ticket under an ST- prefix, and their answer lists no proxy.
+
+    A website that receives a service ticket for a logged-in user can obtain tickets that other CAS applications accept, and log in to them as that user. Only deployments with the CAS issuer enabled are affected.
+  fixed_versions:
+  - '>=2.16.11,<2.17.0'
+  - '>=2.21.7,<2.22.0'
+  - '>=2.24.0'
+  github_security_advisory:
+  - GHSA-qch8-hxj5-fjrw
+  id: CPANSA-Lemonldap-NG-Portal-2026-135680
+  references:
+  - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/3854
+  - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/merge_requests/1199
+  - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.16.11
+  - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.21.7
+  - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.24.0
+  reported: 2026-12-23
+  severity: ''
 cpansa_version: 2
 distribution: Lemonldap-NG-Portal
 last_checked: 1793539861
