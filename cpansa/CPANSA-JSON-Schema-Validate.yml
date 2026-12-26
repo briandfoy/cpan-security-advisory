@@ -1,0 +1,29 @@
+---
+advisories:
+- affected_versions:
+  - <0.9.3
+  cves:
+  - CVE-2026-149380
+  description: |-
+    JSON::Schema::Validate versions before 0.9.3 for Perl accept non-ASCII digits in the ipv4 format and out-of-range octets in IPv6 addresses with an embedded IPv4 address.
+
+    JSON::Schema::Validate is a JSON Schema validator.
+
+    The ipv4 format installed by register_builtin_formats matches octets with \d, which matches any Unicode decimal digit in a decoded JSON string, so an address written in Arabic-Indic digits passes. The ipv6 format checks an embedded IPv4 address only for one to three digits per octet, so ::ffff:999.999.999.999 passes.
+
+    An application that relies on these formats before using the value in an allow-list or address lookup receives a value that converts to a different address or to none.
+  fixed_versions:
+  - '>=0.9.3'
+  github_security_advisory:
+  - GHSA-25fq-rvw8-xw26
+  id: CPANSA-JSON-Schema-Validate-2026-149380
+  references:
+  - https://metacpan.org/release/JDEGUEST/JSON-Schema-Validate-v0.9.3/changes
+  reported: 2026-12-24
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: JSON-Schema-Validate
+last_checked: 1798307353
+latest_version: '0.009003'
+metacpan: https://metacpan.org/pod/JSON::Schema::Validate
