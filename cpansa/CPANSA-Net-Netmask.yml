@@ -62,6 +62,27 @@ advisories:
   - https://metacpan.org/release/JMASLAK/Net-Netmask-3.000/changes
   reported: 2026-12-24
   severity: ''
+- affected_versions:
+  - <3.000
+  cves:
+  - CVE-2026-158688
+  description: |-
+    Net::Netmask versions before 3.000 for Perl create 0.0.0.0/0 from a malformed hexadecimal netmask.
+
+    Net::Netmask parses, manipulates and looks up IP network blocks.
+
+    A netmask passed as a separate argument is treated as hexadecimal when "0x" and a hexadecimal digit appear anywhere in it. The whole string is then converted, and a string that does not start with a hexadecimal number converts to 0, the netmask of 0.0.0.0/0. safe_new('10.1.2.3', 'x0xffffff00') returns 0.0.0.0/0 without an error.
+
+    A rule built from such a netmask covers every IPv4 address.
+  fixed_versions:
+  - '>=3.000'
+  github_security_advisory:
+  - GHSA-2c7q-x3r6-6gm4
+  id: CPANSA-Net-Netmask-2026-158688
+  references:
+  - https://metacpan.org/release/JMASLAK/Net-Netmask-3.000/changes
+  reported: 2026-12-24
+  severity: ''
 cpansa_version: 2
 distribution: Net-Netmask
 last_checked: 1793539894
