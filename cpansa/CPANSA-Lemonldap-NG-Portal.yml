@@ -305,6 +305,33 @@ advisories:
   - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.24.0
   reported: 2026-12-23
   severity: ''
+- affected_versions:
+  - '>=2.0.2,<2.16.11'
+  - '>=2.17.0,<2.21.7'
+  - '>=2.22.0,<2.24.0'
+  cves:
+  - CVE-2026-156972
+  description: |-
+    Lemonldap::NG::Portal versions from 2.0.2 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow unauthenticated LDAP and Active Directory password changes via the login form when portalRequireOldPassword is disabled.
+
+    The login form can renew an expired password: an anonymous user submits a username, an old password and a new one. The LDAP and AD password modules skip the old password check when portalRequireOldPassword evaluates to false, so any old password is accepted and the new one is written. The password form of the authenticated menu is not affected.
+
+    An unauthenticated attacker can set the password of any user with a single POST request. portalRequireOldPassword defaults to 1.
+  fixed_versions:
+  - '>=2.16.11,<2.17.0'
+  - '>=2.21.7,<2.22.0'
+  - '>=2.24.0'
+  github_security_advisory:
+  - GHSA-xpf7-6wg3-95pf
+  id: CPANSA-Lemonldap-NG-Portal-2026-156972
+  references:
+  - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/3881
+  - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/merge_requests/1236
+  - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.16.11
+  - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.21.7
+  - https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.24.0
+  reported: 2026-12-23
+  severity: ''
 cpansa_version: 2
 distribution: Lemonldap-NG-Portal
 last_checked: 1793539861
