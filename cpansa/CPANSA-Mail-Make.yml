@@ -1,0 +1,29 @@
+---
+advisories:
+- affected_versions:
+  - '>=0.23.0,<0.24.0'
+  cves:
+  - CVE-2026-149784
+  description: |-
+    Mail::Make versions from 0.23.0 before 0.24.0 for Perl attach local files and internal URLs named in HTML to outgoing mail in html_to_inline and url_to_inline.
+
+    Mail::Make is a strict, fluent MIME email builder.
+
+    html_to_inline and url_to_inline fetch every image and background URL in the HTML and attach the content as an inline part. A file:// URL is read from local disk, and an http:// or https:// URL is fetched from any host, whatever the origin of the page.
+
+    Whoever writes the HTML, such as a page passed to url_to_inline or a user-authored template passed to html_to_inline, can embed files readable by the application and responses from internal HTTP services in the mail.
+  fixed_versions:
+  - '>=0.24.0'
+  github_security_advisory:
+  - GHSA-c8x6-9qqq-7356
+  id: CPANSA-Mail-Make-2026-149784
+  references:
+  - https://metacpan.org/release/JDEGUEST/Mail-Make-v0.24.0/changes
+  reported: 2026-12-23
+  severity: medium
+cpansa_version: 2
+darkpan: ~
+distribution: Mail-Make
+last_checked: 1798307449
+latest_version: '0.024000'
+metacpan: https://metacpan.org/pod/Mail::Make
