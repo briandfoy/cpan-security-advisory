@@ -18,6 +18,29 @@ advisories:
   - https://usn.ubuntu.com/113-1/
   reported: 2005-05-03
   severity: ~
+- affected_versions:
+  - <2.00
+  cves:
+  - CVE-2026-92292
+  description: |-
+    Net::SSLeay::Handle versions before 2.00 for Perl allow CRLF injection into the proxy CONNECT request via the host name in make_socket.
+
+    When a proxy is configured with $Net::SSLeay::proxyhost, make_socket interpolates the host name into the CONNECT request line without rejecting carriage return or line feed characters.
+
+    An attacker who controls the host name can make the proxy connect to arbitrary hosts and ports and send arbitrary data to them.
+  fixed_versions:
+  - '>=2.00'
+  github_security_advisory:
+  - GHSA-prxw-743v-94fc
+  id: CPANSA-Net-SSLeay-2026-92292
+  references:
+  - https://github.com/radiator-software/p5-net-ssleay/commit/5d8ff3ea379816e86f2cd8995cf6401473aed50f.patch
+  - https://github.com/radiator-software/p5-net-ssleay/commit/5f0493a3cbb0f37af5a9a47403b18d061661d7c4.patch
+  - https://metacpan.org/release/CHRISN/Net-SSLeay-1.96/source/lib/Net/SSLeay/Handle.pm#L217-240
+  - https://metacpan.org/release/CHRISN/Net-SSLeay-2.00/changes
+  - http://www.openwall.com/lists/oss-security/2026/12/19/2
+  reported: 2026-12-20
+  severity: critical
 cpansa_version: 2
 distribution: Net-SSLeay
 last_checked: 1793539897
