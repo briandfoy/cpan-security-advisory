@@ -1,0 +1,29 @@
+---
+advisories:
+- affected_versions:
+  - <3.039
+  cves:
+  - CVE-2026-118509
+  description: |-
+    MIME::Lite versions before 3.039 for Perl send mail to an address hidden in a quoted display name when Mail::Address is not used.
+
+    MIME::Lite is a low-calorie MIME generator.
+
+    When Mail::Address is not installed or $MIME::Lite::PARANOID is set, a built-in parser extracts the envelope addresses for send_by_smtp and send_by_smtp_simple, and the sender for sendmail -f. It takes the first <...> in each address, including one inside a quoted display name. A header such as "<attacker@example.com>" <alice@example.org> names alice@example.org, but the message is sent to attacker@example.com.
+
+    An attacker who chooses the display name of an address, such as in a sign-up form, can receive mail meant for that address. Mail clients show only the intended recipient.
+  fixed_versions:
+  - '>=3.039'
+  github_security_advisory: []
+  id: CPANSA-MIME-Lite-2026-118509
+  references:
+  - https://github.com/rjbs/MIME-Lite/commit/e1b68b1b096b1a87120630025dc855f89bbd737b.patch
+  - https://metacpan.org/release/RJBS/MIME-Lite-3.039/changes
+  reported: 2026-12-26
+  severity: ''
+cpansa_version: 2
+darkpan: ~
+distribution: MIME-Lite
+last_checked: 1798307421
+latest_version: '3.039'
+metacpan: https://metacpan.org/pod/MIME::Lite
