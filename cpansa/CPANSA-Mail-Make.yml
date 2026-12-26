@@ -61,6 +61,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/Mail-Make-v0.24.0/changes
   reported: 2026-12-23
   severity: high
+- affected_versions:
+  - <0.24.0
+  cves:
+  - CVE-2026-149787
+  description: |-
+    Mail::Make::GPG versions before 0.24.0 for Perl pass recipients starting with a dash to gpg as options when fetching keys with AutoFetch.
+
+    Mail::Make is a strict, fluent MIME email builder.
+
+    With AutoFetch and KeyServer set, gpg_encrypt and gpg_sign_encrypt run gpg --locate-keys for each recipient, with no -- before the address. A value such as --status-file=/path/x@example.com is valid local-part text and can pass an address check.
+
+    An attacker who chooses a recipient address can create or truncate files the application can write, or send the key lookup to a server of their choice.
+  fixed_versions:
+  - '>=0.24.0'
+  github_security_advisory:
+  - GHSA-33j8-ch87-ww2g
+  id: CPANSA-Mail-Make-2026-149787
+  references:
+  - https://metacpan.org/release/JDEGUEST/Mail-Make-v0.24.0/changes
+  reported: 2026-12-23
+  severity: medium
 cpansa_version: 2
 darkpan: ~
 distribution: Mail-Make
