@@ -85,6 +85,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/JSON-Schema-Validate-v0.9.3/changes
   reported: 2026-12-24
   severity: ''
+- affected_versions:
+  - <0.9.3
+  cves:
+  - CVE-2026-149376
+  description: |-
+    JSON::Schema::Validate versions before 0.9.3 for Perl allow CPU exhaustion via exponential backtracking in the email format regular expression.
+
+    JSON::Schema::Validate is a JSON Schema validator.
+
+    The comment sub-pattern of the email format installed by register_builtin_formats has an empty alternative inside a repeated group, so an opening parenthesis followed by whitespace and no closing parenthesis backtracks exponentially. A 23-character string takes about three seconds, and each further character roughly doubles that.
+
+    An attacker who can submit a string to a field with format email can exhaust CPU with a value a few dozen characters long.
+  fixed_versions:
+  - '>=0.9.3'
+  github_security_advisory:
+  - GHSA-2qgc-wvw3-cj9x
+  id: CPANSA-JSON-Schema-Validate-2026-149376
+  references:
+  - https://metacpan.org/release/JDEGUEST/JSON-Schema-Validate-v0.9.3/changes
+  reported: 2026-12-24
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: JSON-Schema-Validate
