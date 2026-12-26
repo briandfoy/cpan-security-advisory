@@ -146,6 +146,27 @@ advisories:
   - https://metacpan.org/release/JMASLAK/Net-Netmask-3.000/changes
   reported: 2026-12-24
   severity: ''
+- affected_versions:
+  - '>=1.9104,<3.000'
+  cves:
+  - CVE-2026-158686
+  description: |-
+    Net::Netmask versions from 1.9104 before 3.000 for Perl report stored IPv6 blocks as absent in checkNetblock, so a deny list check never matches them.
+
+    Net::Netmask parses, manipulates and looks up IP network blocks.
+
+    storeNetblock stores an IPv6 block under its base address with a "0" prefix. checkNetblock looks the block up without the prefix and returns false for every IPv6 block. findNetblock uses the prefix and finds the same block.
+
+    A deny list tested with checkNetblock lets every listed IPv6 block through.
+  fixed_versions:
+  - '>=3.000'
+  github_security_advisory:
+  - GHSA-w6rv-343g-wv38
+  id: CPANSA-Net-Netmask-2026-158686
+  references:
+  - https://metacpan.org/release/JMASLAK/Net-Netmask-3.000/changes
+  reported: 2026-12-24
+  severity: ''
 cpansa_version: 2
 distribution: Net-Netmask
 last_checked: 1793539894
