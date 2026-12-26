@@ -43,6 +43,27 @@ advisories:
   - https://metacpan.org/release/JDEGUEST/JSON-Schema-Validate-v0.9.3/changes
   reported: 2026-12-24
   severity: ''
+- affected_versions:
+  - '>=0.9.2,<0.9.3'
+  cves:
+  - CVE-2026-149377
+  description: |-
+    JSON::Schema::Validate versions from 0.9.2 before 0.9.3 for Perl allow quadratic CPU use by encoding the full instance path for every scalar value in validate.
+
+    JSON::Schema::Validate is a JSON Schema validator.
+
+    Version 0.9.2 extended the recursion guard in validate to scalar values. Each guard key is built by JSON-encoding the instance path, which holds every ancestor property name, so the work grows with the length of a property name times the number of scalars below it.
+
+    A 512 KB request body, one 256,000-byte property name over an array of 128,000 integers, takes about 95 seconds to validate.
+  fixed_versions:
+  - '>=0.9.3'
+  github_security_advisory:
+  - GHSA-3mw5-89g8-82xx
+  id: CPANSA-JSON-Schema-Validate-2026-149377
+  references:
+  - https://metacpan.org/release/JDEGUEST/JSON-Schema-Validate-v0.9.3/changes
+  reported: 2026-12-24
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: JSON-Schema-Validate
