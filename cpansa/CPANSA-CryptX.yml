@@ -160,6 +160,30 @@ advisories:
   - http://www.openwall.com/lists/oss-security/2026/12/15/4
   reported: 2026-12-15
   severity: high
+- affected_versions:
+  - <0.092_001
+  cves:
+  - CVE-2026-156512
+  description: |-
+    CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an oversized RSA modulus in a DER, PEM or certificate key in Crypt::PK::RSA import_key.
+
+    Crypt::PK::RSA provides RSA public key cryptography.
+
+    A key given as a hash of hex strings or a JWK has its modulus limited to 1024 bytes. A key imported from DER, PEM or an X.509 certificate has no limit on its modulus. It is accepted, and each later public key operation takes time that grows with the modulus size.
+
+    An attacker who can supply an RSA public key in one of these formats can make each signature verification with it take seconds of CPU time.
+  fixed_versions:
+  - '>=0.092_001'
+  github_security_advisory:
+  - GHSA-963f-xh6r-qq9c
+  id: CPANSA-CryptX-2026-156512
+  references:
+  - https://github.com/DCIT/perl-CryptX/commit/547897d754f0561ac073c7c72d92d03af96bddd8.patch
+  - https://github.com/DCIT/perl-CryptX/security/advisories/GHSA-9cj3-4h27-hvjx
+  - https://metacpan.org/release/MIK/CryptX-0.093/changes
+  - https://github.com/DCIT/perl-CryptX/security/advisories/GHSA-9cj3-4h27-hvjx
+  reported: 2026-12-23
+  severity: high
 cpansa_version: 2
 distribution: CryptX
 last_checked: 1793539785
