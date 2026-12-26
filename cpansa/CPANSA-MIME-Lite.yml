@@ -42,6 +42,27 @@ advisories:
   - https://metacpan.org/release/RJBS/MIME-Lite-3.039/changes
   reported: 2026-12-26
   severity: ''
+- affected_versions:
+  - <3.039
+  cves:
+  - CVE-2026-118507
+  description: |-
+    MIME::Lite versions before 3.039 for Perl allow header injection via line breaks in MIME attributes such as Filename and Type.
+
+    MIME::Lite is a low-calorie MIME generator.
+
+    The CR and LF strip in fields is `tr/\r\n//` without the d modifier, which counts the characters and removes none. A line break in the Filename, Type, Id or Disposition of a message or part starts a new header line, and a blank line ends the header.
+
+    An attacker who chooses one of these values, such as the name of an uploaded file, can add headers to the message. With sendmail -t, the default on Unix, an injected Bcc header adds a recipient.
+  fixed_versions:
+  - '>=3.039'
+  github_security_advisory: []
+  id: CPANSA-MIME-Lite-2026-118507
+  references:
+  - https://github.com/rjbs/MIME-Lite/commit/d5de92413cccf03acc2937c8d8e9dccc76b16a07.patch
+  - https://metacpan.org/release/RJBS/MIME-Lite-3.039/changes
+  reported: 2026-12-26
+  severity: ''
 cpansa_version: 2
 darkpan: ~
 distribution: MIME-Lite
