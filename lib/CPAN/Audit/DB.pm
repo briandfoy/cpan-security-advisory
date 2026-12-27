@@ -1,5 +1,5 @@
-# created by util/generate at Sun Dec 20 09:43:09 2026
-# https://github.com/briandfoy/cpan-security-advisory 195a58f06d1b8234127722a5fa8abbc32cb28837
+# created by util/generate at Sun Dec 27 10:42:44 2026
+# https://github.com/briandfoy/cpan-security-advisory 90fdf3eb46910a3a21f963ad954c50c3fc88d4ca
 
 =encoding utf8
 
@@ -82,7 +82,7 @@ package CPAN::Audit::DB;
 use strict;
 use warnings;
 
-our $VERSION = '20261220.001';
+our $VERSION = '20261227.001';
 
 sub db {
 	{
@@ -11447,6 +11447,10 @@ sub db {
         {
           "date" => "2026-12-16T08:14:34",
           "version" => "0.54"
+        },
+        {
+          "date" => "2026-12-23T10:10:46",
+          "version" => "0.55"
         }
       ]
     },
@@ -18823,7 +18827,7 @@ sub db {
         {
           "date" => "2014-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.019010",
+          "perl_release" => "5.01901",
           "version" => "2.04"
         },
         {
@@ -20871,6 +20875,10 @@ sub db {
         {
           "date" => "2026-12-18T06:54:23",
           "version" => "v0.63.0"
+        },
+        {
+          "date" => "2026-12-20T11:53:04",
+          "version" => "v0.63.1"
         }
       ]
     },
@@ -25239,7 +25247,7 @@ sub db {
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038000",
+          "perl_release" => "5.038",
           "version" => "2.204_001"
         }
       ]
@@ -27726,7 +27734,7 @@ sub db {
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038000",
+          "perl_release" => "5.038",
           "version" => "2.204_001"
         }
       ]
@@ -29450,6 +29458,10 @@ sub db {
         {
           "date" => "2026-11-17T17:45:19",
           "version" => "2.169"
+        },
+        {
+          "date" => "2026-12-20T15:12:29",
+          "version" => "2.170"
         }
       ]
     },
@@ -31361,6 +31373,10 @@ sub db {
         {
           "date" => "2026-12-13T12:04:23",
           "version" => "4.85"
+        },
+        {
+          "date" => "2026-12-23T18:09:16",
+          "version" => "4.86"
         }
       ]
     },
@@ -31564,6 +31580,10 @@ sub db {
         {
           "date" => "2026-07-22T14:35:52",
           "version" => "0.032"
+        },
+        {
+          "date" => "2026-12-22T19:15:12",
+          "version" => "0.033"
         }
       ]
     },
@@ -77680,6 +77700,10 @@ sub db {
         {
           "date" => "2026-01-02T01:23:08",
           "version" => "1.78"
+        },
+        {
+          "date" => "2026-12-20T15:32:55",
+          "version" => "1.79"
         }
       ]
     },
@@ -83701,7 +83725,7 @@ sub db {
         {
           "date" => "2007-12-18T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.01",
+          "perl_release" => "5.010000",
           "version" => "2.121_14"
         },
         {
@@ -83833,7 +83857,7 @@ sub db {
         {
           "date" => "2015-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.02101",
+          "perl_release" => "5.021010",
           "version" => "2.158"
         },
         {
@@ -83887,7 +83911,7 @@ sub db {
         {
           "date" => "2019-04-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.029010",
+          "perl_release" => "5.02901",
           "version" => "2.174"
         },
         {
@@ -87804,7 +87828,7 @@ sub db {
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038000",
+          "perl_release" => "5.038",
           "version" => "2.58_01"
         }
       ]
@@ -90300,6 +90324,10 @@ sub db {
         {
           "date" => "2024-05-02T21:13:55",
           "version" => "1.954"
+        },
+        {
+          "date" => "2026-12-26T17:14:34",
+          "version" => "1.955"
         }
       ]
     },
@@ -93655,7 +93683,7 @@ sub db {
         {
           "date" => "1994-10-17T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => 5,
+          "perl_release" => "5.000",
           "version" => undef
         },
         {
@@ -93697,7 +93725,7 @@ sub db {
         {
           "date" => "2000-03-22T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.006000",
+          "perl_release" => "5.006",
           "version" => "5.45"
         },
         {
@@ -93709,7 +93737,7 @@ sub db {
         {
           "date" => "2010-04-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.013",
+          "perl_release" => "5.013000",
           "version" => "6.5601"
         },
         {
@@ -94192,7 +94220,7 @@ sub db {
         {
           "date" => "2007-12-18T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.01",
+          "perl_release" => "5.010000",
           "version" => "2.18_02"
         },
         {
@@ -94216,7 +94244,7 @@ sub db {
         {
           "date" => "2011-05-14T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.014",
+          "perl_release" => "5.014000",
           "version" => "2.2210"
         },
         {
@@ -94240,7 +94268,7 @@ sub db {
         {
           "date" => "2012-05-26T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.017000",
+          "perl_release" => "5.017",
           "version" => "3.17"
         },
         {
@@ -96155,6 +96183,10 @@ sub db {
           "version" => "2.24"
         },
         {
+          "date" => "2026-12-25T12:35:28",
+          "version" => "2.24_001"
+        },
+        {
           "date" => "1995-03-14T00:00:00",
           "dual_lived" => 1,
           "perl_release" => "5.001",
@@ -96187,7 +96219,7 @@ sub db {
         {
           "date" => "2000-03-22T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.006000",
+          "perl_release" => "5.006",
           "version" => "1.0403"
         },
         {
@@ -96235,7 +96267,7 @@ sub db {
         {
           "date" => "2016-05-09T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.024000",
+          "perl_release" => "5.024",
           "version" => "2.12_01"
         }
       ]
@@ -97302,6 +97334,10 @@ sub db {
         {
           "date" => "2026-12-05T17:35:26",
           "version" => "v5.5.6"
+        },
+        {
+          "date" => "2026-12-21T23:49:11",
+          "version" => "v5.5.8"
         }
       ]
     },
@@ -111189,7 +111225,7 @@ sub db {
         {
           "date" => "2007-12-18T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.01",
+          "perl_release" => "5.010000",
           "version" => "0.40_1"
         },
         {
@@ -126212,6 +126248,14 @@ sub db {
         {
           "date" => "2026-09-24T16:32:45",
           "version" => "v2.23.4"
+        },
+        {
+          "date" => "2026-12-22T12:19:52",
+          "version" => "v2.24.0"
+        },
+        {
+          "date" => "2026-12-22T16:04:13",
+          "version" => "v2.21.7"
         }
       ]
     },
@@ -132993,6 +133037,18 @@ sub db {
         {
           "date" => "2026-09-24T16:32:57",
           "version" => "v2.23.4"
+        },
+        {
+          "date" => "2026-12-22T12:21:30",
+          "version" => "v2.24.0"
+        },
+        {
+          "date" => "2026-12-22T16:04:24",
+          "version" => "v2.21.7"
+        },
+        {
+          "date" => "2026-12-22T16:06:13",
+          "version" => "v2.16.11"
         }
       ]
     },
@@ -139717,6 +139773,14 @@ sub db {
         {
           "date" => "2026-09-24T16:33:08",
           "version" => "v2.23.4"
+        },
+        {
+          "date" => "2026-12-22T12:21:41",
+          "version" => "v2.24.0"
+        },
+        {
+          "date" => "2026-12-22T16:06:24",
+          "version" => "v2.16.11"
         }
       ]
     },
@@ -146551,6 +146615,18 @@ sub db {
         {
           "date" => "2026-09-24T16:33:19",
           "version" => "v2.23.4"
+        },
+        {
+          "date" => "2026-12-22T12:23:09",
+          "version" => "v2.24.0"
+        },
+        {
+          "date" => "2026-12-22T16:04:46",
+          "version" => "v2.21.7"
+        },
+        {
+          "date" => "2026-12-22T16:06:36",
+          "version" => "v2.16.11"
         }
       ]
     },
@@ -149939,6 +150015,10 @@ sub db {
         {
           "date" => "2026-12-18T12:46:41",
           "version" => "0.38"
+        },
+        {
+          "date" => "2026-12-21T00:56:14",
+          "version" => "0.39"
         }
       ]
     },
@@ -153636,6 +153716,10 @@ sub db {
         {
           "date" => "2026-12-01T06:42:49",
           "version" => "0.102"
+        },
+        {
+          "date" => "2026-12-21T17:17:28",
+          "version" => "0.104"
         }
       ]
     },
@@ -157131,6 +157215,10 @@ sub db {
         {
           "date" => "2026-12-06T22:13:14",
           "version" => "9.55"
+        },
+        {
+          "date" => "2026-12-26T13:15:28",
+          "version" => "9.56"
         }
       ]
     },
@@ -163003,6 +163091,14 @@ sub db {
         {
           "date" => "2025-05-17T15:27:37",
           "version" => "2.0003"
+        },
+        {
+          "date" => "2026-12-24T00:00:39",
+          "version" => "3.000"
+        },
+        {
+          "date" => "2026-12-24T21:40:26",
+          "version" => "3.001"
         }
       ]
     },
@@ -164577,6 +164673,10 @@ sub db {
         {
           "date" => "2026-12-18T23:39:17",
           "version" => "2.00"
+        },
+        {
+          "date" => "2026-12-22T12:21:19",
+          "version" => "2.01_01"
         }
       ]
     },
@@ -173521,7 +173621,7 @@ sub db {
         {
           "date" => "1994-10-17T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => 5,
+          "perl_release" => "5.000",
           "version" => undef
         },
         {
@@ -173539,7 +173639,7 @@ sub db {
         {
           "date" => "2000-03-22T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.006000",
+          "perl_release" => "5.006",
           "version" => "2.02"
         },
         {
@@ -173581,7 +173681,7 @@ sub db {
         {
           "date" => "2009-10-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.011",
+          "perl_release" => "5.011000",
           "version" => "3.3002"
         },
         {
@@ -173605,7 +173705,7 @@ sub db {
         {
           "date" => "2011-02-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.013010",
+          "perl_release" => "5.01301",
           "version" => "3.37"
         },
         {
@@ -173683,7 +173783,7 @@ sub db {
         {
           "date" => "2015-03-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.02101",
+          "perl_release" => "5.021010",
           "version" => "3.55"
         },
         {
@@ -173779,7 +173879,7 @@ sub db {
         {
           "date" => "2019-04-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.029010",
+          "perl_release" => "5.02901",
           "version" => "3.78"
         },
         {
@@ -179556,7 +179656,7 @@ sub db {
         {
           "date" => "2011-06-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.015000",
+          "perl_release" => "5.015",
           "version" => "3.15_05"
         },
         {
@@ -186827,6 +186927,14 @@ sub db {
         {
           "date" => "2026-12-16T18:37:44",
           "version" => "v0.6.1"
+        },
+        {
+          "date" => "2026-12-22T10:45:15",
+          "version" => "v0.6.2"
+        },
+        {
+          "date" => "2026-12-24T20:16:17",
+          "version" => "v0.6.3"
         }
       ]
     },
@@ -187837,6 +187945,10 @@ sub db {
         {
           "date" => "2026-11-06T19:08:46",
           "version" => "2.000003"
+        },
+        {
+          "date" => "2026-12-24T00:57:46",
+          "version" => "2.000004"
         }
       ]
     },
@@ -188388,7 +188500,7 @@ sub db {
         {
           "date" => "2012-05-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.016000",
+          "perl_release" => "5.016",
           "version" => "2.31_01"
         },
         {
@@ -190890,6 +191002,10 @@ sub db {
         {
           "date" => "2026-09-09T15:07:11",
           "version" => "26.09"
+        },
+        {
+          "date" => "2026-12-25T14:37:19",
+          "version" => "26.12"
         }
       ]
     },
@@ -191726,7 +191842,7 @@ sub db {
         {
           "date" => "1994-10-17T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => 5,
+          "perl_release" => "5.000",
           "version" => undef
         },
         {
@@ -191744,7 +191860,7 @@ sub db {
         {
           "date" => "2000-03-22T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.006000",
+          "perl_release" => "5.006",
           "version" => "1.72"
         },
         {
@@ -191786,7 +191902,7 @@ sub db {
         {
           "date" => "2007-12-18T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.01",
+          "perl_release" => "5.010000",
           "version" => "1.80"
         },
         {
@@ -191798,7 +191914,7 @@ sub db {
         {
           "date" => "2009-10-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.011",
+          "perl_release" => "5.011000",
           "version" => "1.84"
         },
         {
@@ -191864,7 +191980,7 @@ sub db {
         {
           "date" => "2011-02-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.013010",
+          "perl_release" => "5.01301",
           "version" => "1.94"
         },
         {
@@ -194705,7 +194821,7 @@ sub db {
         {
           "date" => "2011-06-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.015000",
+          "perl_release" => "5.015",
           "version" => "2.28"
         },
         {
@@ -194951,7 +195067,7 @@ sub db {
         {
           "date" => "2020-06-20T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.032",
+          "perl_release" => "5.032000",
           "version" => "3.21"
         },
         {
@@ -195005,7 +195121,7 @@ sub db {
         {
           "date" => "2023-07-02T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.038000",
+          "perl_release" => "5.038",
           "version" => "3.32"
         },
         {
@@ -195700,13 +195816,13 @@ sub db {
         {
           "date" => "1994-10-17T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => 5,
+          "perl_release" => "5.000",
           "version" => undef
         },
         {
           "date" => "2000-03-22T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.006000",
+          "perl_release" => "5.006",
           "version" => "0.01"
         },
         {
@@ -198509,6 +198625,10 @@ sub db {
         {
           "date" => "2026-12-19T04:58:43",
           "version" => "2.39"
+        },
+        {
+          "date" => "2026-12-21T02:33:25",
+          "version" => "2.40"
         }
       ]
     },
@@ -224105,7 +224225,7 @@ sub db {
           "severity" => ""
         }
       ],
-      "main_module" => "Net::FTP",
+      "main_module" => "Net::Cmd",
       "versions" => [
         {
           "date" => "1996-06-24T07:06:38",
@@ -224388,52 +224508,50 @@ sub db {
           "version" => "3.18"
         },
         {
+          "date" => "2026-12-24T11:13:52",
+          "version" => "3.19"
+        },
+        {
           "date" => "2002-03-05T00:00:00",
           "dual_lived" => 1,
           "perl_release" => "5.007003",
-          "version" => "2.64"
-        },
-        {
-          "date" => "2002-07-19T00:00:00",
-          "dual_lived" => 1,
-          "perl_release" => "5.008000",
-          "version" => "2.65"
+          "version" => "2.21"
         },
         {
           "date" => "2003-09-25T00:00:00",
           "dual_lived" => 1,
           "perl_release" => "5.008001",
-          "version" => "2.71"
-        },
-        {
-          "date" => "2003-11-05T00:00:00",
-          "dual_lived" => 1,
-          "perl_release" => "5.008002",
-          "version" => "2.72"
+          "version" => "2.24"
         },
         {
           "date" => "2004-07-19T00:00:00",
           "dual_lived" => 1,
           "perl_release" => "5.008005",
-          "version" => "2.75"
+          "version" => "2.26"
         },
         {
           "date" => "2008-12-14T00:00:00",
           "dual_lived" => 1,
           "perl_release" => "5.008009",
-          "version" => "2.77"
+          "version" => "2.29"
+        },
+        {
+          "date" => "2006-01-28T00:00:00",
+          "dual_lived" => 1,
+          "perl_release" => "5.009003",
+          "version" => "2.26_01"
+        },
+        {
+          "date" => "2007-07-07T00:00:00",
+          "dual_lived" => 1,
+          "perl_release" => "5.009005",
+          "version" => "2.28"
         },
         {
           "date" => "2013-08-20T00:00:00",
           "dual_lived" => 1,
           "perl_release" => "5.019003",
-          "version" => "2.78"
-        },
-        {
-          "date" => "2014-02-20T00:00:00",
-          "dual_lived" => 1,
-          "perl_release" => "5.019009",
-          "version" => "2.79"
+          "version" => "2.30"
         },
         {
           "date" => "2017-01-14T00:00:00",
@@ -229830,6 +229948,10 @@ sub db {
         {
           "date" => "2026-11-19T11:32:12",
           "version" => "5.045005"
+        },
+        {
+          "date" => "2026-12-20T13:38:09",
+          "version" => "5.045006"
         }
       ]
     },
@@ -230519,7 +230641,7 @@ sub db {
         {
           "date" => "2007-12-18T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.01",
+          "perl_release" => "5.010000",
           "version" => "2.16"
         },
         {
@@ -230561,7 +230683,7 @@ sub db {
         {
           "date" => "2024-04-27T00:00:00",
           "dual_lived" => 1,
-          "perl_release" => "5.039010",
+          "perl_release" => "5.03901",
           "version" => "5.01_01"
         },
         {
@@ -230600,9 +230722,9 @@ sub db {
     }
   },
   "meta" => {
-    "commit" => "195a58f06d1b8234127722a5fa8abbc32cb28837",
-    "date" => "Sun Dec 20 09:42:39 2026",
-    "epoch" => 1797759759,
+    "commit" => "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
+    "date" => "Sun Dec 27 10:41:59 2026",
+    "epoch" => 1798368119,
     "generator" => "util/generate",
     "repo" => "https://github.com/briandfoy/cpan-security-advisory"
   },
@@ -232175,9 +232297,11 @@ sub db {
     "Config::Model::Role::WarpSubject" => "Config-Model",
     "Config::Model::SearchElement" => "Config-Model",
     "Config::Model::SimpleUI" => "Config-Model",
+    "Config::Model::StringUtils" => "Config-Model",
     "Config::Model::TermUI" => "Config-Model",
     "Config::Model::TreeSearcher" => "Config-Model",
     "Config::Model::TypeConstraints" => "Config-Model",
+    "Config::Model::Utils" => "Config-Model",
     "Config::Model::Utils::GenClassPod" => "Config-Model",
     "Config::Model::Value" => "Config-Model",
     "Config::Model::Value::LayeredInclude" => "Config-Model",
@@ -235801,6 +235925,7 @@ sub db {
     "Lemonldap::NG::Common::EmailAddress" => "Lemonldap-NG-Common",
     "Lemonldap::NG::Common::EmailTransport" => "Lemonldap-NG-Common",
     "Lemonldap::NG::Common::FormEncode" => "Lemonldap-NG-Common",
+    "Lemonldap::NG::Common::IP" => "Lemonldap-NG-Common",
     "Lemonldap::NG::Common::IPv6" => "Lemonldap-NG-Common",
     "Lemonldap::NG::Common::JWT" => "Lemonldap-NG-Common",
     "Lemonldap::NG::Common::Languages" => "Lemonldap-NG-Common",
@@ -235914,6 +236039,7 @@ sub db {
     "Lemonldap::NG::Manager::Api::Menu::Cat" => "Lemonldap-NG-Manager",
     "Lemonldap::NG::Manager::Api::Misc" => "Lemonldap-NG-Manager",
     "Lemonldap::NG::Manager::Api::Providers::CasApp" => "Lemonldap-NG-Manager",
+    "Lemonldap::NG::Manager::Api::Providers::CasSrv" => "Lemonldap-NG-Manager",
     "Lemonldap::NG::Manager::Api::Providers::OidcRp" => "Lemonldap-NG-Manager",
     "Lemonldap::NG::Manager::Api::Providers::SamlSp" => "Lemonldap-NG-Manager",
     "Lemonldap::NG::Manager::Attributes" => "Lemonldap-NG-Manager",
@@ -238749,6 +238875,7 @@ sub db {
     "Sidef::Math::Math" => "Sidef",
     "Sidef::Module::Func" => "Sidef",
     "Sidef::Module::OO" => "Sidef",
+    "Sidef::Object::Class" => "Sidef",
     "Sidef::Object::Convert" => "Sidef",
     "Sidef::Object::Enumerator" => "Sidef",
     "Sidef::Object::Lazy" => "Sidef",
@@ -238756,6 +238883,7 @@ sub db {
     "Sidef::Object::Object" => "Sidef",
     "Sidef::Optimizer" => "Sidef",
     "Sidef::Parser" => "Sidef",
+    "Sidef::Parser::Error" => "Sidef",
     "Sidef::Perl::Perl" => "Sidef",
     "Sidef::Sys::Sig" => "Sidef",
     "Sidef::Sys::Sys" => "Sidef",
